@@ -1,0 +1,122 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <LangVersion>9.0</LangVersion>
+    <AssemblyName>LilyMod</AssemblyName>
+    <RootNamespace>LilyMod</RootNamespace>
+    <Version>0.1.0</Version>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <DebugType>portable</DebugType>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <DefaultItemExcludes>$(DefaultItemExcludes);obj/**;bin/**</DefaultItemExcludes>
+    <!-- Game assemblies are local build inputs; pass -p:GameDir=... explicitly. -->
+    <ManagedDir>$(GameDir)\hollow_knight_Data\Managed</ManagedDir>
+    <BepInExCore>$(GameDir)\BepInEx\core</BepInExCore>
+    <PluginOut Condition="'$(PluginOut)' == ''">$(MSBuildProjectDirectory)/../../artifacts/stage/LilyMod</PluginOut>
+    <StagePlugin Condition="'$(StagePlugin)' == ''">false</StagePlugin>
+  </PropertyGroup>
+
+  <Import Project="../../build/SourceOrder.props" />
+
+  <ItemGroup>
+    <EmbeddedResource Include="eldashsource" LogicalName="LilyMod.eldashsource" />
+    <EmbeddedResource Include="skin/dash/particles.json.gz" LogicalName="LilyMod.DashParticles" />
+    <EmbeddedResource Include="ellilyhurtglow" LogicalName="LilyMod.ellilyhurtglow" />
+    <EmbeddedResource Include="ellowhealth" LogicalName="LilyMod.ellowhealth" />
+    <EmbeddedResource Include="skin/lowhp/T_Noise11.bin" LogicalName="LilyMod.LowHpNoise" />
+    <EmbeddedResource Include="skin/archer-impact/*.gz" WithCulture="false" LogicalName="LilyMod.ArcherImpactAssets.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="eldeathfeather" LogicalName="LilyMod.eldeathfeather" />
+    <EmbeddedResource Include="skin/shadow/sourcefx/*.gz" WithCulture="false" LogicalName="LilyMod.ShadowSourceAssets.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="elhealcolorlight" LogicalName="LilyMod.elhealcolorlight" />
+    <EmbeddedResource Include="skin/death/*" LogicalName="LilyMod.DeathAssets.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="skin/hurt/*" LogicalName="LilyMod.HurtAssets.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="ellilyhurt" LogicalName="LilyMod.ellilyhurt" />
+    <EmbeddedResource Include="skin/rest/*" LogicalName="LilyMod.RestAssets.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="skin/skill/*" LogicalName="LilyMod.SkillAssets.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="elexecutionerblade" LogicalName="LilyMod.Assets.elexecutionerblade" />
+    <EmbeddedResource Include="elspiritwarmaura" LogicalName="LilyMod.elspiritwarmaura" />
+    <EmbeddedResource Include="elheadless" LogicalName="LilyMod.elheadless" />
+    <EmbeddedResource Include="elheadlessglow" LogicalName="LilyMod.elheadlessglow" />
+    <EmbeddedResource Include="ellilyrest" LogicalName="LilyMod.ellilyrest" />
+    <EmbeddedResource Include="elknightspiritbody" LogicalName="LilyMod.elknightspiritbody" />
+    <EmbeddedResource Include="elknightwarm" LogicalName="LilyMod.Assets.elknightwarm" />
+    <EmbeddedResource Include="elpoundlight" LogicalName="LilyMod.Assets.elpoundlight" />
+    <EmbeddedResource Include="elcrownative" LogicalName="LilyMod.Assets.elcrownative" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <!-- 仅编译期需要：Unity 6 的 LoadImage 重载签名引用了 ReadOnlySpan -->
+    <PackageReference Include="System.Memory" Version="4.5.5" PrivateAssets="all" ExcludeAssets="runtime" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="BepInEx">
+      <HintPath>$(BepInExCore)\BepInEx.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(BepInExCore)\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <Reference Include="Assembly-CSharp"><HintPath>$(ManagedDir)\Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="PlayMaker"><HintPath>$(ManagedDir)/PlayMaker.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UI"><HintPath>$(ManagedDir)/UnityEngine.UI.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UIModule"><HintPath>$(ManagedDir)/UnityEngine.UIModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.AudioModule"><HintPath>$(ManagedDir)/UnityEngine.AudioModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.AssetBundleModule"><HintPath>$(ManagedDir)/UnityEngine.AssetBundleModule.dll</HintPath><Private>false</Private></Reference>
+    <!-- The game supplies Json.NET; external mod types are not registered with JsonUtility. -->
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>$(ManagedDir)/Newtonsoft.Json.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.JSONSerializeModule"><HintPath>$(ManagedDir)/UnityEngine.JSONSerializeModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.Physics2DModule"><HintPath>$(ManagedDir)\UnityEngine.Physics2DModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>$(ManagedDir)\UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(ManagedDir)\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>$(ManagedDir)\UnityEngine.TextRenderingModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>$(ManagedDir)\UnityEngine.IMGUIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>$(ManagedDir)\UnityEngine.InputLegacyModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ImageConversionModule">
+      <HintPath>$(ManagedDir)\UnityEngine.ImageConversionModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <!-- EL 特效 v2 用 Unity 粒子系统 -->
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>$(ManagedDir)\UnityEngine.ParticleSystemModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <!-- Unity 6 的程序集基于 netstandard 2.1，必须显式用游戏自带的 netstandard.dll 覆盖包内 2.0 facade -->
+    <Reference Include="netstandard">
+      <HintPath>$(ManagedDir)\netstandard.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <Target Name="ValidateGameReferences" BeforeTargets="ResolveReferences">
+    <Error Condition="'$(GameDir)' == ''" Text="Set GameDir or use scripts/Build.ps1 -GamePath to locate the supported game assemblies." />
+    <Error Condition="!Exists('$(ManagedDir)/Assembly-CSharp.dll')" Text="GameDir does not contain the supported game assemblies." />
+  </Target>
+  <Import Project="../../build/StagePlugin.targets" />
+
+  <ItemGroup>
+    <EmbeddedResource Include="elshieldglow" LogicalName="LilyMod.elshieldglow" />
+    <EmbeddedResource Include="elarchertrail" LogicalName="LilyMod.elarchertrail" />
+  </ItemGroup>
+</Project>

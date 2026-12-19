@@ -1,0 +1,8 @@
+<Project>
+<PropertyGroup></PropertyGroup>
+<Import Project="Sdk.props" Sdk="Microsoft.NET.Sdk"/>
+<PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net472</TargetFramework><LangVersion>9.0</LangVersion><EnableDefaultCompileItems>false</EnableDefaultCompileItems><AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath></PropertyGroup>
+<ItemGroup><PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" /></ItemGroup>
+<ItemGroup><Compile Include="KnightFrictionTests.cs"/><Compile Include="../src/LilyMod/Spirits/BlackKnight/KnightFrictionData.cs"/><Compile Include="../src/LilyMod/Spirits/BlackKnight/KnightFrictionMath.cs"/><Compile Include="../src/LilyMod/Vendor/Spine/**/*.cs"/></ItemGroup>
+<Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk"/>
+</Project>

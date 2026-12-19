@@ -1,0 +1,59 @@
+<Project>
+  <Target Name="StagePluginFiles" AfterTargets="Build" Condition="'$(StagePlugin)' == 'true'">
+
+    <PropertyGroup>
+      <_StageRoot>$([System.IO.Path]::GetFullPath('$(PluginOut)'))</_StageRoot>
+      <_GameRoot>$([System.IO.Path]::GetFullPath('$(GameDir)'))</_GameRoot>
+    </PropertyGroup>
+    <Error Condition="$([System.String]::Copy('$(_StageRoot)').StartsWith('$(_GameRoot)', System.StringComparison.OrdinalIgnoreCase))" Text="Staging into the game directory is forbidden. Use the verified release installer for an explicit backed-up installation." />
+    <MakeDir Directories="$(PluginOut)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(PluginOut)" />
+    <ItemGroup>
+      <CrowNativeFx Include="$(MSBuildProjectDirectory)/skin/crow/fx/**/*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(CrowNativeFx)" DestinationFiles="@(CrowNativeFx->'$(PluginOut)/skin/crow/fx/%(RecursiveDir)%(Filename)%(Extension)')" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)/elrefraction" DestinationFolder="$(PluginOut)" Condition="Exists('$(MSBuildProjectDirectory)/elrefraction')" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)/elknightblade" DestinationFolder="$(PluginOut)" Condition="Exists('$(MSBuildProjectDirectory)/elknightblade')" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)/eldashglow" DestinationFolder="$(PluginOut)" Condition="Exists('$(MSBuildProjectDirectory)/eldashglow')" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)/eldashsparkrebuilt" DestinationFolder="$(PluginOut)" Condition="Exists('$(MSBuildProjectDirectory)/eldashsparkrebuilt')" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)/elcompanionnative" DestinationFolder="$(PluginOut)" Condition="Exists('$(MSBuildProjectDirectory)/elcompanionnative')" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)/elwitchnative" DestinationFolder="$(PluginOut)" Condition="Exists('$(MSBuildProjectDirectory)/elwitchnative')" />
+    <MakeDir Directories="$(PluginOut)/skin/fx" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)/skin/fx/companion_native_curves.bin" DestinationFolder="$(PluginOut)/skin/fx" Condition="Exists('$(MSBuildProjectDirectory)/skin/fx/companion_native_curves.bin')" />
+    <!-- EL 攻击特效贴图（skin/fx/）：弧光/液体/碎片/火球，资产提取自 EL pak -->
+    <ItemGroup>
+      <SpiritWav Include="$(MSBuildProjectDirectory)/skin/audio/*.wav" />
+      <SilvaAssets Include="$(MSBuildProjectDirectory)/skin/silva/**/*" />
+      <FxTex Include="$(MSBuildProjectDirectory)/skin/fx/*.png" Exclude="$(MSBuildProjectDirectory)/skin/fx/crow_t_*.png" />
+      <UiTex Include="$(MSBuildProjectDirectory)/skin/ui/*.png" />
+      <ShadowAssets Include="$(MSBuildProjectDirectory)/skin/shadow/*.skel;$(MSBuildProjectDirectory)/skin/shadow/*.atlas;$(MSBuildProjectDirectory)/skin/shadow/*.png" />
+      <GroaAssets Include="$(MSBuildProjectDirectory)/skin/groa/*.skel;$(MSBuildProjectDirectory)/skin/groa/*.atlas;$(MSBuildProjectDirectory)/skin/groa/*.png" />
+      <GroaFxAssets Include="$(MSBuildProjectDirectory)/skin/groa/fx/*" />
+      <CrowAssets Include="$(MSBuildProjectDirectory)/skin/crow/*.skel;$(MSBuildProjectDirectory)/skin/crow/*.atlas;$(MSBuildProjectDirectory)/skin/crow/*.png" />
+      <WolfAssets Include="$(MSBuildProjectDirectory)/skin/wolf/*.skel;$(MSBuildProjectDirectory)/skin/wolf/*.atlas;$(MSBuildProjectDirectory)/skin/wolf/*.png" />
+      <GiantAssets Include="$(MSBuildProjectDirectory)/skin/giant/*.skel;$(MSBuildProjectDirectory)/skin/giant/*.atlas;$(MSBuildProjectDirectory)/skin/giant/*.png" />
+      <EleineAssets Include="$(MSBuildProjectDirectory)/../../el_eleine/*.skel;$(MSBuildProjectDirectory)/../../el_eleine/*.atlas;$(MSBuildProjectDirectory)/../../el_eleine/*.png" />
+      <KnightIdleAssets Include="$(MSBuildProjectDirectory)/../../el_umbral/s5000_unknown.skel;$(MSBuildProjectDirectory)/../../el_umbral/s5000_unknown.atlas;$(MSBuildProjectDirectory)/../../el_umbral/s5000_unknown.png" />
+    </ItemGroup>
+    <Copy SourceFiles="@(SpiritWav)" DestinationFolder="$(PluginOut)/skin/audio" />
+    <Copy SourceFiles="@(SilvaAssets)" DestinationFiles="@(SilvaAssets->'$(PluginOut)/skin/silva/%(RecursiveDir)%(Filename)%(Extension)')" />
+    <Copy SourceFiles="@(ShadowAssets)" DestinationFolder="$(PluginOut)/skin/shadow" />
+    <Copy SourceFiles="@(GroaAssets)" DestinationFolder="$(PluginOut)/skin/groa" />
+    <Copy SourceFiles="@(GroaFxAssets)" DestinationFolder="$(PluginOut)/skin/groa/fx" />
+    <Copy SourceFiles="@(CrowAssets)" DestinationFolder="$(PluginOut)/skin/crow" />
+    <Copy SourceFiles="@(WolfAssets)" DestinationFolder="$(PluginOut)/skin/wolf" />
+    <Copy SourceFiles="@(GiantAssets)" DestinationFolder="$(PluginOut)/skin/giant" />
+    <Copy SourceFiles="@(EleineAssets)" DestinationFolder="$(PluginOut)/skin/eleine" />
+    <Copy SourceFiles="@(KnightIdleAssets)" DestinationFolder="$(PluginOut)/skin/umbral" />
+    <Copy SourceFiles="@(UiTex)" DestinationFolder="$(PluginOut)/skin/ui" Condition="Exists('$(MSBuildProjectDirectory)/skin/ui')" />
+    <Copy SourceFiles="@(FxTex)" DestinationFolder="$(PluginOut)/skin/fx" Condition="Exists('$(MSBuildProjectDirectory)/skin/fx')" />
+    <ItemGroup><GerrodFxAssets Include="$(MSBuildProjectDirectory)/skin/gerrod/fx/**/*" /></ItemGroup>
+    <Copy SourceFiles="@(GerrodFxAssets)" DestinationFiles="@(GerrodFxAssets->'$(PluginOut)/skin/gerrod/fx/%(RecursiveDir)%(Filename)%(Extension)')" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)/elgerrod" DestinationFolder="$(PluginOut)" Condition="Exists('$(MSBuildProjectDirectory)/elgerrod')" />
+    <ItemGroup><SiegridAssets Include="$(MSBuildProjectDirectory)/skin/siegrid/**/*" /></ItemGroup>
+    <Copy SourceFiles="@(SiegridAssets)" DestinationFiles="@(SiegridAssets->'$(PluginOut)/skin/siegrid/%(RecursiveDir)%(Filename)%(Extension)')" />
+    <ItemGroup><NewSpiritAssets Include="$(MSBuildProjectDirectory)/skin/spirits/**/*" /></ItemGroup>
+    <Copy SourceFiles="@(NewSpiritAssets)" DestinationFiles="@(NewSpiritAssets->'$(PluginOut)/skin/spirits/%(RecursiveDir)%(Filename)%(Extension)')" />
+    <Message Importance="high" Text="已暂存到 $(PluginOut)\$(TargetFileName)（含 skin/fx 特效贴图 x@(FxTex->Count())）" />
+  </Target>
+</Project>
