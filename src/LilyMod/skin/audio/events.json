@@ -1,0 +1,142 @@
+[
+  {
+    "role": "witch",
+    "animation": "attack_A",
+    "animationTime": 0.46687666,
+    "event": "event:/SE/Magic/magic-shot-heavy",
+    "file": "spirit_7.wav"
+  },
+  {
+    "role": "witch",
+    "animation": "attack_B",
+    "animationTime": 0.47136584,
+    "event": "event:/SE/Magic/magic-shot-heavy",
+    "file": "spirit_7.wav"
+  },
+  {
+    "role": "witch",
+    "animation": "attack_C",
+    "animationTime": 0.41031274,
+    "event": "event:/SE/E5020/hammer-slam-heavy",
+    "file": "spirit_1.wav"
+  },
+  {
+    "role": "witch",
+    "animation": "attack_C",
+    "animationTime": 0.4363501,
+    "event": "event:/SE/Magic/magic-burning-01",
+    "file": "spirit_6.wav"
+  },
+  {
+    "role": "shadow",
+    "animation": "attack_B",
+    "animationTime": 0.110613845,
+    "event": "event:/SE/Magic/magic-wind-01",
+    "file": "spirit_8.wav"
+  },
+  {
+    "role": "shadow",
+    "animation": "attack_B",
+    "animationTime": 0.16214985,
+    "event": "event:/SE/Enemies/e5011/e5011-attackA-swing",
+    "file": "spirit_5.wav"
+  },
+  {
+    "role": "shadow",
+    "animation": "attack_B",
+    "animationTime": 0.33184156,
+    "event": "event:/SE/E5040/tentacles-attack-01",
+    "file": "spirit_2.wav"
+  },
+  {
+    "role": "knight",
+    "animation": "attack_A",
+    "animationTime": 0.03306464,
+    "event": "event:/SE/Spirits/s5000/s5000-attackA-swing",
+    "file": "spirit_9.wav"
+  },
+  {
+    "role": "knight",
+    "animation": "attack_B",
+    "animationTime": 0.06666667,
+    "event": "event:/SE/Spirits/s5000/s5000-attackB-swing",
+    "file": "spirit_10.wav"
+  },
+  {
+    "role": "knight",
+    "animation": "attack_C",
+    "animationTime": 0.033333335,
+    "event": "event:/SE/Spirits/s5000/s5000-attackC-swing",
+    "file": "spirit_11.wav"
+  },
+  {
+    "role": "knight",
+    "animation": "attack_air_A",
+    "animationTime": 0.033065,
+    "event": "event:/SE/Spirits/s5000/s5000-attackA-swing",
+    "file": "spirit_9.wav"
+  },
+  {
+    "role": "knight",
+    "animation": "attack_air_B",
+    "animationTime": 0.066667,
+    "event": "event:/SE/Spirits/s5000/s5000-attackB-swing",
+    "file": "spirit_10.wav"
+  },
+  {
+    "role": "knight",
+    "animation": "attack_air_C",
+    "animationTime": 0.033333,
+    "event": "event:/SE/Spirits/s5000/s5000-attackC-swing",
+    "file": "spirit_11.wav"
+  },
+  {
+    "role": "knight",
+    "animation": "attack_D",
+    "animationTime": 0.16699818,
+    "event": "event:/SE/Spirits/s5000/s5000-attackC-swing",
+    "file": "spirit_11.wav"
+  },
+  {
+    "role": "knight",
+    "animation": "attack_E",
+    "animationTime": 0.101563625,
+    "event": "event:/SE/Common/Knock/iron-knock-iron",
+    "file": "spirit_0.wav"
+  },
+  {
+    "role": "knight",
+    "animation": "attack_E",
+    "animationTime": 0.23530583,
+    "event": "event:/SE/Enemies/e5011/e5011-attackA-swing",
+    "file": "spirit_5.wav"
+  },
+  {
+    "role": "knight",
+    "animation": "attack_E",
+    "animationTime": 0.4012266,
+    "event": "event:/SE/Enemies/e5010/e5010-attackB-smash",
+    "file": "spirit_4.wav"
+  },
+  {
+    "role": "knight",
+    "animation": "attack_air_D",
+    "animationTime": 0.16699818,
+    "event": "event:/SE/Spirits/s5000/s5000-attackC-swing",
+    "file": "spirit_11.wav"
+  },
+  {
+    "role": "knight",
+    "animation": "attack_air_E",
+    "animationTime": 0.23329467,
+    "event": "event:/SE/Enemies/e5011/e5011-attackA-swing",
+    "file": "spirit_5.wav"
+  },
+  {
+    "role": "knight",
+    "animation": "attack_air_E",
+    "animationTime": 0.4334052,
+    "event": "event:/SE/E5050/hammer-swing-heavy",
+    "file": "spirit_3.wav"
+  }
+]

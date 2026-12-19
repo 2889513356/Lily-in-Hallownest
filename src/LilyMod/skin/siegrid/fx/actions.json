@@ -1,0 +1,1079 @@
+{
+  "ground": {
+    "Animations": [
+      {
+        "AnimationName": "attack_A",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": true,
+        "StartTime": 0.2,
+        "EndTime": 1.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      },
+      {
+        "AnimationName": "attack_B",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": true,
+        "StartTime": 0.0,
+        "EndTime": 0.566,
+        "BlendIn": 0.1,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      },
+      {
+        "AnimationName": "attack_B",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": true,
+        "StartTime": 0.0,
+        "EndTime": 0.5,
+        "BlendIn": 0.1,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      },
+      {
+        "AnimationName": "attack_B",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": true,
+        "StartTime": 0.0,
+        "EndTime": 0.466,
+        "BlendIn": 0.1,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      },
+      {
+        "AnimationName": "attack_C",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": true,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.1,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "AbilityTimeline": {
+      "Entries": [
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s5010_Default_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s5010_YoungerSister/AbilityHitbox_s5010_Default.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.25
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.10452798,
+                "Z": 0.0,
+                "W": 0.994522,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 170.0,
+                "Y": 0.0,
+                "Z": 100.0
+              },
+              "Scale3D": {
+                "X": 2.4,
+                "Y": 1.0,
+                "Z": 1.2
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::Root",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.35,
+          "To": 0.55,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s5010_Default_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s5010_YoungerSister/AbilityHitbox_s5010_Default.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.3
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.10452798,
+                "Z": 0.0,
+                "W": 0.994522,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 170.0,
+                "Y": 0.0,
+                "Z": 100.0
+              },
+              "Scale3D": {
+                "X": 2.4,
+                "Y": 1.0,
+                "Z": 1.2
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::Root",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.85,
+          "To": 0.95,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s5010_Default_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s5010_YoungerSister/AbilityHitbox_s5010_Default.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.35
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.10452798,
+                "Z": 0.0,
+                "W": 0.994522,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 170.0,
+                "Y": 0.0,
+                "Z": 100.0
+              },
+              "Scale3D": {
+                "X": 2.4,
+                "Y": 1.0,
+                "Z": 1.2
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::Root",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 1.5,
+          "To": 1.6,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s5010_Default_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s5010_YoungerSister/AbilityHitbox_s5010_Default.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.35
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.10452798,
+                "Z": 0.0,
+                "W": 0.994522,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 170.0,
+                "Y": 0.0,
+                "Z": 100.0
+              },
+              "Scale3D": {
+                "X": 2.4,
+                "Y": 1.0,
+                "Z": 1.2
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::Root",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 1.95,
+          "To": 2.05,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s5010_Default_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s5010_YoungerSister/AbilityHitbox_s5010_Default.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.35
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.10452798,
+                "Z": 0.0,
+                "W": 0.994522,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 170.0,
+                "Y": 0.0,
+                "Z": 100.0
+              },
+              "Scale3D": {
+                "X": 2.4,
+                "Y": 1.0,
+                "Z": 1.2
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::Root",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 2.4,
+          "To": 2.5,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s5010_Default_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s5010_YoungerSister/AbilityHitbox_s5010_Default.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.25
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.10452798,
+                "Z": 0.0,
+                "W": 0.994522,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": -140.0,
+                "Y": 0.0,
+                "Z": 60.0
+              },
+              "Scale3D": {
+                "X": 2.4,
+                "Y": 1.0,
+                "Z": 1.2
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::Root",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.7,
+          "To": 0.8,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s5010_Default_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s5010_YoungerSister/AbilityHitbox_s5010_Default.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.3
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.10452798,
+                "Z": 0.0,
+                "W": 0.994522,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": -140.0,
+                "Y": 0.0,
+                "Z": 60.0
+              },
+              "Scale3D": {
+                "X": 2.4,
+                "Y": 1.0,
+                "Z": 1.2
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::Root",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 1.3,
+          "To": 1.4,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s5010_Default_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s5010_YoungerSister/AbilityHitbox_s5010_Default.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.35
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.10452798,
+                "Z": 0.0,
+                "W": 0.994522,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": -140.0,
+                "Y": 0.0,
+                "Z": 60.0
+              },
+              "Scale3D": {
+                "X": 2.4,
+                "Y": 1.0,
+                "Z": 1.2
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::Root",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 1.7,
+          "To": 1.8,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s5010_Default_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s5010_YoungerSister/AbilityHitbox_s5010_Default.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.35
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.10452798,
+                "Z": 0.0,
+                "W": 0.994522,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": -140.0,
+                "Y": 0.0,
+                "Z": 60.0
+              },
+              "Scale3D": {
+                "X": 2.4,
+                "Y": 1.0,
+                "Z": 1.2
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::Root",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 2.3,
+          "To": 2.4,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s5010_Default_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s5010_YoungerSister/AbilityHitbox_s5010_Default.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.35
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.10452798,
+                "Z": 0.0,
+                "W": 0.994522,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": -140.0,
+                "Y": 0.0,
+                "Z": 60.0
+              },
+              "Scale3D": {
+                "X": 2.4,
+                "Y": 1.0,
+                "Z": 1.2
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::Root",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 2.7,
+          "To": 2.8,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        }
+      ]
+    }
+  },
+  "air": {
+    "Animations": [
+      {
+        "AnimationName": "attack_F_LV3",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": false,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_Flying",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "AbilityTimeline": {
+      "Entries": [
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s5010_Airborne_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s5010_YoungerSister/AbilityHitbox_s5010_Airborne.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.2
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.08,
+          "To": 0.18,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s5010_Airborne_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s5010_YoungerSister/AbilityHitbox_s5010_Airborne.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.22
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.23,
+          "To": 0.33,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s5010_Airborne_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s5010_YoungerSister/AbilityHitbox_s5010_Airborne.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.14
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.36,
+          "To": 0.46,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s5010_Airborne_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s5010_YoungerSister/AbilityHitbox_s5010_Airborne.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.16
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.5,
+          "To": 0.6,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s5010_Airborne_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s5010_YoungerSister/AbilityHitbox_s5010_Airborne.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.18
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.64,
+          "To": 0.74,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s5010_Airborne_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s5010_YoungerSister/AbilityHitbox_s5010_Airborne.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.14
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.78,
+          "To": 0.88,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s5010_Airborne_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s5010_YoungerSister/AbilityHitbox_s5010_Airborne.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.17
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.92,
+          "To": 1.02,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s5010_Airborne_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s5010_YoungerSister/AbilityHitbox_s5010_Airborne.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.18
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 1.04,
+          "To": 1.14,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s5010_Airborne_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s5010_YoungerSister/AbilityHitbox_s5010_Airborne.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.15
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 1.18,
+          "To": 1.28,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        }
+      ]
+    },
+    "MoveTimeline": {
+      "MoveEntries": [
+        {
+          "MoveCurve": {
+            "ObjectName": "CurveFloat'Curve_CA_Linear_A'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/Curves/Curve_CA_Linear_A.0"
+          },
+          "MoveVelocity": {
+            "X": 450.0,
+            "Y": 0.0,
+            "Z": 300.0
+          },
+          "From": 0.0,
+          "To": 1.6
+        }
+      ]
+    }
+  },
+  "airGlobalOffset": {
+    "Translation": {
+      "X": 20.0,
+      "Y": 0.0,
+      "Z": 100.0
+    },
+    "Scale3D": {
+      "X": 4.0,
+      "Y": 1.0,
+      "Z": 4.0
+    }
+  }
+}

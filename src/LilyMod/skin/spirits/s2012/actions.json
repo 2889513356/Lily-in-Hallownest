@@ -1,0 +1,244 @@
+{
+  "attack": {
+    "LandingAbilityEntry": {
+      "AbilityClass": {
+        "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2012_Default_C'",
+        "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2012_Slime/AbilityHitbox_s2012_Default.0"
+      },
+      "AbilityParameters": {
+        "MaxExecutionTimeOverride": 0.2,
+        "DamageRate": 1.35
+      },
+      "Offset": {
+        "Translation": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 50.0
+        },
+        "Scale3D": {
+          "X": 4.2,
+          "Y": 1.0,
+          "Z": 1.5
+        }
+      },
+      "SpawnBone": "ESpineBone::Root",
+      "AttachBone": "ESpineBone::Root"
+    },
+    "SpiritDirectionStyle": "ESpiritDirectionStyle::CopySummoner",
+    "MoveInputToForceEnd": 2.0,
+    "CollisionResponseOverrides": []
+  },
+  "base": {
+    "UberGraphFrame": {},
+    "AttackLandingAnimDefinition": {
+      "AnimationName": "attack_A_landing",
+      "bLoop": false,
+      "bHold": false,
+      "bUseRootMotion": false,
+      "StartTime": 0.0,
+      "EndTime": 0.0,
+      "BlendIn": 0.0,
+      "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+      "MovementModeToSetOnStart": "MOVE_None",
+      "MovementModeToSetOnEnd": "MOVE_None",
+      "OnAnimComplete": {
+        "Num": 0,
+        "Name": "None"
+      },
+      "OnAnimEnd": {
+        "Num": 0,
+        "Name": "None"
+      }
+    },
+    "LandingAbilityEntry": {
+      "AbilityClass": null,
+      "AbilityParameters": {
+        "MaxExecutionTimeOverride": 0.0,
+        "DamageRate": 1.0
+      },
+      "Offset": {
+        "Rotation": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 1.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        },
+        "Translation": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Scale3D": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        }
+      },
+      "SpawnBone": "ESpineBone::None",
+      "CustomSpawnBone": "None",
+      "bFollowSpawnBoneRotation": false,
+      "AttachBone": "ESpineBone::None",
+      "CustomAttachBone": "None",
+      "bFollowAttachBoneRotation": false,
+      "bFireAndForget": false
+    },
+    "ResetVelocityOnLanding": true,
+    "DelayBeforeLandingCheck": 0.2,
+    "Animations": [
+      {
+        "AnimationName": "attack_A",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": true,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::OnAnimationComplete",
+        "MovementModeToSetOnStart": "MOVE_Flying",
+        "MovementModeToSetOnEnd": "MOVE_Falling",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      },
+      {
+        "AnimationName": "attack_A_fall_loop",
+        "bLoop": true,
+        "bHold": false,
+        "bUseRootMotion": false,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "MoveInputToForceEnd": 0.1,
+    "CollisionResponseOverrides": [
+      {
+        "Key": "ECC_GameTraceChannel9",
+        "Value": "ECR_Ignore"
+      }
+    ],
+    "StateTimeline": {
+      "StateEntries": [
+        {
+          "State": {
+            "ObjectName": "BlueprintGeneratedClass'STATE_LockMoveInput_C'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/States/STATE_LockMoveInput.0"
+          },
+          "From": 0.0,
+          "To": 0.0
+        },
+        {
+          "State": {
+            "ObjectName": "BlueprintGeneratedClass'STATE_LockInput_Attacks_C'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/States/STATE_LockInput_Attacks.0"
+          },
+          "From": 0.0,
+          "To": 0.0
+        },
+        {
+          "State": {
+            "ObjectName": "Class'StateIgnoreBrakingDecelerationFall'",
+            "ObjectPath": "/Script/Zenith"
+          },
+          "From": 0.0,
+          "To": 0.0
+        }
+      ]
+    }
+  },
+  "summon": {
+    "SpiritClass": {
+      "ObjectName": "BlueprintGeneratedClass'BP_s2012_Slime_C'",
+      "ObjectPath": "/Game/_Zenith/Characters/s2012_Slime/BP_s2012_Slime.0"
+    },
+    "SpiritCommandList": {
+      "AvailableCommands": [
+        {
+          "Conditions": [],
+          "CommandActionClasses": [
+            {
+              "ObjectName": "BlueprintGeneratedClass'CA_s2012_Slime_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/CommandActions/Spirits/s2012_Slime/CA_s2012_Slime.0"
+            }
+          ]
+        }
+      ]
+    },
+    "SettingsSummonCastLimit": {
+      "CastLimitType": "ECommandSummonLimitType::CastCount",
+      "MaxCastCount": 18
+    },
+    "AbilityTimeline": {
+      "Entries": [
+        {
+          "AbilityDescription": {
+            "AbilityClass": null,
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 1.7
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "SpawnBone": "ESpineBone::None",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.0,
+          "To": 0.0,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        }
+      ]
+    },
+    "RecastTime": 2.7
+  },
+  "summonLevel": {
+    "RecastTime": 1.8
+  }
+}

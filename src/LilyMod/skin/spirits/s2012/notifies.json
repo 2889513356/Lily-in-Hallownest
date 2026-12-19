@@ -1,0 +1,169 @@
+{
+  "attack_A": [
+    {
+      "time": 0.0,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent's2012-attackA-swing'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2012/s2012-attackA-swing.0"
+        }
+      }
+    }
+  ],
+  "idle": [],
+  "attack_A_landing": [
+    {
+      "time": 0.0,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'magic-ball-down-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Magic/magic-ball-down-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.0,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'archemist-attack-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5081/archemist-attack-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.033505507,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2012_A'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2012_A.122"
+        },
+        "LocationOffset": {
+          "X": 50.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Scale": {
+          "X": 2.0,
+          "Y": 2.0,
+          "Z": 2.0
+        }
+      }
+    }
+  ],
+  "attack_A_fall_loop": [],
+  "rest": [],
+  "attack_A_Lv2": [
+    {
+      "time": 0.000456584,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent's2012-attackA-swing'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2012/s2012-attackA-swing.0"
+        }
+      }
+    }
+  ],
+  "attack_A_Lv3": [
+    {
+      "time": 0.000913168,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent's2012-attackA-swing'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2012/s2012-attackA-swing.0"
+        }
+      }
+    }
+  ],
+  "attack_A_fall_loop_Lv2": [],
+  "attack_A_fall_loop_Lv3": [],
+  "attack_A_landing_Lv2": [
+    {
+      "time": 0.0,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'magic-ball-down-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Magic/magic-ball-down-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.0,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'archemist-attack-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5081/archemist-attack-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.033506,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2012_A'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2012_A.122"
+        },
+        "LocationOffset": {
+          "X": 50.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Scale": {
+          "X": 2.0,
+          "Y": 2.0,
+          "Z": 2.0
+        }
+      }
+    }
+  ],
+  "attack_A_landing_Lv3": [
+    {
+      "time": 0.0,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'magic-ball-down-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Magic/magic-ball-down-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.0,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'archemist-attack-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5081/archemist-attack-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.033506,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2012_A'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2012_A.122"
+        },
+        "LocationOffset": {
+          "X": 50.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Scale": {
+          "X": 2.0,
+          "Y": 2.0,
+          "Z": 2.0
+        }
+      }
+    }
+  ]
+}

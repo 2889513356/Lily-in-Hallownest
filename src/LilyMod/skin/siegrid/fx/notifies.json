@@ -1,0 +1,309 @@
+{
+  "attack_A": [
+    {
+      "time": 0.467247,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5010-attackC-swingA'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5010/e5010-attackC-swingA.0"
+        }
+      }
+    },
+    {
+      "time": 0.47095436,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::EnemyDefault",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5010_A_01'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5010_A_01.95"
+        },
+        "LocationOffset": {
+          "X": 85.0,
+          "Y": 0.0,
+          "Z": 95.0
+        },
+        "RotationOffset": {
+          "Pitch": 5.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": 1.7,
+          "Y": 1.0,
+          "Z": 0.6
+        }
+      }
+    },
+    {
+      "time": 0.47095436,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5010_A_02'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5010_A_02.35"
+        }
+      }
+    },
+    {
+      "time": 0.77329546,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::EnemyDefault",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5010_A_01'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5010_A_01.95"
+        },
+        "LocationOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 105.0
+        },
+        "RotationOffset": {
+          "Pitch": 100.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": 0.5,
+          "Y": 1.0,
+          "Z": 2.0
+        }
+      }
+    },
+    {
+      "time": 0.80281395,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5010_A_03'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5010_A_03.35"
+        },
+        "LocationOffset": {
+          "X": 25.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      }
+    }
+  ],
+  "attack_B": [
+    {
+      "time": 0.034011792,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5010-attackC-swingA'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5010/e5010-attackC-swingA.0"
+        }
+      }
+    },
+    {
+      "time": 0.035884,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::EnemyDefault",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5010_A_01'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5010_A_01.95"
+        },
+        "LocationOffset": {
+          "X": 85.0,
+          "Y": 0.0,
+          "Z": 95.0
+        },
+        "RotationOffset": {
+          "Pitch": 5.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": 1.7,
+          "Y": 1.0,
+          "Z": 0.6
+        }
+      }
+    },
+    {
+      "time": 0.035884,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5010_A_02'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5010_A_02.35"
+        }
+      }
+    },
+    {
+      "time": 0.24681962,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::EnemyDefault",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5010_A_01'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5010_A_01.95"
+        },
+        "LocationOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 105.0
+        },
+        "RotationOffset": {
+          "Pitch": 100.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": 0.5,
+          "Y": 1.0,
+          "Z": 2.0
+        }
+      }
+    },
+    {
+      "time": 0.2674143,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5010_A_03'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5010_A_03.35"
+        },
+        "LocationOffset": {
+          "X": 25.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      }
+    }
+  ],
+  "attack_C": [
+    {
+      "time": 0.03322153,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5010-attackC-swingA'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5010/e5010-attackC-swingA.0"
+        }
+      }
+    },
+    {
+      "time": 0.033387702,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::EnemyDefault",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5010_A_01'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5010_A_01.95"
+        },
+        "LocationOffset": {
+          "X": 85.0,
+          "Y": 0.0,
+          "Z": 95.0
+        },
+        "RotationOffset": {
+          "Pitch": 5.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": 1.7,
+          "Y": 1.0,
+          "Z": 0.6
+        }
+      }
+    },
+    {
+      "time": 0.033387702,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5010_A_02'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5010_A_02.35"
+        }
+      }
+    },
+    {
+      "time": 0.24432333,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::EnemyDefault",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5010_A_01'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5010_A_01.95"
+        },
+        "LocationOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 105.0
+        },
+        "RotationOffset": {
+          "Pitch": 100.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": 0.5,
+          "Y": 1.0,
+          "Z": 2.0
+        }
+      }
+    },
+    {
+      "time": 0.264918,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5010_A_03'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5010_A_03.35"
+        },
+        "LocationOffset": {
+          "X": 25.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      }
+    }
+  ],
+  "attack_F_LV3": [
+    {
+      "time": 0.031145,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5010-attackC-swingB'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5010/e5010-attackC-swingB.0"
+        }
+      }
+    },
+    {
+      "time": 0.033333,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5010_F_Lv3'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5010_F_Lv3.97"
+        },
+        "LocationOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 90.0
+        },
+        "Scale": {
+          "X": 2.0,
+          "Y": 1.0,
+          "Z": 2.0
+        },
+        "bAttachToBone": true
+      }
+    }
+  ]
+}

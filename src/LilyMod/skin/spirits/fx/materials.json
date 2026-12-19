@@ -1,0 +1,4212 @@
+{
+  "schemaVersion": 1,
+  "materials": [
+    {
+      "key": "MI_2221_B",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\mi_2221_b.json",
+          "kind": "instance-override"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\mi_2221_b.json",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_JustGuard'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_JustGuard.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\mi_2221_b.json",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Dissolve01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Dissolve01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\mi_2221_b.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\mi_2221_b.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_BallSoft",
+      "parent": {
+        "ObjectName": "Material'M_ColorMask'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\mi_ballsoft.json",
+          "kind": "instance-override"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\m_colormask.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_BallSoft_G'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_BallSoft_G.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\mi_ballsoft.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\mi_ballsoft.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Bow01",
+      "parent": {
+        "ObjectName": "Material'M_ColorMask'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\m_colormask.json",
+          "kind": "master-cached-default"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\m_colormask.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Bow01_G'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Bow01_G.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\mi_bow01.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\mi_bow01.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Hahen102",
+      "parent": {
+        "ObjectName": "Material'M_ColorMask'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\m_colormask.json",
+          "kind": "master-cached-default"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\m_colormask.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Hahen_G'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Hahen_G.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\mi_hahen102.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\mi_hahen102.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": false
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Liquid",
+      "parent": {
+        "ObjectName": "Material'M_Grayscale_Suv1'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_Grayscale_Suv1.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\m_grayscale_suv1.json",
+          "kind": "master-cached-default"
+        },
+        "NoParallax_ZOffset": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\m_grayscale_suv1.json",
+          "kind": "master-cached-default"
+        },
+        "NoParallax_MovementFactor": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\m_grayscale_suv1.json",
+          "kind": "master-cached-default"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\m_grayscale_suv1.json",
+          "kind": "master-cached-default"
+        },
+        "GrayScaleTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Liquid'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Liquid.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\mi_liquid.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\mi_liquid.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": false
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Triangle",
+      "parent": {
+        "ObjectName": "Material'M_ColorMask'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\mi_triangle.json",
+          "kind": "instance-override"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\m_colormask.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Triangle_G'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Triangle_G.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\mi_triangle.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\materials\\mi_triangle.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Additive"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_BallHard",
+      "parent": {
+        "ObjectName": "Material'M_ProcedureBallSoft'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_ProcedureBallSoft.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_procedureballsoft.json",
+          "kind": "master-cached-default"
+        },
+        "RadialGradientDensity": {
+          "type": "scalar",
+          "value": 16.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_ballhard.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_ballhard.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": false
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_E2220_C",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_e2220_c.json",
+          "kind": "instance-override"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.1,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_e2220_c.json",
+          "kind": "instance-override"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_e2220_c.json",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_E2220_C'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_E2220_C.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_e2220_c.json",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Noise01_RGB'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Noise01_RGB.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_e2220_c.json",
+          "kind": "instance-override"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Noise01_RGB'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Noise01_RGB.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_e2220_c.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_e2220_c.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Impact02",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_impact02.json",
+          "kind": "instance-override"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_impact02.json",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Impact02'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Impact02.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_impact02.json",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Noise100_Dis'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Noise100_Dis.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_impact02.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_impact02.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_S5000_Sp_03",
+      "parent": {
+        "ObjectName": "Material'M_ColorMask'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_s5000_sp_03.json",
+          "kind": "instance-override"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_colormask.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_S5000_Sp_03'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_S5000_Sp_03.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_s5000_sp_03.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_s5000_sp_03.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Smoke64_A",
+      "parent": {
+        "ObjectName": "Material'M_RGBA_Suv1'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_RGBA_Suv1.0"
+      },
+      "parameters": {
+        "RGBATex_A": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Common/Materials/T_DummyRGBA8888.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_rgba_suv1.json",
+          "kind": "master-cached-default"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_smoke64_a.json",
+          "kind": "instance-override"
+        },
+        "RGBA_Tex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Smoke64_A'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Smoke64_A.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_smoke64_a.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Wave01",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_wave01.json",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Wave01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Wave01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_wave01.json",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Noise01_G'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Noise01_G.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_wave01.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\village\\materials\\mi_wave01.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_E5070_E",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\mi_e5070_e.json",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_E5070_01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_E5070_01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\mi_e5070_e.json",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Noise01_G'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Noise01_G.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\mi_e5070_e.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\mi_e5070_e.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Tornado",
+      "parent": {
+        "ObjectName": "Material'M_Grayscale_Suv1'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_Grayscale_Suv1.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\mi_tornado.json",
+          "kind": "instance-override"
+        },
+        "NoParallax_ZOffset": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\m_grayscale_suv1.json",
+          "kind": "master-cached-default"
+        },
+        "NoParallax_MovementFactor": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\m_grayscale_suv1.json",
+          "kind": "master-cached-default"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\mi_tornado.json",
+          "kind": "instance-override"
+        },
+        "GrayScaleTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Tornado01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Tornado01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\mi_tornado.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\mi_tornado.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Yugami100",
+      "parent": {
+        "ObjectName": "Material'M_Yugami100'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_Yugami100.0"
+      },
+      "parameters": {
+        "RadialGradientMask": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\mi_yugami100.json",
+          "kind": "instance-override"
+        },
+        "SpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\mi_yugami100.json",
+          "kind": "instance-override"
+        },
+        "SpeedY": {
+          "type": "scalar",
+          "value": 0.1,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\mi_yugami100.json",
+          "kind": "instance-override"
+        },
+        "NormalTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Noise512_N'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Noise512_N.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\mi_yugami100.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\flower\\materials\\mi_yugami100.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Beam01",
+      "parent": {
+        "ObjectName": "Material'M_Beam'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_Beam.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\mi_beam01.json",
+          "kind": "instance-override"
+        },
+        "WorldX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\mi_beam01.json",
+          "kind": "instance-override"
+        },
+        "Speed": {
+          "type": "vector",
+          "value": {
+            "R": 0.0,
+            "G": 2.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "00FF00"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\mi_beam01.json",
+          "kind": "instance-override"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Beam01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Beam01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\mi_beam01.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\mi_beam01.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Slash01",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.25,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\mi_slash01.json",
+          "kind": "instance-override"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\mi_slash01.json",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Slash01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Slash01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\mi_slash01.json",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Noise01_G'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Noise01_G.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\mi_slash01.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\mi_slash01.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Sword02",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\mi_sword02.json",
+          "kind": "instance-override"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\mi_sword02.json",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Sword02'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Sword02.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\mi_sword02.json",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Dissolve01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Dissolve01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\mi_sword02.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\mi_sword02.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Sword05",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\mi_sword05.json",
+          "kind": "instance-override"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\mi_sword05.json",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Sword05'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Sword05.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\mi_sword05.json",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Noise100_Dis'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Noise100_Dis.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\mi_sword05.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\headless\\materials\\mi_sword05.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Kegare01",
+      "parent": {
+        "ObjectName": "Material'M_ColorMask'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gas\\materials\\m_colormask.json",
+          "kind": "master-cached-default"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gas\\materials\\m_colormask.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Kegare01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Kegare01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gas\\materials\\mi_kegare01.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gas\\materials\\mi_kegare01.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Chew01",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\mi_chew01.json",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Chew01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Chew01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\mi_chew01.json",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Noise100_Dis'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Noise100_Dis.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\mi_chew01.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\mi_chew01.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Impact01",
+      "parent": {
+        "ObjectName": "Material'M_ColorMask'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_colormask.json",
+          "kind": "master-cached-default"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_colormask.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Impact'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Impact.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\mi_impact01.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\mi_impact01.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Swing01",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\mi_swing01.json",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Swing01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Swing01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\mi_swing01.json",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Noise01_G'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Noise01_G.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\mi_swing01.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\mi_swing01.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Swing02",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\mi_swing02.json",
+          "kind": "instance-override"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\mi_swing02.json",
+          "kind": "instance-override"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\mi_swing02.json",
+          "kind": "instance-override"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\mi_swing02.json",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Swing02'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Swing02.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\mi_swing02.json",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Dissolve01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Dissolve01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\mi_swing02.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\mi_swing02.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Swing03",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\mi_swing03.json",
+          "kind": "instance-override"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\mi_swing03.json",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Swing03'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Swing03.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\mi_swing03.json",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Noise01_G'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Noise01_G.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\mi_swing03.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\rise\\materials\\mi_swing03.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_BallAdd",
+      "parent": {
+        "ObjectName": "Material'M_PMaru'",
+        "ObjectPath": "/Game/_Zenith/Maps/AreaMaps/Swamp/Effects/M_PMaru.0"
+      },
+      "parameters": {
+        "RadialGradientDensity": {
+          "type": "scalar",
+          "value": 2.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\shield\\materials\\m_pmaru.json",
+          "kind": "master-cached-default"
+        },
+        "EmissiveColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\shield\\materials\\m_pmaru.json",
+          "kind": "master-cached-default"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\shield\\materials\\mi_balladd.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Additive"
+        },
+        "TwoSided": {
+          "value": false
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Return",
+      "parent": {
+        "ObjectName": "Material'M_ColorMask'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\shield\\materials\\m_colormask.json",
+          "kind": "master-cached-default"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\shield\\materials\\m_colormask.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Hahen_G'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Hahen_G.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\shield\\materials\\mi_return.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\shield\\materials\\mi_return.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Masked"
+        },
+        "TwoSided": {
+          "value": false
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_CampSmoke_A",
+      "parent": {
+        "ObjectName": "Material'M_ColorMask'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_colormask.json",
+          "kind": "master-cached-default"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_colormask.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_CampSmokeW_G'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_CampSmokeW_G.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_campsmoke_a.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_campsmoke_a.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Charge05",
+      "parent": {
+        "ObjectName": "Material'M_Radial'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_Radial.0"
+      },
+      "parameters": {
+        "TexRotateSpeed": {
+          "type": "scalar",
+          "value": 2.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "TexPanSpeed": {
+          "type": "scalar",
+          "value": -1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "MaskTileX": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_radial.json",
+          "kind": "master-cached-default"
+        },
+        "Blur": {
+          "type": "scalar",
+          "value": 1.5,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "NoiseTexScaleX": {
+          "type": "scalar",
+          "value": 5.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "NoiseStrength": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "NoiseTexScaleY": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_radial.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseRotateSpeed": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "TexScaleX": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "MaskSize": {
+          "type": "scalar",
+          "value": 5.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "TexScaleY": {
+          "type": "scalar",
+          "value": 2.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "NoisePanSpeed": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "MaskTileY": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_radial.json",
+          "kind": "master-cached-default"
+        },
+        "NomalNoiseTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Aura01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Aura01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "Tex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_P01AttackU_G'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_P01AttackU_G.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge05.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Charge07",
+      "parent": {
+        "ObjectName": "Material'M_Radial'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_Radial.0"
+      },
+      "parameters": {
+        "TexRotateSpeed": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge07.json",
+          "kind": "instance-override"
+        },
+        "TexPanSpeed": {
+          "type": "scalar",
+          "value": -2.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge07.json",
+          "kind": "instance-override"
+        },
+        "MaskTileX": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_radial.json",
+          "kind": "master-cached-default"
+        },
+        "Blur": {
+          "type": "scalar",
+          "value": 2.5,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge07.json",
+          "kind": "instance-override"
+        },
+        "NoiseTexScaleX": {
+          "type": "scalar",
+          "value": 2.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge07.json",
+          "kind": "instance-override"
+        },
+        "NoiseStrength": {
+          "type": "scalar",
+          "value": 3.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge07.json",
+          "kind": "instance-override"
+        },
+        "NoiseTexScaleY": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge07.json",
+          "kind": "instance-override"
+        },
+        "NoiseRotateSpeed": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge07.json",
+          "kind": "instance-override"
+        },
+        "TexScaleX": {
+          "type": "scalar",
+          "value": 8.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge07.json",
+          "kind": "instance-override"
+        },
+        "MaskSize": {
+          "type": "scalar",
+          "value": 6.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge07.json",
+          "kind": "instance-override"
+        },
+        "TexScaleY": {
+          "type": "scalar",
+          "value": 2.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge07.json",
+          "kind": "instance-override"
+        },
+        "NoisePanSpeed": {
+          "type": "scalar",
+          "value": -1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge07.json",
+          "kind": "instance-override"
+        },
+        "MaskTileY": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_radial.json",
+          "kind": "master-cached-default"
+        },
+        "NomalNoiseTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Aura01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Aura01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge07.json",
+          "kind": "instance-override"
+        },
+        "Tex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_E5070_01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_E5070_01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge07.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_charge07.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": false
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Nyoro",
+      "parent": {
+        "ObjectName": "Material'M_ColorMask'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 20.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_nyoro.json",
+          "kind": "instance-override"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_colormask.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Nyoro_G'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Nyoro_G.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_nyoro.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_nyoro.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Additive"
+        },
+        "TwoSided": {
+          "value": false
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_ProjectileLine01",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_projectileline01.json",
+          "kind": "instance-override"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_ProjectileLine01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_ProjectileLine01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_projectileline01.json",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Dissolve01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Dissolve01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_projectileline01.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_projectileline01.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_ProjectileLine02",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_projectileline02.json",
+          "kind": "instance-override"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_projectileline02.json",
+          "kind": "instance-override"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_projectileline02.json",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_ProjectileLine01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_ProjectileLine01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_projectileline02.json",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Dissolve02'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Dissolve02.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_projectileline02.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_projectileline02.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Ring",
+      "parent": {
+        "ObjectName": "Material'M_ColorMask'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_colormask.json",
+          "kind": "master-cached-default"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\m_colormask.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Ring'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Ring.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_ring.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\grave\\materials\\mi_ring.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Additive"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Sword03",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\mi_sword03.json",
+          "kind": "instance-override"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\mi_sword03.json",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Sword03'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Sword03.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\mi_sword03.json",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Noise100_Dis'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Noise100_Dis.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\mi_sword03.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\mi_sword03.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Sword04",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\mi_sword04.json",
+          "kind": "instance-override"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\mi_sword04.json",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Sword04'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Sword04.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\mi_sword04.json",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Dissolve01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Dissolve01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\mi_sword04.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\dog\\materials\\mi_sword04.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_E5081_A",
+      "parent": {
+        "ObjectName": "Material'M_ColorMask'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\mi_e5081_a.json",
+          "kind": "instance-override"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\m_colormask.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_E5081_A'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_E5081_A.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\mi_e5081_a.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\mi_e5081_a.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_ProjectileCore01",
+      "parent": {
+        "ObjectName": "Material'M_Radial'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_Radial.0"
+      },
+      "parameters": {
+        "TexRotateSpeed": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\mi_projectilecore01.json",
+          "kind": "instance-override"
+        },
+        "TexPanSpeed": {
+          "type": "scalar",
+          "value": -1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\mi_projectilecore01.json",
+          "kind": "instance-override"
+        },
+        "MaskTileX": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\m_radial.json",
+          "kind": "master-cached-default"
+        },
+        "Blur": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\mi_projectilecore01.json",
+          "kind": "instance-override"
+        },
+        "NoiseTexScaleX": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\mi_projectilecore01.json",
+          "kind": "instance-override"
+        },
+        "NoiseStrength": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\mi_projectilecore01.json",
+          "kind": "instance-override"
+        },
+        "NoiseTexScaleY": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\mi_projectilecore01.json",
+          "kind": "instance-override"
+        },
+        "NoiseRotateSpeed": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\mi_projectilecore01.json",
+          "kind": "instance-override"
+        },
+        "TexScaleX": {
+          "type": "scalar",
+          "value": 2.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\mi_projectilecore01.json",
+          "kind": "instance-override"
+        },
+        "MaskSize": {
+          "type": "scalar",
+          "value": 5.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\mi_projectilecore01.json",
+          "kind": "instance-override"
+        },
+        "TexScaleY": {
+          "type": "scalar",
+          "value": 2.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\mi_projectilecore01.json",
+          "kind": "instance-override"
+        },
+        "NoisePanSpeed": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\mi_projectilecore01.json",
+          "kind": "instance-override"
+        },
+        "MaskTileY": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\m_radial.json",
+          "kind": "master-cached-default"
+        },
+        "NomalNoiseTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Aura01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Aura01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\mi_projectilecore01.json",
+          "kind": "instance-override"
+        },
+        "Tex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Noise02_G'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Noise02_G.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\mi_projectilecore01.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\mi_projectilecore01.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": false
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Ring_03",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\mi_ring_03.json",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Ring02'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Ring02.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\mi_ring_03.json",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Dissolve01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Dissolve01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\mi_ring_03.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\mimic\\materials\\mi_ring_03.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_E2001_B",
+      "parent": {
+        "ObjectName": "Material'M_FakeYugami'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_FakeYugami.0"
+      },
+      "parameters": {
+        "SpeedX": {
+          "type": "scalar",
+          "value": 0.1,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\mi_e2001_b.json",
+          "kind": "instance-override"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.05,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\mi_e2001_b.json",
+          "kind": "instance-override"
+        },
+        "SpeedY": {
+          "type": "scalar",
+          "value": 0.5,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\mi_e2001_b.json",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Noise01_G'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Noise01_G.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\mi_e2001_b.json",
+          "kind": "instance-override"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_E2001_B'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_E2001_B.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\mi_e2001_b.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\mi_e2001_b.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Hahen100",
+      "parent": {
+        "ObjectName": "Material'M_DisolveMaster'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_DisolveMaster.0"
+      },
+      "parameters": {
+        "TilingV": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\m_disolvemaster.json",
+          "kind": "master-cached-default"
+        },
+        "TilingU": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\m_disolvemaster.json",
+          "kind": "master-cached-default"
+        },
+        "AlphaTest": {
+          "type": "scalar",
+          "value": 0.06,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\mi_hahen100.json",
+          "kind": "instance-override"
+        },
+        "RGBA_Tex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Hahen100_A'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Hahen100_A.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\mi_hahen100.json",
+          "kind": "instance-override"
+        },
+        "DisolveTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Hahen100_Dis'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Hahen100_Dis.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\mi_hahen100.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\mi_hahen100.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.1
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Hammer02",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\mi_hammer02.json",
+          "kind": "instance-override"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\mi_hammer02.json",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Hammer02'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Hammer02.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\mi_hammer02.json",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Dissolve01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Dissolve01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\mi_hammer02.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\mi_hammer02.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Hammer03",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\mi_hammer03.json",
+          "kind": "instance-override"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\mi_hammer03.json",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Hammer03'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Hammer03.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\mi_hammer03.json",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Noise100_Dis'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Noise100_Dis.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\mi_hammer03.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\new-spirits\\gargoyle\\materials\\mi_hammer03.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    }
+  ],
+  "textures": [
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_ballsoft_g.uasset",
+      "key": "t_ballsoft_g",
+      "file": "textures/t_ballsoft_g.bin",
+      "width": 64,
+      "height": 64,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "FD9B61EE6D364D09DB49189ADC1EAEDBEDE976E602706201EBA44B2F43308FBB",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_bow01_g.uasset",
+      "key": "t_bow01_g",
+      "file": "textures/t_bow01_g.bin",
+      "width": 512,
+      "height": 256,
+      "format": "PF_G8",
+      "mipCount": 10,
+      "sha256": "0FA3BCF34FD4C7051545C1749DF86DDAF838D466BF2AA9B35F18AF1D6634FE99",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_dissolve01.uasset",
+      "key": "t_dissolve01",
+      "file": "textures/t_dissolve01.bin",
+      "width": 64,
+      "height": 64,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "641D6C28797642C31FE4F2566D84A253CEC4FAFE43309E391A870D31979FF747",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_dummyrgba8888.uasset",
+      "key": "t_dummyrgba8888",
+      "file": "textures/t_dummyrgba8888.bin",
+      "width": 4,
+      "height": 4,
+      "format": "PF_DXT5",
+      "mipCount": 1,
+      "sha256": "2C196E395BE31C581C1DE27927B4A371D5C6888F7959244B59784DBE23DBDA6C",
+      "sRGB": true
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_hahen_g.uasset",
+      "key": "t_hahen_g",
+      "file": "textures/t_hahen_g.bin",
+      "width": 128,
+      "height": 128,
+      "format": "PF_G8",
+      "mipCount": 8,
+      "sha256": "068E4B4CF7B87D8C5B4B2E439EA3F7D51F32786B2C4E13E7CD35151C43ADF672",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_justguard.uasset",
+      "key": "t_justguard",
+      "file": "textures/t_justguard.bin",
+      "width": 1024,
+      "height": 1024,
+      "format": "PF_DXT1",
+      "mipCount": 1,
+      "sha256": "72805BABCD036297DE0871BE6AD59725B04C21C2B0E342F2037E931F85CE7F5A",
+      "sRGB": true
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_liquid.uasset",
+      "key": "t_liquid",
+      "file": "textures/t_liquid.bin",
+      "width": 512,
+      "height": 512,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "BDBDA68181345CFA25D8C93039B8A5387B23B91FF137E2317E7F93806988EFA8",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_triangle_g.uasset",
+      "key": "t_triangle_g",
+      "file": "textures/t_triangle_g.bin",
+      "width": 128,
+      "height": 128,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "6BB472472F6FAA7B73CCCD79261D2F709E3392CE16CE90808658990C74103B91",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_e2220_c.uasset",
+      "key": "t_e2220_c",
+      "file": "textures/t_e2220_c.bin",
+      "width": 128,
+      "height": 256,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "155C81487168C1D295CACBE06AD99AA0FE59B054222E45552762FE45FC054861",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_impact02.uasset",
+      "key": "t_impact02",
+      "file": "textures/t_impact02.bin",
+      "width": 256,
+      "height": 256,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "65878786FB658C5BD400CA22040206D37D711D65AA983B63E4BD1F0A2A5691A9",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_noise01_g.uasset",
+      "key": "t_noise01_g",
+      "file": "textures/t_noise01_g.bin",
+      "width": 128,
+      "height": 128,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "B584330B16B9D650E0DE06F49A1FD264E196C02540FA03AC3F8320FB50C1E6C3",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_noise01_rgb.uasset",
+      "key": "t_noise01_rgb",
+      "file": "textures/t_noise01_rgb.bin",
+      "width": 128,
+      "height": 128,
+      "format": "PF_DXT1",
+      "mipCount": 1,
+      "sha256": "0247DCE3B9A5463D8133ED1E671A70BCEF8F342FCA0BE071ED8214254E0EEAA7",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_noise100_dis.uasset",
+      "key": "t_noise100_dis",
+      "file": "textures/t_noise100_dis.bin",
+      "width": 128,
+      "height": 128,
+      "format": "PF_B8G8R8A8",
+      "mipCount": 1,
+      "sha256": "477644FB459B65625C5C6BB267C834AF8CA8B63B48FFCA0295BC5578C7735932",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_s5000_sp_03.uasset",
+      "key": "t_s5000_sp_03",
+      "file": "textures/t_s5000_sp_03.bin",
+      "width": 256,
+      "height": 512,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "448D4C95D2F175C3C3FC4C22BE32962B50AB47FB58671929BEE04DAA3EEE82BB",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_smoke64_a.uasset",
+      "key": "t_smoke64_a",
+      "file": "textures/t_smoke64_a.bin",
+      "width": 512,
+      "height": 512,
+      "format": "PF_DXT5",
+      "mipCount": 1,
+      "sha256": "A7B6E6C900BD0825663F80133E69ED3CA7276AA8D5D6830E1B9BC912F8ED0CA6",
+      "sRGB": true
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_wave01.uasset",
+      "key": "t_wave01",
+      "file": "textures/t_wave01.bin",
+      "width": 128,
+      "height": 512,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "3B34C64C388C2F9BD21DB4D48781329729BC4AF57BB35ECFCEFEF378EC669349",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_e5070_01.uasset",
+      "key": "t_e5070_01",
+      "file": "textures/t_e5070_01.bin",
+      "width": 128,
+      "height": 512,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "13B26F9D5E3147BE002C21FD6DAE9B261C3D13E0D0F4ED6C03C9A5B1A20FB6B1",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_noise512_n.uasset",
+      "key": "t_noise512_n",
+      "file": "textures/t_noise512_n.bin",
+      "width": 512,
+      "height": 512,
+      "format": "PF_BC5",
+      "mipCount": 10,
+      "sha256": "52EFFF6F827514BBE82771020D39E98A8CB1706C49DC38659E29AE6861C22ACE",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_tornado01.uasset",
+      "key": "t_tornado01",
+      "file": "textures/t_tornado01.bin",
+      "width": 1024,
+      "height": 1024,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "EEC8D816FCEB7F38F497D5B800AD6E6E5538FA6D72F9B5349327F8537FBD8724",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_beam01.uasset",
+      "key": "t_beam01",
+      "file": "textures/t_beam01.bin",
+      "width": 128,
+      "height": 128,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "760A199D501E06E7C4CA12DF5BD0D8AC63795BBB08A46D0057407676EAF3CEF0",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_slash01.uasset",
+      "key": "t_slash01",
+      "file": "textures/t_slash01.bin",
+      "width": 256,
+      "height": 128,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "1218FB4635B7297FD5D5AF4A4F2EB80E5677F54270DEBAB87803F879A3818FEB",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_sword02.uasset",
+      "key": "t_sword02",
+      "file": "textures/t_sword02.bin",
+      "width": 512,
+      "height": 256,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "0BA8471BE29C71E30D7EEC9AD6F4207AC5C570B226A20A3DE057D49CEDE4855E",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_sword05.uasset",
+      "key": "t_sword05",
+      "file": "textures/t_sword05.bin",
+      "width": 256,
+      "height": 128,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "71FA3A04207510201E096A6DA61ABDD104E4D16CEE0040C256A955A3782FF583",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_kegare01.uasset",
+      "key": "t_kegare01",
+      "file": "textures/t_kegare01.bin",
+      "width": 256,
+      "height": 256,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "2431A8F914C55842FCC2251FA674643A393AB10856A85ADB1FE4D436DAD6CF9F",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_chew01.uasset",
+      "key": "t_chew01",
+      "file": "textures/t_chew01.bin",
+      "width": 256,
+      "height": 128,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "853500AE3BE167228376AF2CBB226FACC73E569A867AACBBC82D7BE64D46E7D9",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_impact.uasset",
+      "key": "t_impact",
+      "file": "textures/t_impact.bin",
+      "width": 256,
+      "height": 512,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "B7114AE31E5E32A5E8B5754AEBBF4299CB2C43B9E579CC1819E9235ACC9ECF0F",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_swing01.uasset",
+      "key": "t_swing01",
+      "file": "textures/t_swing01.bin",
+      "width": 256,
+      "height": 128,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "47E32541F6003BCE2DC258FB1DB5C452EFA7C6CE97731E2E5D61FB40CD07AA51",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_swing02.uasset",
+      "key": "t_swing02",
+      "file": "textures/t_swing02.bin",
+      "width": 256,
+      "height": 128,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "CA55A2970615028F66D8AB53874F8240345064D661BDCF8B5626B640249534D7",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_swing03.uasset",
+      "key": "t_swing03",
+      "file": "textures/t_swing03.bin",
+      "width": 256,
+      "height": 128,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "8FC7B848119D7C7A27D96830C5DFDAD87A444FD965690EDF7779C616138F5E7E",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_aura01.uasset",
+      "key": "t_aura01",
+      "file": "textures/t_aura01.bin",
+      "width": 128,
+      "height": 128,
+      "format": "PF_BC5",
+      "mipCount": 1,
+      "sha256": "184BD4C72AE152C6FDA22AFDEF63355AA0966D9A65F859B1BC76B022137B4E35",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_campsmokew_g.uasset",
+      "key": "t_campsmokew_g",
+      "file": "textures/t_campsmokew_g.bin",
+      "width": 256,
+      "height": 256,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "F337FF4BF3FD650EA3AC35705D72743D845E3B8E013CAC5700F1506461484F96",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_dissolve02.uasset",
+      "key": "t_dissolve02",
+      "file": "textures/t_dissolve02.bin",
+      "width": 64,
+      "height": 64,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "76F741860D78DB3D0648436E61F58C8E84EE19E03983E47C744A5D5E4319A8F6",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_nyoro_g.uasset",
+      "key": "t_nyoro_g",
+      "file": "textures/t_nyoro_g.bin",
+      "width": 256,
+      "height": 256,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "0C91EEB1DB0AB45EFD0096AF4AF63A4D9ADDE7BC3E2F0F694C5A7E4093495837",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_p01attacku_g.uasset",
+      "key": "t_p01attacku_g",
+      "file": "textures/t_p01attacku_g.bin",
+      "width": 512,
+      "height": 256,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "91C3EB06AC33A742B3ACF24B98B9DF018E1D30E61F883023481CFFCF89B1CE2C",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_projectileline01.uasset",
+      "key": "t_projectileline01",
+      "file": "textures/t_projectileline01.bin",
+      "width": 128,
+      "height": 128,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "C8CCC394190BD628709A02DAD6F12D39BFFC6C6CC31EA8571CF2506989885699",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_ring.uasset",
+      "key": "t_ring",
+      "file": "textures/t_ring.bin",
+      "width": 256,
+      "height": 256,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "0E86259EEE0ACEF24F4DF636423F85D251BADC5DFC289C9F96A7FC30D7160983",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_sword03.uasset",
+      "key": "t_sword03",
+      "file": "textures/t_sword03.bin",
+      "width": 512,
+      "height": 256,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "814433FAE6CA31DFEF6200F15965D58E0C75050AF8C7F6DEBAC980C88FDFF2C2",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_sword04.uasset",
+      "key": "t_sword04",
+      "file": "textures/t_sword04.bin",
+      "width": 512,
+      "height": 256,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "E769E35518B9DE7B12CD6A595989A67765F6A86E2723BC91CCFB4011031ECF9F",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_e5081_a.uasset",
+      "key": "t_e5081_a",
+      "file": "textures/t_e5081_a.bin",
+      "width": 256,
+      "height": 256,
+      "format": "PF_DXT1",
+      "mipCount": 1,
+      "sha256": "A2C168F7B33AD6392BDD1875C9850751AC9C641B7F668215285DB486E994F94C",
+      "sRGB": true
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_noise02_g.uasset",
+      "key": "t_noise02_g",
+      "file": "textures/t_noise02_g.bin",
+      "width": 64,
+      "height": 64,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "246DC5B6CFB8FAD450ED7E4B76856EA40E37415541779BECD1FE2F17A13DA410",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_ring02.uasset",
+      "key": "t_ring02",
+      "file": "textures/t_ring02.bin",
+      "width": 256,
+      "height": 256,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "A50BB3CDB7BD6253714154F8DEE5D95E5A8EFD9DEC2C3473C20C9E8AB89DD1CD",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_e2001_b.uasset",
+      "key": "t_e2001_b",
+      "file": "textures/t_e2001_b.bin",
+      "width": 256,
+      "height": 512,
+      "format": "PF_DXT1",
+      "mipCount": 1,
+      "sha256": "F3D31E4CD2FB4845B6E4006D368E48C666FD2DD948991DA52E605533459B94F5",
+      "sRGB": true
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_hahen100_a.uasset",
+      "key": "t_hahen100_a",
+      "file": "textures/t_hahen100_a.bin",
+      "width": 128,
+      "height": 128,
+      "format": "PF_DXT5",
+      "mipCount": 8,
+      "sha256": "63E1B46DF95CF2985607A28C883ABC3A45AA2BB149B4133DCFC6EAAFCAD34CC0",
+      "sRGB": true
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_hahen100_dis.uasset",
+      "key": "t_hahen100_dis",
+      "file": "textures/t_hahen100_dis.bin",
+      "width": 256,
+      "height": 256,
+      "format": "PF_B8G8R8A8",
+      "mipCount": 9,
+      "sha256": "4D29F71F58DF9E1E86D36E42DBD5DDA45234A83263E4A7BCED5028A58557CF52",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_hammer02.uasset",
+      "key": "t_hammer02",
+      "file": "textures/t_hammer02.bin",
+      "width": 512,
+      "height": 256,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "002482195C7F1910AEC1D3E97095F70654B6682CF79DD8203F98A6A857D2244A",
+      "sRGB": false
+    },
+    {
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_hammer03.uasset",
+      "key": "t_hammer03",
+      "file": "textures/t_hammer03.bin",
+      "width": 512,
+      "height": 256,
+      "format": "PF_G8",
+      "mipCount": 1,
+      "sha256": "3421B14D306947C9D178D29EBFBCB8810F18A406CAEC0C7769205359372601CD",
+      "sRGB": false
+    }
+  ]
+}

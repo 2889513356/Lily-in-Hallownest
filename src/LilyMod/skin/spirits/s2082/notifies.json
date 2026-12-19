@@ -1,0 +1,326 @@
+{
+  "attack_A": [
+    {
+      "time": 0.2338082,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'stab-lance-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Common/Stab/stab-lance-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.2347525,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2082_A'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2082_A.145"
+        },
+        "LocationOffset": {
+          "X": 20.0,
+          "Y": 0.0,
+          "Z": 75.0
+        },
+        "RotationOffset": {
+          "Pitch": 80.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": 0.7,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.24438888,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'bow-stance'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Common/Bow/bow-stance.0"
+        }
+      }
+    }
+  ],
+  "run": [
+    {
+      "time": 0.0,
+      "type": "SpineAnimNotify_PlayStep_C",
+      "properties": {}
+    },
+    {
+      "time": 0.0,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'step-dog-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/Movements/step-dog-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.13252114,
+      "type": "SpineAnimNotify_PlayStep_C",
+      "properties": {}
+    },
+    {
+      "time": 0.49991715,
+      "type": "SpineAnimNotify_PlayStep_C",
+      "properties": {}
+    },
+    {
+      "time": 0.50099456,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'step-dog-02'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/Movements/step-dog-02.0"
+        }
+      }
+    },
+    {
+      "time": 0.59903866,
+      "type": "SpineAnimNotify_PlayStep_C",
+      "properties": {}
+    }
+  ],
+  "idle": [],
+  "landing": [
+    {
+      "time": 0.0015865092,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'step-dog-02'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/Movements/step-dog-02.0"
+        }
+      }
+    },
+    {
+      "time": 0.0021634216,
+      "type": "SpineAnimNotify_PlayStep_C",
+      "properties": {}
+    }
+  ],
+  "jump_down": [],
+  "jump_apex": [],
+  "run_turn": [],
+  "attack_A_Lv2": [
+    {
+      "time": 0.233808,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'stab-lance-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Common/Stab/stab-lance-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.234753,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2082_A'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2082_A.145"
+        },
+        "LocationOffset": {
+          "X": 20.0,
+          "Y": 0.0,
+          "Z": 75.0
+        },
+        "RotationOffset": {
+          "Pitch": 80.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": 0.7,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.244389,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'bow-stance'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Common/Bow/bow-stance.0"
+        }
+      }
+    },
+    {
+      "time": 0.34874356,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'magic-shot-heavy'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Magic/magic-shot-heavy.0"
+        }
+      }
+    },
+    {
+      "time": 0.36518556,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5000_C'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5000_C.84"
+        },
+        "LocationOffset": {
+          "X": -10.0,
+          "Y": 0.0,
+          "Z": 40.0
+        },
+        "RotationOffset": {
+          "Pitch": 20.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": 0.6,
+          "Y": 1.0,
+          "Z": 0.6
+        },
+        "bAttachToBone": true
+      }
+    }
+  ],
+  "attack_A_Lv3": [
+    {
+      "time": 0.233808,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'stab-lance-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Common/Stab/stab-lance-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.234753,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2082_A'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2082_A.145"
+        },
+        "LocationOffset": {
+          "X": 20.0,
+          "Y": 0.0,
+          "Z": 75.0
+        },
+        "RotationOffset": {
+          "Pitch": 80.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": 0.7,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.244389,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'bow-stance'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Common/Bow/bow-stance.0"
+        }
+      }
+    },
+    {
+      "time": 0.2985522,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'hammer-swing-heavy'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5050/hammer-swing-heavy.0"
+        }
+      }
+    },
+    {
+      "time": 0.33316693,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5000_C'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5000_C.84"
+        },
+        "LocationOffset": {
+          "X": -40.0,
+          "Y": 0.0,
+          "Z": 40.0
+        },
+        "RotationOffset": {
+          "Pitch": 20.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": 0.6,
+          "Y": 1.0,
+          "Z": 0.6
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.42922285,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5000_C'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5000_C.84"
+        },
+        "LocationOffset": {
+          "X": -20.0,
+          "Y": 0.0,
+          "Z": 50.0
+        },
+        "Scale": {
+          "X": 0.8,
+          "Y": 1.0,
+          "Z": 0.4
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.43095356,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'magic-shot-heavy'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Magic/magic-shot-heavy.0"
+        }
+      }
+    },
+    {
+      "time": 0.43181893,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'archemist-attack-04'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5081/archemist-attack-04.0"
+        }
+      }
+    }
+  ],
+  "rest": []
+}

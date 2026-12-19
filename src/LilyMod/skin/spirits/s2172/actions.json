@@ -1,0 +1,211 @@
+{
+  "attack": {
+    "Animations": [
+      {
+        "AnimationName": "attack_A_Lv2",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": true,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_Flying",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "AbilityTimeline": {
+      "Entries": [
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2172_Default_LV2_1_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2172_Inferior/AbilityHitbox_s2172_Default_LV2_1.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.38
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 100.0,
+                "Y": 0.0,
+                "Z": 80.0
+              },
+              "Scale3D": {
+                "X": 2.5,
+                "Y": 1.0,
+                "Z": 4.6
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::Feet",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.24,
+          "To": 0.84,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        }
+      ]
+    }
+  },
+  "summon": {
+    "SpiritClass": {
+      "ObjectName": "BlueprintGeneratedClass'BP_s2172_Inferior_C'",
+      "ObjectPath": "/Game/_Zenith/Characters/s2172_Inferior/BP_s2172_Inferior.0"
+    },
+    "SpiritCommandList": {
+      "AvailableCommands": [
+        {
+          "Conditions": [],
+          "CommandActionClasses": [
+            {
+              "ObjectName": "BlueprintGeneratedClass'CA_s2172_Attack_LV2_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/CommandActions/Spirits/s2172_Inferior/CA_s2172_Attack_LV2.0"
+            }
+          ]
+        }
+      ]
+    },
+    "SettingsSummon": {
+      "LocationOffset": {
+        "X": -10.0,
+        "Y": 0.0,
+        "Z": 0.0
+      }
+    },
+    "SettingsSummonCastLimit": {
+      "CastLimitType": "ECommandSummonLimitType::CastCount",
+      "MaxCastCount": 14
+    },
+    "Animations": [
+      {
+        "AnimationName": "attack_DEFAULT_B",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": true,
+        "StartTime": 0.0,
+        "EndTime": 1.2,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_Flying",
+        "MovementModeToSetOnEnd": "MOVE_Falling",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "MoveInputToForceEnd": 0.0,
+    "bResetVelocity": true,
+    "StateTimeline": {
+      "StateEntries": [
+        {
+          "State": {
+            "ObjectName": "BlueprintGeneratedClass'STATE_LockInput_ALL_C'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/States/STATE_LockInput_ALL.0"
+          },
+          "From": 0.0,
+          "To": 0.7
+        },
+        {
+          "State": {
+            "ObjectName": "BlueprintGeneratedClass'STATE_LockMoveInput_C'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/States/STATE_LockMoveInput.0"
+          },
+          "From": 0.0,
+          "To": 0.7
+        },
+        {
+          "State": {
+            "ObjectName": "Class'StateIgnoreGravity'",
+            "ObjectPath": "/Script/Zenith"
+          },
+          "From": 0.0,
+          "To": 0.0
+        },
+        {
+          "State": {
+            "ObjectName": "Class'StateInvincible'",
+            "ObjectPath": "/Script/Zenith"
+          },
+          "From": 0.0,
+          "To": 0.0
+        }
+      ]
+    },
+    "MoveTimeline": {
+      "MoveEntries": [
+        {
+          "MoveCurve": {
+            "ObjectName": "CurveFloat'Curve_Summon_EaseOut'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/Curves/Curve_Summon_EaseOut.0"
+          },
+          "MoveVelocity": {
+            "X": 700.0,
+            "Y": 0.0,
+            "Z": 1600.0
+          },
+          "From": 0.24,
+          "To": 1.0
+        }
+      ]
+    },
+    "RecastTime": 3.0,
+    "MaxAirborneExecutionCount": 1
+  },
+  "curve": [
+    {
+      "InterpMode": "RCIM_Cubic",
+      "TangentMode": "RCTM_User",
+      "TangentWeightMode": "RCTWM_WeightedNone",
+      "Time": 0.0,
+      "Value": 1.0,
+      "ArriveTangent": -3.2951722,
+      "ArriveTangentWeight": 0.0,
+      "LeaveTangent": -3.2951722,
+      "LeaveTangentWeight": 0.0
+    },
+    {
+      "InterpMode": "RCIM_Cubic",
+      "TangentMode": "RCTM_Auto",
+      "TangentWeightMode": "RCTWM_WeightedNone",
+      "Time": 1.0,
+      "Value": 0.0,
+      "ArriveTangent": 0.0,
+      "ArriveTangentWeight": 0.0,
+      "LeaveTangent": 0.0,
+      "LeaveTangentWeight": 0.0
+    }
+  ]
+}

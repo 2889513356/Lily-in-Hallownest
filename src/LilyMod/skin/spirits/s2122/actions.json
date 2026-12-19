@@ -1,0 +1,145 @@
+{
+  "attack": {
+    "Animations": [
+      {
+        "AnimationName": "attack_A",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": true,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "StateTimeline": {
+      "StateEntries": [
+        {
+          "State": {
+            "ObjectName": "Class'StateIgnoreGravity'",
+            "ObjectPath": "/Script/Zenith"
+          },
+          "From": 0.0,
+          "To": 0.0
+        }
+      ]
+    },
+    "AbilityTimeline": {
+      "Entries": [
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2122_Gas_LV3_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2122_Fungus/AbilityHitbox_s2122_Gas_LV3.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.35
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 280.0,
+                "Y": 0.0,
+                "Z": -30.0
+              },
+              "Scale3D": {
+                "X": 5.6,
+                "Y": 1.0,
+                "Z": 2.6
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": true
+          },
+          "From": 0.6,
+          "To": 0.0,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        }
+      ]
+    }
+  },
+  "summon": {
+    "SpiritClass": {
+      "ObjectName": "BlueprintGeneratedClass'BP_s2122_Fungus_C'",
+      "ObjectPath": "/Game/_Zenith/Characters/s2122_Fungus/BP_s2122_Fungus.0"
+    },
+    "SpiritCommandList": {
+      "AvailableCommands": [
+        {
+          "Conditions": [],
+          "CommandActionClasses": [
+            {
+              "ObjectName": "BlueprintGeneratedClass'CA_s2122_Attack_LV3_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/CommandActions/Spirits/s2122_Fungus/CA_s2122_Attack_LV3.0"
+            }
+          ]
+        }
+      ]
+    },
+    "SettingsSummon": {
+      "LocationOffset": {
+        "X": 50.0,
+        "Y": 0.0,
+        "Z": 0.0
+      }
+    },
+    "SettingsSummonCastLimit": {
+      "CastLimitType": "ECommandSummonLimitType::CastCount",
+      "MaxCastCount": 12
+    },
+    "RecastTime": 6.0
+  },
+  "hitBase": {
+    "RetriggerContactAfter": 0.6,
+    "SkipCollisionIfTargetHasAnyStates": [],
+    "RootSceneComponent": {
+      "ObjectName": "SceneComponent'Default__AbilityHitbox_s2122_Gas_C:Root'",
+      "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2122_Fungus/AbilityHitbox_s2122_Gas.14"
+    },
+    "MaxExecutionTime": 4.2,
+    "bCanBeJustGuarded": false,
+    "RootComponent": {
+      "ObjectName": "SceneComponent'Default__AbilityHitbox_s2122_Gas_C:Root'",
+      "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2122_Fungus/AbilityHitbox_s2122_Gas.14"
+    }
+  },
+  "hitLevel": {
+    "RootSceneComponent": {
+      "ObjectName": "SceneComponent'Default__AbilityHitbox_s2122_Gas_LV3_C:Root'",
+      "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2122_Fungus/AbilityHitbox_s2122_Gas_LV3.5"
+    },
+    "RootComponent": {
+      "ObjectName": "SceneComponent'Default__AbilityHitbox_s2122_Gas_LV3_C:Root'",
+      "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2122_Fungus/AbilityHitbox_s2122_Gas_LV3.5"
+    }
+  }
+}

@@ -1,0 +1,391 @@
+
+s2032_Big_Knight.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+s2032_Big_Knight/Arm_A_L
+  rotate: false
+  xy: 1155, 788
+  size: 121, 218
+  orig: 124, 219
+  offset: 0, 1
+  index: -1
+s2032_Big_Knight/Arm_A_L_F
+  rotate: false
+  xy: 208, 371
+  size: 121, 225
+  orig: 121, 225
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Belt
+  rotate: false
+  xy: 1487, 263
+  size: 227, 157
+  orig: 227, 157
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Besague_L
+  rotate: false
+  xy: 1520, 1663
+  size: 112, 123
+  orig: 114, 125
+  offset: 2, 0
+  index: -1
+s2032_Big_Knight/Besague_R
+  rotate: false
+  xy: 2, 1596
+  size: 43, 72
+  orig: 44, 78
+  offset: 1, 4
+  index: -1
+s2032_Big_Knight/Bust
+  rotate: false
+  xy: 525, 90
+  size: 390, 404
+  orig: 390, 404
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Elbow_A_L_F
+  rotate: false
+  xy: 2, 1670
+  size: 46, 106
+  orig: 46, 106
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Elbow_A_L_F_B
+  rotate: false
+  xy: 811, 6
+  size: 110, 107
+  orig: 110, 108
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Elbow_R
+  rotate: false
+  xy: 1596, 403
+  size: 87, 91
+  orig: 87, 91
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Eye
+  rotate: false
+  xy: 416, 1898
+  size: 79, 35
+  orig: 82, 37
+  offset: 1, 2
+  index: -1
+s2032_Big_Knight/Foot_L
+  rotate: false
+  xy: 1364, 1574
+  size: 113, 136
+  orig: 113, 138
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Foot_R
+  rotate: false
+  xy: 1537, 199
+  size: 169, 106
+  orig: 169, 106
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Hand_L
+  rotate: false
+  xy: 2, 837
+  size: 98, 111
+  orig: 98, 111
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Hand_R
+  rotate: false
+  xy: 625, 974
+  size: 87, 92
+  orig: 87, 95
+  offset: 0, 1
+  index: -1
+s2032_Big_Knight/Head
+  rotate: false
+  xy: 1435, 925
+  size: 124, 143
+  orig: 127, 155
+  offset: 0, 2
+  index: -1
+s2032_Big_Knight/Helm
+  rotate: false
+  xy: 1347, 1358
+  size: 189, 214
+  orig: 189, 216
+  offset: 0, 2
+  index: -1
+s2032_Big_Knight/Helm_Mohican_B
+  rotate: false
+  xy: 1496, 785
+  size: 115, 165
+  orig: 117, 168
+  offset: 0, 2
+  index: -1
+s2032_Big_Knight/Helm_Mohican_F
+  rotate: false
+  xy: 1238, 949
+  size: 144, 192
+  orig: 144, 196
+  offset: 0, 4
+  index: -1
+s2032_Big_Knight/Hip
+  rotate: false
+  xy: 1137, 1733
+  size: 267, 199
+  orig: 267, 199
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Hip_A_B
+  rotate: false
+  xy: 547, 466
+  size: 550, 545
+  orig: 551, 545
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Hip_A_C
+  rotate: false
+  xy: 902, 12
+  size: 331, 216
+  orig: 331, 217
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Hip_A_L
+  rotate: false
+  xy: 2, 338
+  size: 294, 561
+  orig: 296, 562
+  offset: 0, 1
+  index: -1
+s2032_Big_Knight/Hip_A_R
+  rotate: false
+  xy: 1452, 1430
+  size: 131, 502
+  orig: 131, 502
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Hip_Cloth
+  rotate: false
+  xy: 853, 215
+  size: 383, 267
+  orig: 384, 269
+  offset: 1, 2
+  index: -1
+s2032_Big_Knight/Knee_L
+  rotate: false
+  xy: 1440, 1069
+  size: 130, 163
+  orig: 130, 163
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Knee_R
+  rotate: false
+  xy: 1070, 806
+  size: 100, 151
+  orig: 100, 151
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Large sword_Blade
+  rotate: false
+  xy: 290, 67
+  size: 266, 815
+  orig: 266, 815
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Large sword_Grip
+  rotate: false
+  xy: 509, 495
+  size: 91, 277
+  orig: 91, 277
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Large sword_Guard_01
+  rotate: false
+  xy: 531, 21
+  size: 267, 62
+  orig: 267, 62
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Large sword_Guard_02
+  rotate: false
+  xy: 251, 6
+  size: 266, 59
+  orig: 266, 59
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Large_Shield
+  rotate: false
+  xy: 2, 880
+  size: 554, 1052
+  orig: 554, 1052
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Lowarm_A_R
+  rotate: false
+  xy: 1448, 376
+  size: 149, 179
+  orig: 149, 179
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Lowarm_L
+  rotate: false
+  xy: 1558, 12
+  size: 110, 115
+  orig: 110, 115
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Lowarm_R
+  rotate: false
+  xy: 1482, 1781
+  size: 122, 152
+  orig: 122, 153
+  offset: 0, 1
+  index: -1
+s2032_Big_Knight/Lowleg_L
+  rotate: false
+  xy: 1395, 543
+  size: 136, 286
+  orig: 136, 287
+  offset: 0, 1
+  index: -1
+s2032_Big_Knight/Lowleg_R
+  rotate: false
+  xy: 503, 1396
+  size: 116, 258
+  orig: 116, 259
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Mantle_B
+  rotate: false
+  xy: 526, 993
+  size: 615, 939
+  orig: 615, 939
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Mantle_F
+  rotate: false
+  xy: 1173, 207
+  size: 274, 905
+  orig: 274, 905
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Neck
+  rotate: false
+  xy: 1443, 1242
+  size: 176, 117
+  orig: 176, 117
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Neck_A_B
+  rotate: false
+  xy: 18, 4
+  size: 245, 112
+  orig: 245, 125
+  offset: 0, 11
+  index: -1
+s2032_Big_Knight/Neck_A_F
+  rotate: false
+  xy: 1524, 526
+  size: 179, 75
+  orig: 180, 78
+  offset: 1, 2
+  index: -1
+s2032_Big_Knight/Neck_A_side_L
+  rotate: false
+  xy: 2, 239
+  size: 103, 123
+  orig: 103, 143
+  offset: 0, 20
+  index: -1
+s2032_Big_Knight/Shouder_A_R_B
+  rotate: false
+  xy: 1219, 1096
+  size: 244, 298
+  orig: 244, 298
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Shoulder_A_L
+  rotate: false
+  xy: 1122, 1384
+  size: 249, 344
+  orig: 249, 344
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Shoulder_A_L_F
+  rotate: false
+  xy: 1013, 464
+  size: 267, 355
+  orig: 267, 355
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Shoulder_A_R_F
+  rotate: false
+  xy: 1546, 977
+  size: 93, 253
+  orig: 95, 261
+  offset: 1, 1
+  index: -1
+s2032_Big_Knight/Skirt
+  rotate: false
+  xy: 1052, 978
+  size: 187, 464
+  orig: 188, 464
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Uparm_A_L
+  rotate: false
+  xy: 1384, 23
+  size: 172, 147
+  orig: 173, 147
+  offset: 1, 0
+  index: -1
+s2032_Big_Knight/Uparm_A_L_B
+  rotate: false
+  xy: 2, 1871
+  size: 56, 62
+  orig: 58, 65
+  offset: 0, 1
+  index: -1
+s2032_Big_Knight/Uparm_A_R
+  rotate: false
+  xy: 1428, 147
+  size: 150, 129
+  orig: 150, 131
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Uparm_L
+  rotate: false
+  xy: 517, 1043
+  size: 158, 312
+  orig: 158, 312
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Uparm_R
+  rotate: false
+  xy: 1333, 258
+  size: 164, 284
+  orig: 164, 287
+  offset: 0, 2
+  index: -1
+s2032_Big_Knight/Uparm_R_B
+  rotate: false
+  xy: 2, 1553
+  size: 46, 44
+  orig: 46, 47
+  offset: 0, 1
+  index: -1
+s2032_Big_Knight/Upleg_L
+  rotate: false
+  xy: 81, 61
+  size: 177, 333
+  orig: 177, 334
+  offset: 0, 0
+  index: -1
+s2032_Big_Knight/Upleg_R
+  rotate: false
+  xy: 1231, 22
+  size: 152, 299
+  orig: 153, 301
+  offset: 0, 2
+  index: -1

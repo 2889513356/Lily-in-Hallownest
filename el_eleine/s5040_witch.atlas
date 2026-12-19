@@ -1,0 +1,510 @@
+
+s5040_Witch.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_common/Arm_Hair_L
+  rotate: false
+  xy: 894, 21
+  size: 415, 226
+  orig: 415, 226
+  offset: 0, 0
+  index: -1
+_common/Arm_Hair_L_Tip
+  rotate: false
+  xy: 567, 652
+  size: 160, 120
+  orig: 160, 120
+  offset: 0, 0
+  index: -1
+_common/Arm_Hair_R
+  rotate: false
+  xy: 940, 743
+  size: 263, 421
+  orig: 263, 421
+  offset: 0, 0
+  index: -1
+_common/Bust
+  rotate: false
+  xy: 1420, 596
+  size: 165, 201
+  orig: 165, 201
+  offset: 0, 0
+  index: -1
+_common/Cape_B
+  rotate: false
+  xy: 2, 274
+  size: 513, 397
+  orig: 513, 397
+  offset: 0, 0
+  index: -1
+_common/Cape_Collar
+  rotate: false
+  xy: 2, 447
+  size: 183, 125
+  orig: 183, 125
+  offset: 0, 0
+  index: -1
+_common/Cape_L
+  rotate: false
+  xy: 1081, 524
+  size: 297, 483
+  orig: 297, 483
+  offset: 0, 0
+  index: -1
+_common/Cape_R
+  rotate: false
+  xy: 944, 1764
+  size: 153, 76
+  orig: 153, 76
+  offset: 0, 0
+  index: -1
+_common/Face_01
+  rotate: false
+  xy: 2, 1278
+  size: 96, 79
+  orig: 96, 79
+  offset: 0, 0
+  index: -1
+_common/Face_02
+  rotate: false
+  xy: 592, 1253
+  size: 96, 79
+  orig: 96, 79
+  offset: 0, 0
+  index: -1
+_common/Face_03
+  rotate: false
+  xy: 690, 1253
+  size: 96, 79
+  orig: 96, 79
+  offset: 0, 0
+  index: -1
+_common/Face_Light_01
+  rotate: false
+  xy: 821, 1085
+  size: 96, 79
+  orig: 96, 79
+  offset: 0, 0
+  index: -1
+_common/Face_Light_02
+  rotate: false
+  xy: 1419, 1761
+  size: 96, 79
+  orig: 96, 79
+  offset: 0, 0
+  index: -1
+_common/Face_Light_03
+  rotate: false
+  xy: 1167, 886
+  size: 96, 79
+  orig: 96, 79
+  offset: 0, 0
+  index: -1
+_common/Foot_L
+  rotate: false
+  xy: 468, 968
+  size: 69, 145
+  orig: 69, 145
+  offset: 0, 0
+  index: -1
+_common/Foot_R
+  rotate: false
+  xy: 2, 769
+  size: 86, 142
+  orig: 86, 142
+  offset: 0, 0
+  index: -1
+_common/Hair_B_01
+  rotate: false
+  xy: 787, 141
+  size: 401, 414
+  orig: 401, 414
+  offset: 0, 0
+  index: -1
+_common/Hair_B_02
+  rotate: false
+  xy: 2, 1250
+  size: 545, 590
+  orig: 545, 590
+  offset: 0, 0
+  index: -1
+_common/Hair_C_01
+  rotate: false
+  xy: 2, 1359
+  size: 91, 158
+  orig: 91, 158
+  offset: 0, 0
+  index: -1
+_common/Hair_L_01
+  rotate: false
+  xy: 393, 1251
+  size: 50, 135
+  orig: 50, 135
+  offset: 0, 0
+  index: -1
+_common/Hair_L_02
+  rotate: false
+  xy: 1534, 218
+  size: 99, 311
+  orig: 99, 311
+  offset: 0, 0
+  index: -1
+_common/Hair_L_03
+  rotate: false
+  xy: 790, 1251
+  size: 197, 246
+  orig: 197, 246
+  offset: 0, 0
+  index: -1
+_common/Hair_R_01
+  rotate: false
+  xy: 492, 447
+  size: 76, 140
+  orig: 76, 140
+  offset: 0, 0
+  index: -1
+_common/Hair_R_02
+  rotate: false
+  xy: 1597, 350
+  size: 82, 302
+  orig: 82, 302
+  offset: 0, 0
+  index: -1
+_common/Hair_R_03
+  rotate: false
+  xy: 1528, 679
+  size: 157, 246
+  orig: 160, 247
+  offset: 0, 0
+  index: -1
+_common/Hand_L_01
+  rotate: false
+  xy: 296, 872
+  size: 90, 112
+  orig: 90, 112
+  offset: 0, 0
+  index: -1
+_common/Hand_L_02
+  rotate: false
+  xy: 1024, 1061
+  size: 76, 99
+  orig: 76, 99
+  offset: 0, 0
+  index: -1
+_common/Hand_R_01
+  rotate: false
+  xy: 1050, 708
+  size: 130, 85
+  orig: 130, 85
+  offset: 0, 0
+  index: -1
+_common/Hand_R_02
+  rotate: false
+  xy: 172, 469
+  size: 76, 77
+  orig: 76, 77
+  offset: 0, 0
+  index: -1
+_common/Hat
+  rotate: false
+  xy: 419, 759
+  size: 625, 407
+  orig: 625, 407
+  offset: 0, 0
+  index: -1
+_common/Hat_B
+  rotate: false
+  xy: 2, 140
+  size: 579, 212
+  orig: 579, 212
+  offset: 0, 0
+  index: -1
+_common/Hat_Kinoko_01
+  rotate: false
+  xy: 304, 629
+  size: 157, 249
+  orig: 157, 249
+  offset: 0, 0
+  index: -1
+_common/Hat_Kinoko_03
+  rotate: false
+  xy: 513, 1460
+  size: 32, 80
+  orig: 32, 80
+  offset: 0, 0
+  index: -1
+_common/Hat_Kinoko_04
+  rotate: false
+  xy: 80, 1398
+  size: 35, 67
+  orig: 35, 67
+  offset: 0, 0
+  index: -1
+_common/Hat_Kinoko_05
+  rotate: false
+  xy: 349, 1251
+  size: 32, 82
+  orig: 32, 82
+  offset: 0, 0
+  index: -1
+_common/Hat_Kinoko_06
+  rotate: false
+  xy: 2, 936
+  size: 42, 123
+  orig: 42, 123
+  offset: 0, 0
+  index: -1
+_common/Hat_Kinoko_B_01
+  rotate: false
+  xy: 988, 1452
+  size: 41, 111
+  orig: 47, 117
+  offset: 3, 3
+  index: -1
+_common/Hat_Kinoko_B_02
+  rotate: false
+  xy: 520, 1779
+  size: 30, 61
+  orig: 36, 67
+  offset: 3, 3
+  index: -1
+_common/Head
+  rotate: false
+  xy: 1104, 967
+  size: 187, 197
+  orig: 187, 197
+  offset: 0, 0
+  index: -1
+_common/Hip
+  rotate: false
+  xy: 2, 30
+  size: 195, 210
+  orig: 195, 210
+  offset: 0, 0
+  index: -1
+_common/Lowarm_L
+  rotate: false
+  xy: 544, 1460
+  size: 56, 156
+  orig: 56, 156
+  offset: 0, 0
+  index: -1
+_common/Lowarm_R
+  rotate: false
+  xy: 660, 1106
+  size: 144, 59
+  orig: 144, 59
+  offset: 0, 0
+  index: -1
+_common/Lowleg_L
+  rotate: false
+  xy: 447, 1250
+  size: 143, 207
+  orig: 149, 213
+  offset: 3, 3
+  index: -1
+_common/Lowleg_R
+  rotate: false
+  xy: 1311, 233
+  size: 235, 139
+  orig: 241, 145
+  offset: 3, 3
+  index: -1
+_common/Mouth
+  rotate: false
+  xy: 2, 1823
+  size: 23, 17
+  orig: 29, 23
+  offset: 3, 3
+  index: -1
+_common/Neck
+  rotate: false
+  xy: 349, 577
+  size: 74, 85
+  orig: 74, 85
+  offset: 0, 0
+  index: -1
+_common/Scarf
+  rotate: false
+  xy: 2, 1503
+  size: 51, 94
+  orig: 53, 94
+  offset: 2, 0
+  index: -1
+_common/Skirt_01
+  rotate: false
+  xy: 2, 544
+  size: 295, 192
+  orig: 295, 192
+  offset: 0, 0
+  index: -1
+_common/Skirt_02
+  rotate: false
+  xy: 717, 508
+  size: 338, 453
+  orig: 338, 453
+  offset: 0, 0
+  index: -1
+_common/Sleeve_L
+  rotate: false
+  xy: 1372, 792
+  size: 215, 262
+  orig: 215, 262
+  offset: 0, 0
+  index: -1
+_common/Sleeve_L_B
+  rotate: false
+  xy: 390, 203
+  size: 182, 252
+  orig: 182, 252
+  offset: 0, 0
+  index: -1
+_common/Sleeve_R
+  rotate: false
+  xy: 1427, 3
+  size: 224, 200
+  orig: 224, 200
+  offset: 0, 0
+  index: -1
+_common/Sleeve_R_B
+  rotate: false
+  xy: 1354, 1241
+  size: 211, 181
+  orig: 211, 181
+  offset: 0, 0
+  index: -1
+_common/Uparm_L
+  rotate: false
+  xy: 740, 673
+  size: 118, 227
+  orig: 118, 227
+  offset: 0, 0
+  index: -1
+_common/Uparm_R
+  rotate: false
+  xy: 527, 14
+  size: 178, 123
+  orig: 178, 123
+  offset: 0, 0
+  index: -1
+_common/Waist
+  rotate: false
+  xy: 867, 1482
+  size: 119, 107
+  orig: 119, 107
+  offset: 0, 0
+  index: -1
+_common/Waist_Feather
+  rotate: false
+  xy: 1194, 22
+  size: 311, 209
+  orig: 311, 209
+  offset: 0, 0
+  index: -1
+_common/Wand
+  rotate: false
+  xy: 345, 17
+  size: 547, 1148
+  orig: 547, 1148
+  offset: 0, 0
+  index: -1
+_common/Wand_Kinoko
+  rotate: false
+  xy: 1316, 525
+  size: 62, 289
+  orig: 62, 289
+  offset: 0, 0
+  index: -1
+_common/Wand_branch
+  rotate: false
+  xy: 1419, 1343
+  size: 214, 319
+  orig: 214, 319
+  offset: 0, 0
+  index: -1
+s5040_Witch/Hair_B_03
+  rotate: false
+  xy: 549, 1334
+  size: 381, 506
+  orig: 381, 506
+  offset: 0, 0
+  index: -1
+s5040_Witch/Hair_L_04
+  rotate: false
+  xy: 928, 1250
+  size: 442, 536
+  orig: 442, 536
+  offset: 0, 0
+  index: -1
+s5040_Witch/Hair_R_04
+  rotate: false
+  xy: 2, 650
+  size: 357, 514
+  orig: 357, 514
+  offset: 0, 0
+  index: -1
+s5040_Witch/Plant_Root_Ex
+  rotate: false
+  xy: 2, 1166
+  size: 1586, 82
+  orig: 1586, 82
+  offset: 0, 0
+  index: -1
+s5040_Witch/Plant_Root_L_01
+  rotate: false
+  xy: 1171, 525
+  size: 169, 212
+  orig: 169, 212
+  offset: 0, 0
+  index: -1
+s5040_Witch/Plant_Root_L_02
+  rotate: false
+  xy: 1085, 1250
+  size: 328, 203
+  orig: 328, 203
+  offset: 0, 0
+  index: -1
+s5040_Witch/Plant_Root_L_03
+  rotate: false
+  xy: 269, 18
+  size: 314, 142
+  orig: 314, 142
+  offset: 0, 0
+  index: -1
+s5040_Witch/Plant_Root_L_04
+  rotate: false
+  xy: 1274, 374
+  size: 267, 220
+  orig: 267, 220
+  offset: 0, 0
+  index: -1
+s5040_Witch/Plant_Root_R_01
+  rotate: false
+  xy: 1502, 969
+  size: 199, 195
+  orig: 199, 195
+  offset: 0, 0
+  index: -1
+s5040_Witch/Plant_Root_R_02
+  rotate: false
+  xy: 1295, 1409
+  size: 271, 212
+  orig: 271, 212
+  offset: 0, 0
+  index: -1
+s5040_Witch/Plant_Root_R_03
+  rotate: false
+  xy: 1218, 1039
+  size: 292, 125
+  orig: 292, 125
+  offset: 0, 0
+  index: -1
+s5040_Witch/Plant_Root_R_04
+  rotate: false
+  xy: 1346, 1622
+  size: 288, 218
+  orig: 288, 218
+  offset: 0, 0
+  index: -1

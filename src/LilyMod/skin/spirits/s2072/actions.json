@@ -1,0 +1,409 @@
+{
+  "ground": {
+    "Animations": [
+      {
+        "AnimationName": "attack_B_Lv3",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": true,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "MoveInputToForceEnd": 2.0,
+    "MinInputForFacing": 2.0,
+    "bResetVelocity": true,
+    "StateTimeline": {
+      "StateEntries": [
+        {
+          "State": {
+            "ObjectName": "Class'StateIgnoreGravity'",
+            "ObjectPath": "/Script/Zenith"
+          },
+          "From": 0.0,
+          "To": 0.0
+        }
+      ]
+    },
+    "AbilityTimeline": {
+      "Entries": [
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2072_Default_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2072_Mimic/AbilityHitbox_s2072_Default.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 2.2
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Scale3D": {
+                "X": 12.0,
+                "Y": 1.0,
+                "Z": 9.0
+              }
+            },
+            "SpawnBone": "ESpineBone::Head",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.35,
+          "To": 0.55,
+          "AbilityVisualCue": {
+            "bUseVisualCue": true,
+            "VisualCueFX": {
+              "ObjectName": "ParticleSystem'PS_Gloweye'",
+              "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_Gloweye.40"
+            },
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        }
+      ]
+    }
+  },
+  "air": {
+    "Animations": [
+      {
+        "AnimationName": "attack_D_Lv3",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": true,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "MoveInputToForceEnd": 2.0,
+    "MinInputForFacing": 2.0,
+    "bResetVelocity": true,
+    "bCanWalkOffLedges": false,
+    "StateTimeline": {
+      "StateEntries": [
+        {
+          "State": {
+            "ObjectName": "Class'StateIgnoreGravity'",
+            "ObjectPath": "/Script/Zenith"
+          },
+          "From": 0.0,
+          "To": 0.0
+        }
+      ]
+    },
+    "AbilityTimeline": {
+      "Entries": [
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2072_Default_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2072_Mimic/AbilityHitbox_s2072_Default.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 2.2
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Scale3D": {
+                "X": 12.0,
+                "Y": 1.0,
+                "Z": 9.0
+              }
+            },
+            "SpawnBone": "ESpineBone::Head",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.35,
+          "To": 0.55,
+          "AbilityVisualCue": {
+            "bUseVisualCue": true,
+            "VisualCueFX": {
+              "ObjectName": "ParticleSystem'PS_Gloweye'",
+              "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_Gloweye.40"
+            },
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        }
+      ]
+    }
+  },
+  "groundGuard": {
+    "OnJustGuardCommandList": [
+      {
+        "ObjectName": "BlueprintGeneratedClass'CA_s2072_AttackB_Lv3_C'",
+        "ObjectPath": "/Game/_Zenith/Gameplay/CommandActions/Spirits/s2072_Mimic/CA_s2072_AttackB_Lv3.0"
+      }
+    ],
+    "CounterReadySoundEvent": {
+      "ObjectName": "FMODEvent's2072-counter-ready'",
+      "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2072/s2072-counter-ready.0"
+    },
+    "CounterSuccessSoundEvent": {
+      "ObjectName": "FMODEvent's2072-counter-success'",
+      "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2072/s2072-counter-success.0"
+    },
+    "MaxCounterTime": 0.5,
+    "OnSuccessSummonerStatesDuration": 0.5,
+    "Animations": [
+      {
+        "AnimationName": "attack_A",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": false,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "bCanWalkOffLedges": false,
+    "StateTimeline": {
+      "StateEntries": [
+        {
+          "State": {
+            "ObjectName": "Class'StateIgnoreGravity'",
+            "ObjectPath": "/Script/Zenith"
+          },
+          "From": 0.0,
+          "To": 0.0
+        }
+      ]
+    }
+  },
+  "airGuard": {
+    "OnJustGuardCommandList": [
+      {
+        "ObjectName": "BlueprintGeneratedClass'CA_s2072_AttackD_Lv3_C'",
+        "ObjectPath": "/Game/_Zenith/Gameplay/CommandActions/Spirits/s2072_Mimic/CA_s2072_AttackD_Lv3.0"
+      }
+    ],
+    "CounterReadySoundEvent": {
+      "ObjectName": "FMODEvent's2072-counter-ready'",
+      "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2072/s2072-counter-ready.0"
+    },
+    "CounterSuccessSoundEvent": {
+      "ObjectName": "FMODEvent's2072-counter-success'",
+      "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2072/s2072-counter-success.0"
+    },
+    "MaxCounterTime": 0.5,
+    "OnSuccessSummonerStatesDuration": 0.5,
+    "Animations": [
+      {
+        "AnimationName": "attack_C",
+        "bLoop": true,
+        "bHold": false,
+        "bUseRootMotion": false,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "StateTimeline": {
+      "StateEntries": [
+        {
+          "State": {
+            "ObjectName": "BlueprintGeneratedClass'STATE_LockMoveInput_C'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/States/STATE_LockMoveInput.0"
+          },
+          "From": 0.0,
+          "To": 0.0
+        },
+        {
+          "State": {
+            "ObjectName": "BlueprintGeneratedClass'STATE_LockInput_Attacks_C'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/States/STATE_LockInput_Attacks.0"
+          },
+          "From": 0.0,
+          "To": 0.0
+        },
+        {
+          "State": {
+            "ObjectName": "Class'StateIgnoreGravity'",
+            "ObjectPath": "/Script/Zenith"
+          },
+          "From": 0.0,
+          "To": 0.0
+        }
+      ]
+    }
+  },
+  "summon": {
+    "SpiritClass": {
+      "ObjectName": "BlueprintGeneratedClass'BP_s2072_Mimic_C'",
+      "ObjectPath": "/Game/_Zenith/Characters/s2072_Mimic/BP_s2072_Mimic.0"
+    },
+    "SpiritCommandList": {
+      "AvailableCommands": [
+        {
+          "Conditions": [
+            "ECommandCondition::IsGrounded"
+          ],
+          "CommandActionClasses": [
+            {
+              "ObjectName": "BlueprintGeneratedClass'CA_s2072_Counter_Lv3_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/CommandActions/Spirits/s2072_Mimic/CA_s2072_Counter_Lv3.0"
+            }
+          ]
+        },
+        {
+          "Conditions": [
+            "ECommandCondition::IsAirborneOrSwimming"
+          ],
+          "CommandActionClasses": [
+            {
+              "ObjectName": "BlueprintGeneratedClass'CA_s2072_AirCounter_Lv3_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/CommandActions/Spirits/s2072_Mimic/CA_s2072_AirCounter_Lv3.0"
+            }
+          ]
+        }
+      ]
+    },
+    "SettingsSummonCastLimit": {
+      "CastLimitType": "ECommandSummonLimitType::CastCount",
+      "MaxCastCount": 10
+    },
+    "Animations": [
+      {
+        "AnimationName": "summon_DEFAULT_A",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": false,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "bResetVelocity": true,
+    "bCanWalkOffLedges": false,
+    "StateTimeline": {
+      "StateEntries": [
+        {
+          "State": {
+            "ObjectName": "Class'StateLockMove'",
+            "ObjectPath": "/Script/Zenith"
+          },
+          "From": 0.0,
+          "To": 0.0
+        },
+        {
+          "State": {
+            "ObjectName": "BlueprintGeneratedClass'STATE_LockInput_ALL_C'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/States/STATE_LockInput_ALL.0"
+          },
+          "From": 0.0,
+          "To": 0.0
+        },
+        {
+          "State": {
+            "ObjectName": "BlueprintGeneratedClass'STATE_LockInput_Attacks_C'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/States/STATE_LockInput_Attacks.0"
+          },
+          "From": 0.0,
+          "To": 0.0
+        },
+        {
+          "State": {
+            "ObjectName": "Class'StateIgnoreGravity'",
+            "ObjectPath": "/Script/Zenith"
+          },
+          "From": 0.0,
+          "To": 0.0
+        }
+      ]
+    },
+    "RecastTime": 5.0
+  }
+}

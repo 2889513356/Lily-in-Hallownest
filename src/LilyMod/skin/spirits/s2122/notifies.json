@@ -1,0 +1,94 @@
+{
+  "attack_A": [
+    {
+      "time": 0.27515033,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AboveEnemyBelowPlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2122_A_01'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2122_A_01.20"
+        },
+        "LocationOffset": {
+          "X": -40.0,
+          "Y": 0.0,
+          "Z": 60.0
+        },
+        "Bone": "ESpineBone::HandRight",
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.3835916,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'magic-shot-heavy'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5021/magic-shot-heavy.0"
+        }
+      }
+    }
+  ],
+  "idle": [],
+  "rest": [],
+  "attack_A_Lv3": [
+    {
+      "time": 0.27515,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AboveEnemyBelowPlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2122_A_01'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2122_A_01.20"
+        },
+        "LocationOffset": {
+          "X": -40.0,
+          "Y": 0.0,
+          "Z": 60.0
+        },
+        "Bone": "ESpineBone::HandRight",
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.383592,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'magic-shot-heavy'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5021/magic-shot-heavy.0"
+        }
+      }
+    }
+  ],
+  "attack_A_Lv2": [
+    {
+      "time": 0.27515,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AboveEnemyBelowPlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2122_A_01'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2122_A_01.20"
+        },
+        "LocationOffset": {
+          "X": -40.0,
+          "Y": 0.0,
+          "Z": 60.0
+        },
+        "Bone": "ESpineBone::HandRight",
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.383592,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'magic-shot-heavy'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5021/magic-shot-heavy.0"
+        }
+      }
+    }
+  ]
+}

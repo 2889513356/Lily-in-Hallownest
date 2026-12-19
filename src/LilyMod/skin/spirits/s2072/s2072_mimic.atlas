@@ -1,0 +1,797 @@
+
+s2072_Mimic.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_common/Body_Meat_00
+  rotate: false
+  xy: 1922, 142
+  size: 112, 231
+  orig: 112, 232
+  offset: 0, 0
+  index: -1
+_common/Body_Meat_01
+  rotate: false
+  xy: 331, 123
+  size: 157, 98
+  orig: 158, 98
+  offset: 0, 0
+  index: -1
+_common/Body_Meat_02
+  rotate: false
+  xy: 1684, 164
+  size: 248, 98
+  orig: 248, 98
+  offset: 0, 0
+  index: -1
+_common/Body_Meat_03
+  rotate: false
+  xy: 803, 198
+  size: 243, 87
+  orig: 243, 87
+  offset: 0, 0
+  index: -1
+_common/Body_Meat_04
+  rotate: false
+  xy: 206, 1083
+  size: 132, 51
+  orig: 134, 52
+  offset: 2, 0
+  index: -1
+_common/Body_Meat_05
+  rotate: false
+  xy: 606, 93
+  size: 171, 113
+  orig: 171, 114
+  offset: 0, 0
+  index: -1
+_common/Body_Meat_06
+  rotate: false
+  xy: 1919, 1037
+  size: 127, 125
+  orig: 134, 125
+  offset: 0, 0
+  index: -1
+_common/Bust_Meat_00
+  rotate: false
+  xy: 1166, 274
+  size: 79, 122
+  orig: 79, 122
+  offset: 0, 0
+  index: -1
+_common/Bust_Meat_01
+  rotate: false
+  xy: 826, 442
+  size: 188, 282
+  orig: 188, 284
+  offset: 0, 0
+  index: -1
+_common/Fang_Meat_L
+  rotate: false
+  xy: 1970, 712
+  size: 76, 332
+  orig: 78, 332
+  offset: 2, 0
+  index: -1
+_common/Fang_Meat_R
+  rotate: false
+  xy: 1032, 110
+  size: 80, 201
+  orig: 80, 202
+  offset: 0, 0
+  index: -1
+_common/Neck_Meat_00
+  rotate: false
+  xy: 1409, 113
+  size: 140, 354
+  orig: 140, 354
+  offset: 0, 0
+  index: -1
+_common/Pot_Meat_L_A_00
+  rotate: false
+  xy: 1864, 375
+  size: 181, 529
+  orig: 181, 529
+  offset: 0, 0
+  index: -1
+_common/Pot_Meat_L_A_01
+  rotate: false
+  xy: 1012, 1170
+  size: 103, 98
+  orig: 105, 100
+  offset: 2, 2
+  index: -1
+_common/Pot_Meat_L_B_00
+  rotate: false
+  xy: 899, 255
+  size: 205, 420
+  orig: 205, 420
+  offset: 0, 0
+  index: -1
+_common/Pot_Meat_R_A_00
+  rotate: false
+  xy: 1564, 154
+  size: 187, 442
+  orig: 187, 442
+  offset: 0, 0
+  index: -1
+_common/Pot_Meat_R_A_01
+  rotate: false
+  xy: 199, 213
+  size: 204, 142
+  orig: 204, 142
+  offset: 0, 0
+  index: -1
+_common/Pot_Meat_R_B_00
+  rotate: false
+  xy: 1082, 386
+  size: 247, 495
+  orig: 247, 495
+  offset: 0, 0
+  index: -1
+_common/tongue
+  rotate: false
+  xy: 79, 156
+  size: 217, 120
+  orig: 217, 121
+  offset: 0, 1
+  index: -1
+s2072_Mimic/Base_e2072
+  rotate: false
+  xy: 2, 1135
+  size: 571, 535
+  orig: 577, 541
+  offset: 3, 3
+  index: -1
+s2072_Mimic/Bust_00_D1
+  rotate: false
+  xy: 575, 1160
+  size: 524, 510
+  orig: 525, 510
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Bust_00_D1_B
+  rotate: false
+  xy: 2, 799
+  size: 313, 334
+  orig: 313, 334
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Bust_fur1_00_D1
+  rotate: false
+  xy: 641, 569
+  size: 203, 333
+  orig: 203, 333
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Bust_fur2_00_D1
+  rotate: false
+  xy: 703, 278
+  size: 159, 287
+  orig: 159, 287
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Bust_fur3_00_D1
+  rotate: false
+  xy: 1556, 1388
+  size: 68, 129
+  orig: 68, 129
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Bust_fur4_00_D1
+  rotate: false
+  xy: 1862, 1558
+  size: 68, 112
+  orig: 68, 112
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Chain_1_1
+  rotate: false
+  xy: 1626, 1459
+  size: 38, 64
+  orig: 38, 64
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Chain_1_2
+  rotate: false
+  xy: 2, 827
+  size: 30, 67
+  orig: 30, 67
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Chain_1_3
+  rotate: false
+  xy: 1961, 934
+  size: 25, 66
+  orig: 25, 66
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Chain_1_4
+  rotate: false
+  xy: 1152, 1028
+  size: 69, 77
+  orig: 69, 77
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Chain_1_5
+  rotate: false
+  xy: 1152, 961
+  size: 31, 65
+  orig: 31, 65
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Chain_2_1
+  rotate: false
+  xy: 1507, 1446
+  size: 42, 71
+  orig: 42, 71
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Chain_2_2
+  rotate: false
+  xy: 590, 753
+  size: 62, 82
+  orig: 65, 82
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Chain_2_3
+  rotate: false
+  xy: 1947, 720
+  size: 23, 73
+  orig: 26, 76
+  offset: 1, 1
+  index: -1
+s2072_Mimic/Chain_2_4
+  rotate: false
+  xy: 1996, 1594
+  size: 48, 77
+  orig: 48, 78
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Chain_2_5
+  rotate: false
+  xy: 2024, 1001
+  size: 22, 74
+  orig: 25, 75
+  offset: 2, 1
+  index: -1
+s2072_Mimic/Chain_2_6
+  rotate: false
+  xy: 472, 1052
+  size: 63, 81
+  orig: 65, 81
+  offset: 1, 0
+  index: -1
+s2072_Mimic/Chain_3_1
+  rotate: false
+  xy: 1320, 1025
+  size: 52, 65
+  orig: 52, 65
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Chain_3_2
+  rotate: false
+  xy: 1310, 1593
+  size: 60, 77
+  orig: 62, 78
+  offset: 2, 1
+  index: -1
+s2072_Mimic/Chain_3_3
+  rotate: false
+  xy: 2012, 1522
+  size: 34, 74
+  orig: 35, 74
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Chain_3_4
+  rotate: false
+  xy: 1692, 675
+  size: 62, 82
+  orig: 65, 82
+  offset: 1, 0
+  index: -1
+s2072_Mimic/Chain_3_5
+  rotate: false
+  xy: 1895, 879
+  size: 27, 73
+  orig: 28, 76
+  offset: 1, 1
+  index: -1
+s2072_Mimic/Chin_00_D1
+  rotate: false
+  xy: 1165, 714
+  size: 373, 374
+  orig: 373, 374
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Chin_01_D1
+  rotate: false
+  xy: 1227, 453
+  size: 277, 268
+  orig: 280, 268
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Cuff_00
+  rotate: false
+  xy: 1212, 781
+  size: 102, 74
+  orig: 102, 74
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Cuff_01
+  rotate: false
+  xy: 1218, 512
+  size: 90, 76
+  orig: 90, 76
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Dogtag_Chain_0
+  rotate: false
+  xy: 1090, 1590
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Dogtag_Chain_1
+  rotate: false
+  xy: 1746, 1630
+  size: 19, 40
+  orig: 19, 40
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Dogtag_Chain_2
+  rotate: false
+  xy: 575, 1524
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Dogtag_Chain_3
+  rotate: false
+  xy: 1841, 1629
+  size: 19, 41
+  orig: 19, 41
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Dogtag_Chain_pin
+  rotate: false
+  xy: 1932, 1644
+  size: 25, 26
+  orig: 25, 26
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Dogtag_Plate
+  rotate: false
+  xy: 575, 1566
+  size: 49, 104
+  orig: 49, 104
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Ear_00_2070
+  rotate: false
+  xy: 99, 313
+  size: 177, 345
+  orig: 177, 345
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Ear_00_D1
+  rotate: false
+  xy: 277, 563
+  size: 171, 339
+  orig: 177, 345
+  offset: 3, 3
+  index: -1
+s2072_Mimic/Eye_00
+  rotate: false
+  xy: 626, 1635
+  size: 34, 35
+  orig: 40, 41
+  offset: 3, 3
+  index: -1
+s2072_Mimic/Eye_01
+  rotate: false
+  xy: 1806, 1615
+  size: 33, 55
+  orig: 39, 61
+  offset: 3, 3
+  index: -1
+s2072_Mimic/Eye_02
+  rotate: false
+  xy: 1356, 1636
+  size: 16, 34
+  orig: 22, 40
+  offset: 3, 3
+  index: -1
+s2072_Mimic/Eye_2072
+  rotate: false
+  xy: 1077, 1632
+  size: 105, 38
+  orig: 105, 38
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Fang_L_00_D1
+  rotate: false
+  xy: 278, 357
+  size: 158, 204
+  orig: 164, 210
+  offset: 3, 3
+  index: -1
+s2072_Mimic/Fang_R_00_D1
+  rotate: false
+  xy: 1374, 1519
+  size: 239, 151
+  orig: 245, 157
+  offset: 3, 3
+  index: -1
+s2072_Mimic/Finger1_1_L_00_D1
+  rotate: false
+  xy: 1517, 1132
+  size: 148, 83
+  orig: 148, 83
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Finger1_1_R_00_D1
+  rotate: false
+  xy: 1034, 1275
+  size: 49, 76
+  orig: 51, 76
+  offset: 2, 0
+  index: -1
+s2072_Mimic/Finger1_2_L_00_D1
+  rotate: false
+  xy: 1268, 740
+  size: 78, 46
+  orig: 88, 46
+  offset: 5, 0
+  index: -1
+s2072_Mimic/Finger1_2_R_00_D1
+  rotate: false
+  xy: 1924, 1003
+  size: 79, 35
+  orig: 79, 37
+  offset: 0, 1
+  index: -1
+s2072_Mimic/Finger1_3_L_00_D1
+  rotate: false
+  xy: 1184, 1645
+  size: 55, 27
+  orig: 55, 33
+  offset: 0, 3
+  index: -1
+s2072_Mimic/Finger1_3_R_00_D1
+  rotate: false
+  xy: 1867, 1522
+  size: 50, 35
+  orig: 50, 38
+  offset: 0, 1
+  index: -1
+s2072_Mimic/Finger2_1_L_00_D1
+  rotate: false
+  xy: 543, 100
+  size: 187, 143
+  orig: 187, 147
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Finger2_1_R_00_D1
+  rotate: false
+  xy: 201, 42
+  size: 137, 132
+  orig: 141, 136
+  offset: 4, 3
+  index: -1
+s2072_Mimic/Finger2_2_L_00_D1
+  rotate: false
+  xy: 1409, 1423
+  size: 67, 95
+  orig: 70, 96
+  offset: 1, 0
+  index: -1
+s2072_Mimic/Finger2_2_R_00_D1
+  rotate: false
+  xy: 771, 857
+  size: 65, 91
+  orig: 66, 91
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Finger2_3_L_00_D1
+  rotate: false
+  xy: 2011, 1182
+  size: 35, 83
+  orig: 43, 86
+  offset: 4, 2
+  index: -1
+s2072_Mimic/Finger2_3_R_00_D1
+  rotate: false
+  xy: 236, 791
+  size: 40, 74
+  orig: 45, 74
+  offset: 3, 0
+  index: -1
+s2072_Mimic/Finger3_1_L_00_D1
+  rotate: false
+  xy: 1245, 84
+  size: 166, 161
+  orig: 166, 161
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Finger3_1_R_00_D1
+  rotate: false
+  xy: 1267, 40
+  size: 143, 139
+  orig: 147, 140
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Finger3_2_L_00_D1
+  rotate: false
+  xy: 1978, 1334
+  size: 69, 114
+  orig: 70, 114
+  offset: 1, 0
+  index: -1
+s2072_Mimic/Finger3_2_R_00_D1
+  rotate: false
+  xy: 575, 1192
+  size: 65, 108
+  orig: 65, 108
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Finger3_3_L_00_D1
+  rotate: false
+  xy: 1708, 1570
+  size: 39, 101
+  orig: 42, 106
+  offset: 3, 4
+  index: -1
+s2072_Mimic/Finger3_3_R_00_D1
+  rotate: false
+  xy: 2003, 1253
+  size: 43, 81
+  orig: 44, 81
+  offset: 1, 0
+  index: -1
+s2072_Mimic/Finger4_1_L_00_D1
+  rotate: false
+  xy: 893, 93
+  size: 148, 136
+  orig: 148, 136
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Finger4_1_R_00_D1
+  rotate: false
+  xy: 901, 34
+  size: 130, 135
+  orig: 132, 135
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Finger4_2_L_00_D1
+  rotate: false
+  xy: 1361, 997
+  size: 69, 96
+  orig: 69, 96
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Finger4_2_R_00_D1
+  rotate: false
+  xy: 1532, 754
+  size: 60, 89
+  orig: 63, 90
+  offset: 2, 0
+  index: -1
+s2072_Mimic/Finger4_3_L_00_D1
+  rotate: false
+  xy: 1221, 717
+  size: 40, 62
+  orig: 42, 63
+  offset: 2, 1
+  index: -1
+s2072_Mimic/Finger4_3_R_00_D1
+  rotate: false
+  xy: 236, 723
+  size: 40, 72
+  orig: 42, 73
+  offset: 1, 1
+  index: -1
+s2072_Mimic/Hair_C
+  rotate: false
+  xy: 438, 191
+  size: 141, 321
+  orig: 141, 321
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Hair_L
+  rotate: false
+  xy: 1532, 469
+  size: 174, 294
+  orig: 174, 294
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Hair_R
+  rotate: false
+  xy: 1057, 97
+  size: 195, 315
+  orig: 195, 315
+  offset: 0, 0
+  index: -1
+s2072_Mimic/HandFur_L_00_D1
+  rotate: false
+  xy: 1722, 382
+  size: 165, 371
+  orig: 165, 371
+  offset: 0, 0
+  index: -1
+s2072_Mimic/HandFur_R_00_D1
+  rotate: false
+  xy: 1922, 1448
+  size: 112, 223
+  orig: 112, 223
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Hand_L_00_D1
+  rotate: false
+  xy: 79, 533
+  size: 129, 68
+  orig: 131, 72
+  offset: 2, 3
+  index: -1
+s2072_Mimic/Hand_R_00_D1
+  rotate: false
+  xy: 861, 373
+  size: 125, 67
+  orig: 126, 68
+  offset: 1, 1
+  index: -1
+s2072_Mimic/Head_00_D1
+  rotate: false
+  xy: 1426, 755
+  size: 468, 423
+  orig: 468, 427
+  offset: 0, 1
+  index: -1
+s2072_Mimic/Head_00_D1_B
+  rotate: false
+  xy: 1615, 1525
+  size: 91, 145
+  orig: 91, 145
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Headband
+  rotate: false
+  xy: 427, 836
+  size: 318, 362
+  orig: 318, 362
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Headband_old
+  rotate: false
+  xy: 838, 725
+  size: 312, 435
+  orig: 318, 441
+  offset: 3, 3
+  index: -1
+s2072_Mimic/Lowarm_L_00_D1
+  rotate: false
+  xy: 2, 601
+  size: 228, 196
+  orig: 234, 202
+  offset: 3, 3
+  index: -1
+s2072_Mimic/Lowarm_R_00_D1
+  rotate: false
+  xy: 732, 947
+  size: 105, 198
+  orig: 105, 198
+  offset: 0, 0
+  index: -1
+s2072_Mimic/NeckFur_00_D1
+  rotate: false
+  xy: 1650, 1074
+  size: 352, 596
+  orig: 352, 596
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Neck_00_D1
+  rotate: false
+  xy: 1081, 1088
+  size: 567, 582
+  orig: 567, 582
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Rib0_00_D1
+  rotate: false
+  xy: 329, 50
+  size: 210, 203
+  orig: 210, 205
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Rib0_B
+  rotate: false
+  xy: 2, 3
+  size: 184, 184
+  orig: 184, 184
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Rib1_00_D1
+  rotate: false
+  xy: 1749, 895
+  size: 211, 188
+  orig: 211, 188
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Rib1_B
+  rotate: false
+  xy: 1705, 21
+  size: 181, 198
+  orig: 185, 200
+  offset: 4, 0
+  index: -1
+s2072_Mimic/Rib2_00_D1
+  rotate: false
+  xy: 647, 52
+  size: 209, 220
+  orig: 210, 221
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Rib2_B
+  rotate: false
+  xy: 316, 17
+  size: 172, 214
+  orig: 174, 214
+  offset: 2, 0
+  index: -1
+s2072_Mimic/Rib3_00_D1
+  rotate: false
+  xy: 2, 56
+  size: 162, 206
+  orig: 162, 206
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Rib3_B
+  rotate: false
+  xy: 1517, 53
+  size: 148, 232
+  orig: 148, 232
+  offset: 0, 0
+  index: -1
+s2072_Mimic/ShoulderFur_L_00_D1
+  rotate: false
+  xy: 317, 932
+  size: 158, 201
+  orig: 158, 201
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Shoulder_L_00_D1
+  rotate: false
+  xy: 1247, 168
+  size: 163, 284
+  orig: 163, 286
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Shoulder_R_00_D1
+  rotate: false
+  xy: 590, 272
+  size: 111, 300
+  orig: 117, 306
+  offset: 3, 3
+  index: -1
+s2072_Mimic/Uparm_L_00_D1
+  rotate: false
+  xy: 2, 264
+  size: 76, 335
+  orig: 76, 335
+  offset: 0, 0
+  index: -1
+s2072_Mimic/Uparm_R_00_D1
+  rotate: false
+  xy: 450, 514
+  size: 138, 320
+  orig: 144, 326
+  offset: 3, 3
+  index: -1
+s2072_Mimic/tongue
+  rotate: false
+  xy: 1688, 264
+  size: 211, 115
+  orig: 217, 121
+  offset: 3, 3
+  index: -1

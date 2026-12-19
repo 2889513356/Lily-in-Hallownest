@@ -1,0 +1,57 @@
+{
+  "BakedSourceUV": {
+    "X": 536.0,
+    "Y": 293.0
+  },
+  "BakedSourceDimension": {
+    "X": 11.0,
+    "Y": 127.0
+  },
+  "BakedSourceTexture": {
+    "ObjectName": "Texture2D'Atlas-Objects-Common'",
+    "ObjectPath": "/Game/_Zenith/Art/Objects/Common/Textures/Atlas-Objects-Common.0"
+  },
+  "PixelsPerUnrealUnit": 1.28,
+  "BodySetup": {
+    "ObjectName": "BodySetup'Arrow_01:BodySetup_2'",
+    "ObjectPath": "/Game/_Zenith/Art/Objects/Common/Arrow_01.0"
+  },
+  "BakedRenderData": [
+    {
+      "X": 3.90625,
+      "Y": 99.21875,
+      "Z": 0.5341797,
+      "W": 0.1430664
+    },
+    {
+      "X": -4.6875,
+      "Y": 99.21875,
+      "Z": 0.5234375,
+      "W": 0.1430664
+    },
+    {
+      "X": -4.6875,
+      "Y": 0.0,
+      "Z": 0.5234375,
+      "W": 0.20507812
+    },
+    {
+      "X": 3.90625,
+      "Y": 0.0,
+      "Z": 0.5341797,
+      "W": 0.20507812
+    },
+    {
+      "X": 3.90625,
+      "Y": 99.21875,
+      "Z": 0.5341797,
+      "W": 0.1430664
+    },
+    {
+      "X": -4.6875,
+      "Y": 0.0,
+      "Z": 0.5234375,
+      "W": 0.20507812
+    }
+  ]
+}

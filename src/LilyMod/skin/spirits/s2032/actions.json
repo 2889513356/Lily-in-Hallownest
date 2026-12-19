@@ -1,0 +1,321 @@
+{
+  "ground": {
+    "Animations": [
+      {
+        "AnimationName": "attack_A_Lv3",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": true,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "AbilityTimeline": {
+      "Entries": [
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2032_Default_Lv3_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2032_BigKnight/AbilityHitbox_s2032_Default_Lv3.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.7
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 100.0,
+                "Y": 0.0,
+                "Z": 180.0
+              },
+              "Scale3D": {
+                "X": 6.2,
+                "Y": 1.0,
+                "Z": 3.6
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.3,
+          "To": 0.7,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        }
+      ]
+    }
+  },
+  "attack": {
+    "AttackLandingAnimDefinition": {
+      "AnimationName": "attack_B_landing_Lv3",
+      "MovementModeToSetOnStart": "MOVE_Walking"
+    },
+    "LandingAbilityEntry": {
+      "AbilityClass": {
+        "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2032_Default_Lv3_C'",
+        "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2032_BigKnight/AbilityHitbox_s2032_Default_Lv3.0"
+      },
+      "AbilityParameters": {
+        "MaxExecutionTimeOverride": 0.4,
+        "DamageRate": 0.75
+      },
+      "Offset": {
+        "Translation": {
+          "X": 100.0,
+          "Y": 0.0,
+          "Z": 180.0
+        },
+        "Scale3D": {
+          "X": 6.2,
+          "Y": 1.0,
+          "Z": 3.6
+        }
+      },
+      "SpawnBone": "ESpineBone::Feet",
+      "AttachBone": "ESpineBone::Root"
+    },
+    "DelayBeforeLandingCheck": 0.1,
+    "bLanding": true,
+    "Animations": [
+      {
+        "AnimationName": "attack_B_fall_start",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": true,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::OnAnimationComplete",
+        "MovementModeToSetOnStart": "MOVE_Flying",
+        "MovementModeToSetOnEnd": "MOVE_Falling",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      },
+      {
+        "AnimationName": "attack_B_fall_loop",
+        "bLoop": true,
+        "bHold": false,
+        "bUseRootMotion": false,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ]
+  },
+  "base": {
+    "UberGraphFrame": {},
+    "AttackLandingAnimDefinition": {
+      "AnimationName": "attack_A_landing",
+      "bLoop": false,
+      "bHold": false,
+      "bUseRootMotion": false,
+      "StartTime": 0.0,
+      "EndTime": 0.0,
+      "BlendIn": 0.0,
+      "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+      "MovementModeToSetOnStart": "MOVE_None",
+      "MovementModeToSetOnEnd": "MOVE_None",
+      "OnAnimComplete": {
+        "Num": 0,
+        "Name": "None"
+      },
+      "OnAnimEnd": {
+        "Num": 0,
+        "Name": "None"
+      }
+    },
+    "LandingAbilityEntry": {
+      "AbilityClass": null,
+      "AbilityParameters": {
+        "MaxExecutionTimeOverride": 0.0,
+        "DamageRate": 1.0
+      },
+      "Offset": {
+        "Rotation": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "W": 1.0,
+          "IsNormalized": true,
+          "Size": 1.0,
+          "SizeSquared": 1.0
+        },
+        "Translation": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Scale3D": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        }
+      },
+      "SpawnBone": "ESpineBone::None",
+      "CustomSpawnBone": "None",
+      "bFollowSpawnBoneRotation": false,
+      "AttachBone": "ESpineBone::None",
+      "CustomAttachBone": "None",
+      "bFollowAttachBoneRotation": false,
+      "bFireAndForget": false
+    },
+    "ResetVelocityOnLanding": true,
+    "DelayBeforeLandingCheck": 0.2,
+    "Animations": [
+      {
+        "AnimationName": "attack_A",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": true,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::OnAnimationComplete",
+        "MovementModeToSetOnStart": "MOVE_Flying",
+        "MovementModeToSetOnEnd": "MOVE_Falling",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      },
+      {
+        "AnimationName": "attack_A_fall_loop",
+        "bLoop": true,
+        "bHold": false,
+        "bUseRootMotion": false,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "MoveInputToForceEnd": 0.1,
+    "CollisionResponseOverrides": [
+      {
+        "Key": "ECC_GameTraceChannel9",
+        "Value": "ECR_Ignore"
+      }
+    ],
+    "StateTimeline": {
+      "StateEntries": [
+        {
+          "State": {
+            "ObjectName": "BlueprintGeneratedClass'STATE_LockMoveInput_C'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/States/STATE_LockMoveInput.0"
+          },
+          "From": 0.0,
+          "To": 0.0
+        },
+        {
+          "State": {
+            "ObjectName": "BlueprintGeneratedClass'STATE_LockInput_Attacks_C'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/States/STATE_LockInput_Attacks.0"
+          },
+          "From": 0.0,
+          "To": 0.0
+        },
+        {
+          "State": {
+            "ObjectName": "Class'StateIgnoreBrakingDecelerationFall'",
+            "ObjectPath": "/Script/Zenith"
+          },
+          "From": 0.0,
+          "To": 0.0
+        }
+      ]
+    }
+  },
+  "summon": {
+    "SpiritClass": {
+      "ObjectName": "BlueprintGeneratedClass'BP_s2032_BigKnight_C'",
+      "ObjectPath": "/Game/_Zenith/Characters/s2032_BigKnight/BP_s2032_BigKnight.0"
+    },
+    "SettingsSummonCastLimit": {
+      "CastLimitType": "ECommandSummonLimitType::CastCount",
+      "MaxCastCount": 11
+    },
+    "NextCombos": [
+      {
+        "Conditions": [
+          "ECommandCondition::IsGrounded"
+        ],
+        "CommandActionClass": {
+          "ObjectName": "BlueprintGeneratedClass'CACSummonEntry_s2032_LV3_Ground_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/CommandActions/Summon/s2032_BigKnight/CACSummonEntry_s2032_LV3_Ground.0"
+        }
+      },
+      {
+        "Conditions": [
+          "ECommandCondition::IsAirborneOrSwimming"
+        ],
+        "CommandActionClass": {
+          "ObjectName": "BlueprintGeneratedClass'CACSummonEntry_s2032_LV3_Air_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/CommandActions/Summon/s2032_BigKnight/CACSummonEntry_s2032_LV3_Air.0"
+        }
+      }
+    ],
+    "ResetComboOnInputs": 134,
+    "RecastTime": 4.7
+  }
+}

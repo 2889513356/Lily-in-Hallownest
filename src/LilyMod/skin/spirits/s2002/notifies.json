@@ -1,0 +1,415 @@
+{
+  "counter_air": [
+    {
+      "time": 0.432994,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent's2002-counter-attack'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2002/s2002-counter-attack.0"
+        }
+      }
+    },
+    {
+      "time": 0.48113844,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2002_A'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2002_A.83"
+        },
+        "LocationOffset": {
+          "X": 10.0,
+          "Y": 0.0,
+          "Z": 120.0
+        },
+        "RotationOffset": {
+          "Pitch": 0.0,
+          "Yaw": 0.0,
+          "Roll": 180.0
+        },
+        "Scale": {
+          "X": 2.0,
+          "Y": 1.0,
+          "Z": 0.65
+        },
+        "bAttachToBone": true
+      }
+    }
+  ],
+  "counter": [
+    {
+      "time": 0.337875,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5010-attackC-recover'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5010/e5010-attackC-recover.0"
+        }
+      }
+    },
+    {
+      "time": 0.4329942,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent's2002-counter-attack'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2002/s2002-counter-attack.0"
+        }
+      }
+    },
+    {
+      "time": 0.4670839,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2002_A'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2002_A.83"
+        },
+        "LocationOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 100.0
+        },
+        "RotationOffset": {
+          "Pitch": 0.0,
+          "Yaw": 0.0,
+          "Roll": 180.0
+        },
+        "Scale": {
+          "X": 2.0,
+          "Y": 1.0,
+          "Z": 0.65
+        },
+        "bAttachToBone": true
+      }
+    }
+  ],
+  "idle": [],
+  "meat_action": [],
+  "guard": [],
+  "guard_air": [],
+  "rest": [],
+  "counter_Lv2": [
+    {
+      "time": 0.337875,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5010-attackC-recover'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5010/e5010-attackC-recover.0"
+        }
+      }
+    },
+    {
+      "time": 0.4240306,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2002_A_Lv2'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2002_A_Lv2.86"
+        },
+        "LocationOffset": {
+          "X": -50.0,
+          "Y": 0.0,
+          "Z": 115.0
+        },
+        "RotationOffset": {
+          "Pitch": 0.0,
+          "Yaw": 0.0,
+          "Roll": 180.0
+        },
+        "Scale": {
+          "X": 2.0,
+          "Y": 1.0,
+          "Z": 0.55
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.426488,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::SpiritFront",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2002_Move'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2002_Move.58"
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.432994,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent's2002-counter-attack'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2002/s2002-counter-attack.0"
+        }
+      }
+    },
+    {
+      "time": 0.5384883,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5010-attackB-jump'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5010/e5010-attackB-jump.0"
+        }
+      }
+    }
+  ],
+  "counter_Lv3": [
+    {
+      "time": 0.3393834,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5010-attackC-recover'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5010/e5010-attackC-recover.0"
+        }
+      }
+    },
+    {
+      "time": 0.41709343,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2002_A_Lv3_02'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2002_A_Lv3_02.26"
+        },
+        "LocationOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 80.0
+        }
+      }
+    },
+    {
+      "time": 0.4234979,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::SpiritFront",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2002_Move'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2002_Move.58"
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.432994,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent's2002-counter-attack'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2002/s2002-counter-attack.0"
+        }
+      }
+    },
+    {
+      "time": 0.49066398,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2002_A_Lv3_01'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2002_A_Lv3_01.86"
+        },
+        "LocationOffset": {
+          "X": -40.0,
+          "Y": 0.0,
+          "Z": 115.0
+        },
+        "RotationOffset": {
+          "Pitch": 0.0,
+          "Yaw": 0.0,
+          "Roll": 180.0
+        },
+        "Scale": {
+          "X": 2.0,
+          "Y": 1.0,
+          "Z": 0.55
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.538488,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5010-attackB-jump'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5010/e5010-attackB-jump.0"
+        }
+      }
+    }
+  ],
+  "counter_air_Lv2": [
+    {
+      "time": 0.337875,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5010-attackC-recover'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5010/e5010-attackC-recover.0"
+        }
+      }
+    },
+    {
+      "time": 0.4164586,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2002_A_Lv2'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2002_A_Lv2.86"
+        },
+        "LocationOffset": {
+          "X": -40.0,
+          "Y": 0.0,
+          "Z": 125.0
+        },
+        "RotationOffset": {
+          "Pitch": 0.0,
+          "Yaw": 0.0,
+          "Roll": 180.0
+        },
+        "Scale": {
+          "X": 2.0,
+          "Y": 1.0,
+          "Z": 0.65
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.423498,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::SpiritFront",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2002_MoveAir'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2002_MoveAir.14"
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.432994,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent's2002-counter-attack'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2002/s2002-counter-attack.0"
+        }
+      }
+    },
+    {
+      "time": 0.538488,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5010-attackB-jump'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5010/e5010-attackB-jump.0"
+        }
+      }
+    }
+  ],
+  "counter_air_Lv3": [
+    {
+      "time": 0.339383,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5010-attackC-recover'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5010/e5010-attackC-recover.0"
+        }
+      }
+    },
+    {
+      "time": 0.417093,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2002_A_Lv3_02'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2002_A_Lv3_02.26"
+        },
+        "LocationOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 80.0
+        }
+      }
+    },
+    {
+      "time": 0.423498,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::SpiritFront",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2002_MoveAir'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2002_MoveAir.14"
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.432994,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent's2002-counter-attack'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2002/s2002-counter-attack.0"
+        }
+      }
+    },
+    {
+      "time": 0.493947,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2002_A_Lv3_01'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2002_A_Lv3_01.86"
+        },
+        "LocationOffset": {
+          "X": -10.0,
+          "Y": 0.0,
+          "Z": 140.0
+        },
+        "RotationOffset": {
+          "Pitch": 0.0,
+          "Yaw": 0.0,
+          "Roll": 180.0
+        },
+        "Scale": {
+          "X": 2.0,
+          "Y": 1.0,
+          "Z": 0.55
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.538488,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5010-attackB-jump'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5010/e5010-attackB-jump.0"
+        }
+      }
+    }
+  ],
+  "guard_Lv2": [],
+  "guard_Lv3": [],
+  "guard_air_Lv2": [],
+  "guard_air_Lv3": []
+}

@@ -1,0 +1,237 @@
+
+s2022_Soldier.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+s2022_Soldier/Bandage_L_00_D1
+  rotate: false
+  xy: 1872, 7
+  size: 20, 187
+  orig: 20, 189
+  offset: 0, 0
+  index: -1
+s2022_Soldier/Belt_00_D1
+  rotate: false
+  xy: 436, 411
+  size: 147, 77
+  orig: 166, 77
+  offset: 0, 0
+  index: -1
+s2022_Soldier/Bow_00_D1
+  rotate: false
+  xy: 436, 421
+  size: 885, 207
+  orig: 885, 207
+  offset: 0, 0
+  index: -1
+s2022_Soldier/Bow_Arrow
+  rotate: false
+  xy: 1714, 34
+  size: 41, 594
+  orig: 47, 600
+  offset: 3, 3
+  index: -1
+s2022_Soldier/Bow_String_00_D1
+  rotate: false
+  xy: 948, 16
+  size: 801, 87
+  orig: 801, 87
+  offset: 0, 0
+  index: -1
+s2022_Soldier/Bust_00_D1
+  rotate: false
+  xy: 2, 382
+  size: 249, 246
+  orig: 249, 246
+  offset: 0, 0
+  index: -1
+s2022_Soldier/Foot_L_00_D1
+  rotate: false
+  xy: 927, 3
+  size: 144, 84
+  orig: 144, 84
+  offset: 0, 0
+  index: -1
+s2022_Soldier/Foot_R_00_D1
+  rotate: false
+  xy: 436, 552
+  size: 157, 77
+  orig: 157, 79
+  offset: 0, 0
+  index: -1
+s2022_Soldier/Hair_Back_00_D1
+  rotate: false
+  xy: 423, 43
+  size: 117, 227
+  orig: 117, 227
+  offset: 0, 0
+  index: -1
+s2022_Soldier/Hair_front_00_D1
+  rotate: false
+  xy: 800, 331
+  size: 213, 241
+  orig: 213, 241
+  offset: 0, 0
+  index: -1
+s2022_Soldier/Hand_L_00_D1
+  rotate: false
+  xy: 1829, 467
+  size: 81, 110
+  orig: 87, 116
+  offset: 3, 3
+  index: -1
+s2022_Soldier/Hand_R_00_D1
+  rotate: false
+  xy: 2, 37
+  size: 79, 114
+  orig: 85, 120
+  offset: 3, 3
+  index: -1
+s2022_Soldier/Hand_R_01_D1
+  rotate: false
+  xy: 262, 298
+  size: 64, 106
+  orig: 68, 106
+  offset: 0, 0
+  index: -1
+s2022_Soldier/Head_01_D1
+  rotate: false
+  xy: 2, 148
+  size: 158, 233
+  orig: 166, 233
+  offset: 0, 0
+  index: -1
+s2022_Soldier/LowArm_L_00_D1
+  rotate: false
+  xy: 683, 105
+  size: 61, 261
+  orig: 67, 267
+  offset: 3, 3
+  index: -1
+s2022_Soldier/LowArm_R_00_D1
+  rotate: false
+  xy: 1816, 193
+  size: 70, 233
+  orig: 70, 233
+  offset: 0, 0
+  index: -1
+s2022_Soldier/LowLeg_R_00_D1
+  rotate: false
+  xy: 1757, 21
+  size: 120, 170
+  orig: 122, 170
+  offset: 1, 0
+  index: -1
+s2022_Soldier/Lowleg_L_00_D1
+  rotate: false
+  xy: 855, 46
+  size: 106, 195
+  orig: 115, 195
+  offset: 0, 0
+  index: -1
+s2022_Soldier/Neck_00_D1
+  rotate: false
+  xy: 140, 258
+  size: 111, 122
+  orig: 113, 122
+  offset: 0, 0
+  index: -1
+s2022_Soldier/ShoulderArmer_L_00_D1
+  rotate: false
+  xy: 253, 406
+  size: 181, 222
+  orig: 187, 228
+  offset: 3, 3
+  index: -1
+s2022_Soldier/Skirt_Back
+  rotate: false
+  xy: 583, 373
+  size: 215, 183
+  orig: 215, 183
+  offset: 0, 0
+  index: -1
+s2022_Soldier/Skirt_front_00_D1
+  rotate: false
+  xy: 1465, 424
+  size: 247, 204
+  orig: 247, 204
+  offset: 0, 0
+  index: -1
+s2022_Soldier/Stall_00_D1
+  rotate: false
+  xy: 1321, 336
+  size: 152, 292
+  orig: 152, 292
+  offset: 0, 0
+  index: -1
+s2022_Soldier/Stall_Back_00_D1
+  rotate: false
+  xy: 345, 210
+  size: 100, 195
+  orig: 100, 195
+  offset: 0, 0
+  index: -1
+s2022_Soldier/Stall_L_00_D1
+  rotate: false
+  xy: 665, 3
+  size: 181, 56
+  orig: 181, 57
+  offset: 0, 1
+  index: -1
+s2022_Soldier/Stall_R_00_D1
+  rotate: false
+  xy: 432, 250
+  size: 153, 153
+  orig: 153, 153
+  offset: 0, 0
+  index: -1
+s2022_Soldier/Stall_knot_00_D1
+  rotate: false
+  xy: 242, 11
+  size: 95, 54
+  orig: 101, 60
+  offset: 3, 3
+  index: -1
+s2022_Soldier/UpArm_L_00_D1
+  rotate: false
+  xy: 134, 40
+  size: 168, 257
+  orig: 178, 257
+  offset: 10, 0
+  index: -1
+s2022_Soldier/UpArm_R_00_D1
+  rotate: false
+  xy: 1757, 412
+  size: 74, 216
+  orig: 74, 216
+  offset: 0, 0
+  index: -1
+s2022_Soldier/Upleg_L_00_D1
+  rotate: false
+  xy: 281, 47
+  size: 140, 207
+  orig: 140, 207
+  offset: 0, 0
+  index: -1
+s2022_Soldier/Upleg_R_00_D1
+  rotate: false
+  xy: 493, 46
+  size: 187, 204
+  orig: 187, 204
+  offset: 0, 0
+  index: -1
+s2022_Soldier/Waist_00_D1
+  rotate: false
+  xy: 740, 51
+  size: 118, 135
+  orig: 118, 136
+  offset: 0, 0
+  index: -1
+s2022_Soldier/eye_00_D1
+  rotate: false
+  xy: 2, 611
+  size: 22, 17
+  orig: 28, 23
+  offset: 3, 3
+  index: -1

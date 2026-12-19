@@ -1,0 +1,2 @@
+t_diffring_g : OK(G8→遮罩PNG) 256x256  <- enderlilies/content/_zenith/art/effects/textures/t_diffring_g.uasset
+t_ballsoft_g : OK(G8→遮罩PNG) 64x64  <- enderlilies/content/_zenith/art/effects/textures/t_ballsoft_g.uasset

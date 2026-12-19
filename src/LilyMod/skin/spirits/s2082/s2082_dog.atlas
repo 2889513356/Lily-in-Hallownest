@@ -1,0 +1,419 @@
+
+s2082_Dog.png
+size: 512,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+s2082_Dog/Body
+  rotate: false
+  xy: 2, 1125
+  size: 241, 200
+  orig: 241, 200
+  offset: 0, 0
+  index: -1
+s2082_Dog/Bust
+  rotate: false
+  xy: 2, 1810
+  size: 236, 237
+  orig: 236, 237
+  offset: 0, 0
+  index: -1
+s2082_Dog/Chin_00
+  rotate: false
+  xy: 34, 196
+  size: 195, 154
+  orig: 195, 161
+  offset: 0, 0
+  index: -1
+s2082_Dog/Chin_01
+  rotate: false
+  xy: 194, 853
+  size: 158, 106
+  orig: 158, 106
+  offset: 0, 0
+  index: -1
+s2082_Dog/Ear_L
+  rotate: false
+  xy: 239, 1123
+  size: 69, 137
+  orig: 69, 137
+  offset: 0, 0
+  index: -1
+s2082_Dog/Ear_R
+  rotate: false
+  xy: 293, 683
+  size: 42, 112
+  orig: 42, 112
+  offset: 0, 0
+  index: -1
+s2082_Dog/Fang
+  rotate: false
+  xy: 2, 1982
+  size: 35, 65
+  orig: 37, 66
+  offset: 2, 1
+  index: -1
+s2082_Dog/Finger_B_L
+  rotate: false
+  xy: 226, 281
+  size: 97, 55
+  orig: 99, 58
+  offset: 0, 2
+  index: -1
+s2082_Dog/Finger_B_R
+  rotate: false
+  xy: 291, 1794
+  size: 82, 55
+  orig: 83, 55
+  offset: 0, 0
+  index: -1
+s2082_Dog/Finger_F_L_1_1
+  rotate: false
+  xy: 72, 1780
+  size: 43, 28
+  orig: 43, 28
+  offset: 0, 0
+  index: -1
+s2082_Dog/Finger_F_L_1_2
+  rotate: false
+  xy: 280, 1633
+  size: 58, 53
+  orig: 61, 54
+  offset: 2, 1
+  index: -1
+s2082_Dog/Finger_F_L_2_1
+  rotate: false
+  xy: 312, 1406
+  size: 41, 28
+  orig: 44, 28
+  offset: 1, 0
+  index: -1
+s2082_Dog/Finger_F_L_2_2
+  rotate: false
+  xy: 307, 491
+  size: 44, 38
+  orig: 45, 39
+  offset: 0, 1
+  index: -1
+s2082_Dog/Finger_F_L_2_3
+  rotate: false
+  xy: 301, 63
+  size: 46, 43
+  orig: 50, 44
+  offset: 3, 1
+  index: -1
+s2082_Dog/Finger_F_L_3_1
+  rotate: false
+  xy: 310, 567
+  size: 43, 28
+  orig: 43, 28
+  offset: 0, 0
+  index: -1
+s2082_Dog/Finger_F_L_3_2
+  rotate: false
+  xy: 299, 203
+  size: 43, 42
+  orig: 51, 43
+  offset: 7, 1
+  index: -1
+s2082_Dog/Finger_F_L_3_3
+  rotate: false
+  xy: 288, 530
+  size: 50, 49
+  orig: 55, 52
+  offset: 1, 1
+  index: -1
+s2082_Dog/Finger_F_L_4_1
+  rotate: false
+  xy: 78, 1756
+  size: 28, 23
+  orig: 29, 26
+  offset: 0, 2
+  index: -1
+s2082_Dog/Finger_F_L_4_2
+  rotate: false
+  xy: 318, 1913
+  size: 33, 31
+  orig: 39, 31
+  offset: 6, 0
+  index: -1
+s2082_Dog/Finger_F_L_4_3
+  rotate: false
+  xy: 316, 1944
+  size: 33, 42
+  orig: 34, 44
+  offset: 0, 0
+  index: -1
+s2082_Dog/Finger_F_R_1_1
+  rotate: false
+  xy: 306, 666
+  size: 46, 30
+  orig: 46, 31
+  offset: 0, 1
+  index: -1
+s2082_Dog/Finger_F_R_1_2
+  rotate: false
+  xy: 297, 1293
+  size: 51, 29
+  orig: 51, 29
+  offset: 0, 0
+  index: -1
+s2082_Dog/Finger_F_R_2_1
+  rotate: false
+  xy: 308, 1987
+  size: 46, 27
+  orig: 47, 27
+  offset: 1, 0
+  index: -1
+s2082_Dog/Finger_F_R_2_2
+  rotate: false
+  xy: 310, 1171
+  size: 34, 38
+  orig: 38, 39
+  offset: 2, 1
+  index: -1
+s2082_Dog/Finger_F_R_2_3
+  rotate: false
+  xy: 307, 1593
+  size: 40, 42
+  orig: 42, 45
+  offset: 0, 0
+  index: -1
+s2082_Dog/Finger_F_R_3_1
+  rotate: false
+  xy: 2, 1672
+  size: 46, 30
+  orig: 46, 30
+  offset: 0, 0
+  index: -1
+s2082_Dog/Finger_F_R_3_2
+  rotate: false
+  xy: 313, 633
+  size: 33, 34
+  orig: 37, 34
+  offset: 1, 0
+  index: -1
+s2082_Dog/Finger_F_R_3_3
+  rotate: false
+  xy: 300, 1211
+  size: 42, 39
+  orig: 44, 39
+  offset: 0, 0
+  index: -1
+s2082_Dog/Finger_F_R_4_1
+  rotate: false
+  xy: 307, 103
+  size: 47, 26
+  orig: 47, 27
+  offset: 0, 0
+  index: -1
+s2082_Dog/Finger_F_R_4_2
+  rotate: false
+  xy: 317, 1657
+  size: 33, 34
+  orig: 36, 34
+  offset: 3, 0
+  index: -1
+s2082_Dog/Finger_F_R_4_3
+  rotate: false
+  xy: 315, 2015
+  size: 40, 32
+  orig: 41, 33
+  offset: 0, 0
+  index: -1
+s2082_Dog/Foot_B_L
+  rotate: false
+  xy: 262, 797
+  size: 89, 54
+  orig: 89, 54
+  offset: 0, 0
+  index: -1
+s2082_Dog/Foot_B_R
+  rotate: false
+  xy: 271, 1239
+  size: 88, 51
+  orig: 88, 51
+  offset: 0, 0
+  index: -1
+s2082_Dog/Fur_Shoulder
+  rotate: false
+  xy: 132, 3
+  size: 206, 115
+  orig: 206, 115
+  offset: 0, 0
+  index: -1
+s2082_Dog/Girl_Eye
+  rotate: false
+  xy: 279, 252
+  size: 61, 34
+  orig: 62, 34
+  offset: 0, 0
+  index: -1
+s2082_Dog/Girl_Hair_L
+  rotate: false
+  xy: 227, 1416
+  size: 125, 158
+  orig: 125, 159
+  offset: 0, 0
+  index: -1
+s2082_Dog/Girl_Hair_R
+  rotate: false
+  xy: 223, 100
+  size: 101, 174
+  orig: 101, 174
+  offset: 0, 0
+  index: -1
+s2082_Dog/Girl_Head
+  rotate: false
+  xy: 2, 56
+  size: 145, 166
+  orig: 145, 166
+  offset: 0, 0
+  index: -1
+s2082_Dog/Girl_Lead
+  rotate: false
+  xy: 302, 950
+  size: 30, 219
+  orig: 30, 221
+  offset: 0, 2
+  index: -1
+s2082_Dog/Girl_Mouse_1
+  rotate: false
+  xy: 212, 2039
+  size: 17, 7
+  orig: 23, 13
+  offset: 3, 3
+  index: -1
+s2082_Dog/Girl_Mouse_2
+  rotate: false
+  xy: 180, 2029
+  size: 29, 18
+  orig: 29, 19
+  offset: 0, 1
+  index: -1
+s2082_Dog/Hand_F_L
+  rotate: false
+  xy: 218, 1998
+  size: 102, 48
+  orig: 102, 48
+  offset: 0, 0
+  index: -1
+s2082_Dog/Hand_F_R
+  rotate: false
+  xy: 245, 338
+  size: 100, 50
+  orig: 102, 54
+  offset: 2, 0
+  index: -1
+s2082_Dog/Head
+  rotate: false
+  xy: 2, 538
+  size: 253, 170
+  orig: 253, 170
+  offset: 0, 0
+  index: -1
+s2082_Dog/Hip
+  rotate: false
+  xy: 2, 927
+  size: 215, 208
+  orig: 215, 208
+  offset: 0, 0
+  index: -1
+s2082_Dog/Lowleg_B_L
+  rotate: false
+  xy: 245, 394
+  size: 91, 169
+  orig: 91, 169
+  offset: 0, 0
+  index: -1
+s2082_Dog/Lowleg_B_R
+  rotate: false
+  xy: 229, 1685
+  size: 121, 157
+  orig: 121, 157
+  offset: 0, 0
+  index: -1
+s2082_Dog/Lowleg_F_L
+  rotate: false
+  xy: 2, 1703
+  size: 86, 119
+  orig: 86, 119
+  offset: 0, 0
+  index: -1
+s2082_Dog/Lowleg_F_R
+  rotate: false
+  xy: 244, 579
+  size: 82, 130
+  orig: 82, 135
+  offset: 0, 0
+  index: -1
+s2082_Dog/Midleg_B_L
+  rotate: false
+  xy: 190, 1262
+  size: 158, 152
+  orig: 158, 152
+  offset: 0, 0
+  index: -1
+s2082_Dog/Midleg_B_R
+  rotate: false
+  xy: 195, 1485
+  size: 118, 171
+  orig: 118, 171
+  offset: 0, 0
+  index: -1
+s2082_Dog/Midleg_F_L
+  rotate: false
+  xy: 236, 1839
+  size: 83, 155
+  orig: 83, 155
+  offset: 0, 0
+  index: -1
+s2082_Dog/Midleg_F_R
+  rotate: false
+  xy: 216, 958
+  size: 82, 174
+  orig: 82, 174
+  offset: 0, 0
+  index: -1
+s2082_Dog/Neck
+  rotate: false
+  xy: 2, 1319
+  size: 235, 227
+  orig: 235, 227
+  offset: 0, 0
+  index: -1
+s2082_Dog/Tail
+  rotate: false
+  xy: 2, 1547
+  size: 250, 264
+  orig: 250, 264
+  offset: 0, 0
+  index: -1
+s2082_Dog/Upleg_B_L
+  rotate: false
+  xy: 133, 677
+  size: 137, 220
+  orig: 137, 220
+  offset: 0, 0
+  index: -1
+s2082_Dog/Upleg_B_R
+  rotate: false
+  xy: 2, 710
+  size: 129, 221
+  orig: 135, 227
+  offset: 3, 3
+  index: -1
+s2082_Dog/Upleg_F_L
+  rotate: false
+  xy: 2, 349
+  size: 127, 221
+  orig: 127, 221
+  offset: 0, 0
+  index: -1
+s2082_Dog/Upleg_F_R
+  rotate: false
+  xy: 130, 337
+  size: 113, 199
+  orig: 119, 205
+  offset: 3, 3
+  index: -1

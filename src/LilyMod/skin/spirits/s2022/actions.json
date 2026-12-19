@@ -1,0 +1,1500 @@
+{
+  "ground": {
+    "AbilityTimeline": {
+      "Entries": [
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityContainer_S2022_AttackArrow_LV5_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityContainer_S2022_AttackArrow_LV5.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.3
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "SpawnBone": "ESpineBone::HandRight",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": true
+          },
+          "From": 0.03,
+          "To": 0.0,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        }
+      ]
+    }
+  },
+  "groundBase": {
+    "SpiritDirectionStyle": "ESpiritDirectionStyle::DashBeforeAction",
+    "EnemyPawnCollisionResponse": "ECR_Overlap",
+    "DirectionDashAnimations": [
+      {
+        "AnimationName": "attack_A_move",
+        "bLoop": false,
+        "bHold": true,
+        "bUseRootMotion": false,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "Animations": [
+      {
+        "AnimationName": "attack_A",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": true,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "StateTimeline": {
+      "StateEntries": [
+        {
+          "State": {
+            "ObjectName": "Class'StateIgnoreGravity'",
+            "ObjectPath": "/Script/Zenith"
+          },
+          "From": 0.0,
+          "To": 0.0
+        }
+      ]
+    },
+    "AbilityTimeline": {
+      "Entries": [
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityContainer_S2022_AttackArrow_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityContainer_S2022_AttackArrow.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.3
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "SpawnBone": "ESpineBone::HandRight",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": true
+          },
+          "From": 0.03,
+          "To": 0.0,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        }
+      ]
+    },
+    "AllowOverrideFromCommands": 56
+  },
+  "air": {
+    "AbilityTimeline": {
+      "Entries": [
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityContainer_S2022_AttackArrow_LV5_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityContainer_S2022_AttackArrow_LV5.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.25
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "SpawnBone": "ESpineBone::HandRight",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": true
+          },
+          "From": 0.03,
+          "To": 0.0,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        }
+      ]
+    }
+  },
+  "airBase": {
+    "SpiritDirectionStyle": "ESpiritDirectionStyle::CopySummoner",
+    "EnemyPawnCollisionResponse": "ECR_Overlap",
+    "Animations": [
+      {
+        "AnimationName": "attack_B",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": true,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "bResetVelocity": true,
+    "StateTimeline": {
+      "StateEntries": [
+        {
+          "State": {
+            "ObjectName": "Class'StateIgnoreGravity'",
+            "ObjectPath": "/Script/Zenith"
+          },
+          "From": 0.0,
+          "To": 0.0
+        }
+      ]
+    },
+    "AbilityTimeline": {
+      "Entries": [
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityContainer_S2022_AttackArrow_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityContainer_S2022_AttackArrow.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.25
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "SpawnBone": "ESpineBone::HandRight",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": true
+          },
+          "From": 0.03,
+          "To": 0.0,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        }
+      ]
+    },
+    "AllowOverrideFromCommands": 56
+  },
+  "volley": [
+    {
+      "AbilityDescription": {
+        "AbilityClass": {
+          "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2022_Arrow_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.0"
+        },
+        "AbilityParameters": {
+          "MaxExecutionTimeOverride": 0.0,
+          "DamageRate": 0.58
+        },
+        "Offset": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.17364778,
+            "Z": 0.0,
+            "W": 0.98480785,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 180.0,
+            "Y": 0.0,
+            "Z": -15.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnBone": "ESpineBone::HandRight",
+        "CustomSpawnBone": "None",
+        "bFollowSpawnBoneRotation": false,
+        "AttachBone": "ESpineBone::None",
+        "CustomAttachBone": "None",
+        "bFollowAttachBoneRotation": false,
+        "bFireAndForget": true
+      },
+      "From": 0.03,
+      "To": 0.0,
+      "AbilityVisualCue": {
+        "bUseVisualCue": false,
+        "VisualCueFX": null,
+        "LeadTime": 1.0
+      },
+      "Instance": null
+    },
+    {
+      "AbilityDescription": {
+        "AbilityClass": {
+          "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2022_Arrow_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.0"
+        },
+        "AbilityParameters": {
+          "MaxExecutionTimeOverride": 0.0,
+          "DamageRate": 0.61
+        },
+        "Offset": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.1908089,
+            "Z": 0.0,
+            "W": 0.9816272,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 150.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnBone": "ESpineBone::HandRight",
+        "CustomSpawnBone": "None",
+        "bFollowSpawnBoneRotation": false,
+        "AttachBone": "ESpineBone::None",
+        "CustomAttachBone": "None",
+        "bFollowAttachBoneRotation": false,
+        "bFireAndForget": true
+      },
+      "From": 0.04,
+      "To": 0.0,
+      "AbilityVisualCue": {
+        "bUseVisualCue": false,
+        "VisualCueFX": null,
+        "LeadTime": 1.0
+      },
+      "Instance": null
+    },
+    {
+      "AbilityDescription": {
+        "AbilityClass": {
+          "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2022_Arrow_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.0"
+        },
+        "AbilityParameters": {
+          "MaxExecutionTimeOverride": 0.0,
+          "DamageRate": 0.56
+        },
+        "Offset": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.2079117,
+            "Z": 0.0,
+            "W": 0.9781476,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0000001
+          },
+          "Translation": {
+            "X": 120.0,
+            "Y": 0.0,
+            "Z": 15.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnBone": "ESpineBone::HandRight",
+        "CustomSpawnBone": "None",
+        "bFollowSpawnBoneRotation": false,
+        "AttachBone": "ESpineBone::None",
+        "CustomAttachBone": "None",
+        "bFollowAttachBoneRotation": false,
+        "bFireAndForget": true
+      },
+      "From": 0.05,
+      "To": 0.0,
+      "AbilityVisualCue": {
+        "bUseVisualCue": false,
+        "VisualCueFX": null,
+        "LeadTime": 1.0
+      },
+      "Instance": null
+    },
+    {
+      "AbilityDescription": {
+        "AbilityClass": {
+          "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2022_Arrow_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.0"
+        },
+        "AbilityParameters": {
+          "MaxExecutionTimeOverride": 0.0,
+          "DamageRate": 0.59
+        },
+        "Offset": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.22495107,
+            "Z": 0.0,
+            "W": 0.97437006,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 90.0,
+            "Y": 0.0,
+            "Z": 30.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnBone": "ESpineBone::HandRight",
+        "CustomSpawnBone": "None",
+        "bFollowSpawnBoneRotation": false,
+        "AttachBone": "ESpineBone::None",
+        "CustomAttachBone": "None",
+        "bFollowAttachBoneRotation": false,
+        "bFireAndForget": true
+      },
+      "From": 0.06,
+      "To": 0.0,
+      "AbilityVisualCue": {
+        "bUseVisualCue": false,
+        "VisualCueFX": null,
+        "LeadTime": 1.0
+      },
+      "Instance": null
+    },
+    {
+      "AbilityDescription": {
+        "AbilityClass": {
+          "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2022_Arrow_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.0"
+        },
+        "AbilityParameters": {
+          "MaxExecutionTimeOverride": 0.0,
+          "DamageRate": 0.57
+        },
+        "Offset": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.24192175,
+            "Z": 0.0,
+            "W": 0.9702958,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 60.0,
+            "Y": 0.0,
+            "Z": 45.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnBone": "ESpineBone::HandRight",
+        "CustomSpawnBone": "None",
+        "bFollowSpawnBoneRotation": false,
+        "AttachBone": "ESpineBone::None",
+        "CustomAttachBone": "None",
+        "bFollowAttachBoneRotation": false,
+        "bFireAndForget": true
+      },
+      "From": 0.07,
+      "To": 0.0,
+      "AbilityVisualCue": {
+        "bUseVisualCue": false,
+        "VisualCueFX": null,
+        "LeadTime": 1.0
+      },
+      "Instance": null
+    },
+    {
+      "AbilityDescription": {
+        "AbilityClass": {
+          "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2022_Arrow_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.0"
+        },
+        "AbilityParameters": {
+          "MaxExecutionTimeOverride": 0.0,
+          "DamageRate": 0.54
+        },
+        "Offset": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.25881904,
+            "Z": 0.0,
+            "W": 0.9659258,
+            "IsNormalized": true,
+            "Size": 0.99999994,
+            "SizeSquared": 0.99999994
+          },
+          "Translation": {
+            "X": 30.0,
+            "Y": 0.0,
+            "Z": 60.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnBone": "ESpineBone::HandRight",
+        "CustomSpawnBone": "None",
+        "bFollowSpawnBoneRotation": false,
+        "AttachBone": "ESpineBone::None",
+        "CustomAttachBone": "None",
+        "bFollowAttachBoneRotation": false,
+        "bFireAndForget": true
+      },
+      "From": 0.08,
+      "To": 0.0,
+      "AbilityVisualCue": {
+        "bUseVisualCue": false,
+        "VisualCueFX": null,
+        "LeadTime": 1.0
+      },
+      "Instance": null
+    },
+    {
+      "AbilityDescription": {
+        "AbilityClass": {
+          "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2022_Arrow_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.0"
+        },
+        "AbilityParameters": {
+          "MaxExecutionTimeOverride": 0.0,
+          "DamageRate": 0.56
+        },
+        "Offset": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.27563727,
+            "Z": 0.0,
+            "W": 0.96126175,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0000001
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 75.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnBone": "ESpineBone::HandRight",
+        "CustomSpawnBone": "None",
+        "bFollowSpawnBoneRotation": false,
+        "AttachBone": "ESpineBone::None",
+        "CustomAttachBone": "None",
+        "bFollowAttachBoneRotation": false,
+        "bFireAndForget": true
+      },
+      "From": 0.09,
+      "To": 0.0,
+      "AbilityVisualCue": {
+        "bUseVisualCue": false,
+        "VisualCueFX": null,
+        "LeadTime": 1.0
+      },
+      "Instance": null
+    },
+    {
+      "AbilityDescription": {
+        "AbilityClass": {
+          "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2022_Arrow_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.0"
+        },
+        "AbilityParameters": {
+          "MaxExecutionTimeOverride": 0.0,
+          "DamageRate": 0.58
+        },
+        "Offset": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.29237133,
+            "Z": 0.0,
+            "W": 0.95630485,
+            "IsNormalized": true,
+            "Size": 0.99999994,
+            "SizeSquared": 0.99999994
+          },
+          "Translation": {
+            "X": -30.0,
+            "Y": 0.0,
+            "Z": 90.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnBone": "ESpineBone::HandRight",
+        "CustomSpawnBone": "None",
+        "bFollowSpawnBoneRotation": false,
+        "AttachBone": "ESpineBone::None",
+        "CustomAttachBone": "None",
+        "bFollowAttachBoneRotation": false,
+        "bFireAndForget": true
+      },
+      "From": 0.1,
+      "To": 0.0,
+      "AbilityVisualCue": {
+        "bUseVisualCue": false,
+        "VisualCueFX": null,
+        "LeadTime": 1.0
+      },
+      "Instance": null
+    },
+    {
+      "AbilityDescription": {
+        "AbilityClass": {
+          "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2022_Arrow_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.0"
+        },
+        "AbilityParameters": {
+          "MaxExecutionTimeOverride": 0.0,
+          "DamageRate": 0.6
+        },
+        "Offset": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.309017,
+            "Z": 0.0,
+            "W": 0.95105654,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": -60.0,
+            "Y": 0.0,
+            "Z": 105.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnBone": "ESpineBone::HandRight",
+        "CustomSpawnBone": "None",
+        "bFollowSpawnBoneRotation": false,
+        "AttachBone": "ESpineBone::None",
+        "CustomAttachBone": "None",
+        "bFollowAttachBoneRotation": false,
+        "bFireAndForget": true
+      },
+      "From": 0.11,
+      "To": 0.0,
+      "AbilityVisualCue": {
+        "bUseVisualCue": false,
+        "VisualCueFX": null,
+        "LeadTime": 1.0
+      },
+      "Instance": null
+    }
+  ],
+  "projectile": [
+    {
+      "Type": "BlueprintGeneratedClass",
+      "Name": "AbilityHitbox_s2022_Arrow_C",
+      "Class": "UScriptClass'BlueprintGeneratedClass'",
+      "Super": {
+        "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_ProjectileBase_C'",
+        "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/AbilityHitbox_ProjectileBase.3"
+      },
+      "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "SimpleConstructionScript": {
+          "ObjectName": "SimpleConstructionScript'AbilityHitbox_s2022_Arrow_C:SimpleConstructionScript_0'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.24"
+        },
+        "InheritableComponentHandler": {
+          "ObjectName": "InheritableComponentHandler'AbilityHitbox_s2022_Arrow_C:InheritableComponentHandler'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.12"
+        }
+      },
+      "ChildProperties": [
+        {
+          "Type": "ObjectProperty",
+          "Name": "PaperSprite",
+          "Flags": "RF_Public | RF_LoadCompleted",
+          "ElementSize": 8,
+          "PropertyFlags": "BlueprintVisible | InstancedReference | NonTransactional | UObjectWrapper",
+          "PropertyClass": {
+            "ObjectName": "Class'PaperSpriteComponent'",
+            "ObjectPath": "/Script/Paper2D"
+          }
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "Box",
+          "Flags": "RF_Public | RF_LoadCompleted",
+          "ElementSize": 8,
+          "PropertyFlags": "BlueprintVisible | InstancedReference | NonTransactional | UObjectWrapper",
+          "PropertyClass": {
+            "ObjectName": "Class'BoxComponent'",
+            "ObjectPath": "/Script/Engine"
+          }
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "AE_StunDamageAbsolute",
+          "Flags": "RF_Public | RF_LoadCompleted",
+          "ElementSize": 8,
+          "PropertyFlags": "BlueprintVisible | InstancedReference | NonTransactional | UObjectWrapper",
+          "PropertyClass": {
+            "ObjectName": "Class'AE_StunDamageAbsolute'",
+            "ObjectPath": "/Script/Zenith"
+          }
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "AE_StaminaDamageAbsolute",
+          "Flags": "RF_Public | RF_LoadCompleted",
+          "ElementSize": 8,
+          "PropertyFlags": "BlueprintVisible | InstancedReference | NonTransactional | UObjectWrapper",
+          "PropertyClass": {
+            "ObjectName": "Class'AE_StaminaDamageAbsolute'",
+            "ObjectPath": "/Script/Zenith"
+          }
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "AutoMove",
+          "Flags": "RF_Public | RF_LoadCompleted",
+          "ElementSize": 8,
+          "PropertyFlags": "BlueprintVisible | InstancedReference | NonTransactional | UObjectWrapper",
+          "PropertyClass": {
+            "ObjectName": "Class'AutoMoveComponent'",
+            "ObjectPath": "/Script/Zenith"
+          }
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "AE_Damage",
+          "Flags": "RF_Public | RF_LoadCompleted",
+          "ElementSize": 8,
+          "PropertyFlags": "BlueprintVisible | InstancedReference | NonTransactional | UObjectWrapper",
+          "PropertyClass": {
+            "ObjectName": "Class'AE_DamageComponent'",
+            "ObjectPath": "/Script/Zenith"
+          }
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "AE_Knockback",
+          "Flags": "RF_Public | RF_LoadCompleted",
+          "ElementSize": 8,
+          "PropertyFlags": "BlueprintVisible | InstancedReference | NonTransactional | UObjectWrapper",
+          "PropertyClass": {
+            "ObjectName": "Class'AE_KnockbackComponent'",
+            "ObjectPath": "/Script/Zenith"
+          }
+        }
+      ],
+      "ClassFlags": "CLASS_Config | CLASS_Optional | CLASS_ReplicationDataIsSetUp | CLASS_CompiledFromBlueprint | CLASS_HasInstancedReference",
+      "ClassWithin": {
+        "ObjectName": "Class'Object'",
+        "ObjectPath": "/Script/CoreUObject"
+      },
+      "ClassConfigName": "Engine",
+      "bCooked": true,
+      "ClassDefaultObject": {
+        "ObjectName": "AbilityHitbox_s2022_Arrow_C'Default__AbilityHitbox_s2022_Arrow_C'",
+        "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.1"
+      }
+    },
+    {
+      "Type": "AbilityHitbox_s2022_Arrow_C",
+      "Name": "Default__AbilityHitbox_s2022_Arrow_C",
+      "Class": "BlueprintGeneratedClass'/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.AbilityHitbox_s2022_Arrow_C'",
+      "Template": {
+        "ObjectName": "AbilityHitbox_ProjectileBase_C'Default__AbilityHitbox_ProjectileBase_C'",
+        "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/AbilityHitbox_ProjectileBase.4"
+      },
+      "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "TrailFX": {
+          "ObjectName": "ParticleSystem'PS_ArrowTrail'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_ArrowTrail.16"
+        },
+        "BlockingCollisionChannels": [
+          "ECC_WorldStatic",
+          "ECC_WorldDynamic"
+        ],
+        "RootSceneComponent": {
+          "ObjectName": "SceneComponent'Default__AbilityHitbox_s2022_Arrow_C:Root'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.15"
+        },
+        "MaxExecutionTime": 0.5,
+        "RootComponent": {
+          "ObjectName": "SceneComponent'Default__AbilityHitbox_s2022_Arrow_C:Root'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.15"
+        }
+      }
+    },
+    {
+      "Type": "AE_DamageComponent",
+      "Name": "AE_Damage_GEN_VARIABLE",
+      "Outer": "AbilityHitbox_s2022_Arrow_C",
+      "Class": "UScriptClass'AE_DamageComponent'",
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted"
+    },
+    {
+      "Type": "AE_FXOnTrigger_C",
+      "Name": "AE_FXOnTrigger1_GEN_VARIABLE",
+      "Outer": "AbilityHitbox_s2022_Arrow_C",
+      "Class": "BlueprintGeneratedClass'/Game/_Zenith/Gameplay/Abilities/AbilityEffects/AE_FXOnTrigger.AE_FXOnTrigger_C'",
+      "Template": {
+        "ObjectName": "AE_FXOnTrigger_C'AbilityHitbox_ProjectileBase_C:AE_FXOnTrigger1_GEN_VARIABLE'",
+        "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/AbilityHitbox_ProjectileBase.6"
+      },
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted | RF_InheritableComponentTemplate",
+      "Properties": {
+        "ParticleSystem": {
+          "ObjectName": "ParticleSystem'PS_Hit_Sp_Projectile_01'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/GamePlay/PS_Hit_Sp_Projectile_01.69"
+        }
+      }
+    },
+    {
+      "Type": "AE_FXOnTrigger_C",
+      "Name": "AE_FXOnTrigger_GEN_VARIABLE",
+      "Outer": "AbilityHitbox_s2022_Arrow_C",
+      "Class": "BlueprintGeneratedClass'/Game/_Zenith/Gameplay/Abilities/AbilityEffects/AE_FXOnTrigger.AE_FXOnTrigger_C'",
+      "Template": {
+        "ObjectName": "AE_FXOnTrigger_C'AbilityHitbox_ProjectileBase_C:AE_FXOnTrigger_GEN_VARIABLE'",
+        "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/AbilityHitbox_ProjectileBase.7"
+      },
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted | RF_InheritableComponentTemplate",
+      "Properties": {
+        "ParticleSystem": {
+          "ObjectName": "ParticleSystem'PS_Liquid02'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/GamePlay/PS_Liquid02.94"
+        }
+      }
+    },
+    {
+      "Type": "AE_KnockbackComponent",
+      "Name": "AE_Knockback_GEN_VARIABLE",
+      "Outer": "AbilityHitbox_s2022_Arrow_C",
+      "Class": "UScriptClass'AE_KnockbackComponent'",
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "KnockbackData": {
+          "StunTime": 0.25,
+          "MoveTime": 0.25
+        }
+      }
+    },
+    {
+      "Type": "AE_PlaySE_C",
+      "Name": "AE_PlaySE_GEN_VARIABLE",
+      "Outer": "AbilityHitbox_s2022_Arrow_C",
+      "Class": "BlueprintGeneratedClass'/Game/_Zenith/Gameplay/Abilities/AbilityEffects/AE_PlaySE.AE_PlaySE_C'",
+      "Template": {
+        "ObjectName": "AE_PlaySE_C'AbilityHitbox_ProjectileBase_C:AE_PlaySE_GEN_VARIABLE'",
+        "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/AbilityHitbox_ProjectileBase.8"
+      },
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted | RF_InheritableComponentTemplate",
+      "Properties": {
+        "Action": "ESoundAction::Stab"
+      }
+    },
+    {
+      "Type": "AE_RestoreMPToInvokerComponent",
+      "Name": "AE_RestoreMPToInvoker_GEN_VARIABLE",
+      "Outer": "AbilityHitbox_s2022_Arrow_C",
+      "Class": "UScriptClass'AE_RestoreMPToInvokerComponent'",
+      "Template": {
+        "ObjectName": "AE_RestoreMPToInvokerComponent'AbilityHitbox_ProjectileBase_C:AE_RestoreMPToInvoker_GEN_VARIABLE'",
+        "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/AbilityHitbox_ProjectileBase.9"
+      },
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted | RF_InheritableComponentTemplate",
+      "Properties": {
+        "MpToRestore": 4
+      }
+    },
+    {
+      "Type": "AE_StaminaDamageAbsolute",
+      "Name": "AE_StaminaDamageAbsolute_GEN_VARIABLE",
+      "Outer": "AbilityHitbox_s2022_Arrow_C",
+      "Class": "UScriptClass'AE_StaminaDamageAbsolute'",
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "Damage": 15
+      }
+    },
+    {
+      "Type": "AE_StunDamageAbsolute",
+      "Name": "AE_StunDamageAbsolute_GEN_VARIABLE",
+      "Outer": "AbilityHitbox_s2022_Arrow_C",
+      "Class": "UScriptClass'AE_StunDamageAbsolute'",
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "Damage": 15
+      }
+    },
+    {
+      "Type": "AutoMoveComponent",
+      "Name": "AutoMove_GEN_VARIABLE",
+      "Outer": "AbilityHitbox_s2022_Arrow_C",
+      "Class": "UScriptClass'AutoMoveComponent'",
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "InitialVelocity": {
+          "X": 2400.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "GravityFactor": 1.0
+      }
+    },
+    {
+      "Type": "BoxComponent",
+      "Name": "Box_GEN_VARIABLE",
+      "Outer": "AbilityHitbox_s2022_Arrow_C",
+      "Class": "UScriptClass'BoxComponent'",
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "BoxExtent": {
+          "X": 30.0,
+          "Y": 32.0,
+          "Z": 5.0
+        },
+        "AreaClass": {
+          "ObjectName": "Class'NavArea_Obstacle'",
+          "ObjectPath": "/Script/NavigationSystem"
+        },
+        "BodyInstance": {
+          "ObjectType": "ECC_GameTraceChannel3",
+          "CollisionProfileName": "Hitbox",
+          "CollisionResponses": {
+            "ResponseArray": [
+              {
+                "Channel": "WorldStatic",
+                "Response": "ECR_Overlap"
+              },
+              {
+                "Channel": "WorldDynamic",
+                "Response": "ECR_Overlap"
+              },
+              {
+                "Channel": "Pawn",
+                "Response": "ECR_Overlap"
+              },
+              {
+                "Channel": "Visibility",
+                "Response": "ECR_Ignore"
+              },
+              {
+                "Channel": "Camera",
+                "Response": "ECR_Ignore"
+              },
+              {
+                "Channel": "PhysicsBody",
+                "Response": "ECR_Overlap"
+              },
+              {
+                "Channel": "Vehicle",
+                "Response": "ECR_Overlap"
+              },
+              {
+                "Channel": "Destructible",
+                "Response": "ECR_Overlap"
+              },
+              {
+                "Channel": "PlayerPawn",
+                "Response": "ECR_Overlap"
+              },
+              {
+                "Channel": "EnemyPawn",
+                "Response": "ECR_Overlap"
+              },
+              {
+                "Channel": "OneWayPlatform",
+                "Response": "ECR_Overlap"
+              }
+            ]
+          }
+        },
+        "RelativeLocation": {
+          "X": -30.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      }
+    },
+    {
+      "Type": "InheritableComponentHandler",
+      "Name": "InheritableComponentHandler",
+      "Outer": "AbilityHitbox_s2022_Arrow_C",
+      "Class": "UScriptClass'InheritableComponentHandler'",
+      "Flags": "RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "Records": [
+          {
+            "ComponentClass": {
+              "ObjectName": "BlueprintGeneratedClass'AE_FXOnTrigger_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/AbilityEffects/AE_FXOnTrigger.4"
+            },
+            "ComponentTemplate": {
+              "ObjectName": "AE_FXOnTrigger_C'AbilityHitbox_s2022_Arrow_C:AE_FXOnTrigger_GEN_VARIABLE'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.4"
+            },
+            "ComponentKey": {
+              "OwnerClass": {
+                "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_ProjectileBase_C'",
+                "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/AbilityHitbox_ProjectileBase.3"
+              },
+              "SCSVariableName": "AE_FXOnTrigger",
+              "AssociatedGuid": "CE4A2F69-444E0A53-FF52058F-0AD46C48"
+            },
+            "CookedComponentInstancingData": {
+              "ChangedPropertyList": [],
+              "bHasValidCookedData": false
+            }
+          },
+          {
+            "ComponentClass": {
+              "ObjectName": "BlueprintGeneratedClass'AE_PlaySE_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/AbilityEffects/AE_PlaySE.2"
+            },
+            "ComponentTemplate": {
+              "ObjectName": "AE_PlaySE_C'AbilityHitbox_s2022_Arrow_C:AE_PlaySE_GEN_VARIABLE'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.6"
+            },
+            "ComponentKey": {
+              "OwnerClass": {
+                "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_ProjectileBase_C'",
+                "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/AbilityHitbox_ProjectileBase.3"
+              },
+              "SCSVariableName": "AE_PlaySE",
+              "AssociatedGuid": "4075B80E-446B4AD8-D97625AD-E528DFDF"
+            },
+            "CookedComponentInstancingData": {
+              "ChangedPropertyList": [],
+              "bHasValidCookedData": false
+            }
+          },
+          {
+            "ComponentClass": {
+              "ObjectName": "BlueprintGeneratedClass'AE_FXOnTrigger_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/AbilityEffects/AE_FXOnTrigger.4"
+            },
+            "ComponentTemplate": {
+              "ObjectName": "AE_FXOnTrigger_C'AbilityHitbox_s2022_Arrow_C:AE_FXOnTrigger1_GEN_VARIABLE'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.3"
+            },
+            "ComponentKey": {
+              "OwnerClass": {
+                "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_ProjectileBase_C'",
+                "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/AbilityHitbox_ProjectileBase.3"
+              },
+              "SCSVariableName": "AE_FXOnTrigger1",
+              "AssociatedGuid": "0CF2C99D-4000EBF8-6ADA158F-BCC81B7C"
+            },
+            "CookedComponentInstancingData": {
+              "ChangedPropertyList": [],
+              "bHasValidCookedData": false
+            }
+          },
+          {
+            "ComponentClass": {
+              "ObjectName": "Class'AE_RestoreMPToInvokerComponent'",
+              "ObjectPath": "/Script/Zenith"
+            },
+            "ComponentTemplate": {
+              "ObjectName": "AE_RestoreMPToInvokerComponent'AbilityHitbox_s2022_Arrow_C:AE_RestoreMPToInvoker_GEN_VARIABLE'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.7"
+            },
+            "ComponentKey": {
+              "OwnerClass": {
+                "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_ProjectileBase_C'",
+                "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/AbilityHitbox_ProjectileBase.3"
+              },
+              "SCSVariableName": "AE_RestoreMPToInvoker",
+              "AssociatedGuid": "B06C82AA-45F3A5CB-9EEDD58E-ECAC1B9A"
+            },
+            "CookedComponentInstancingData": {
+              "ChangedPropertyList": [],
+              "bHasValidCookedData": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "Type": "PaperSpriteComponent",
+      "Name": "PaperSprite_GEN_VARIABLE",
+      "Outer": "AbilityHitbox_s2022_Arrow_C",
+      "Class": "UScriptClass'PaperSpriteComponent'",
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "SourceSprite": {
+          "ObjectName": "PaperSprite'Arrow_01'",
+          "ObjectPath": "/Game/_Zenith/Art/Objects/Common/Arrow_01.1"
+        },
+        "BodyInstance": {
+          "ObjectType": "ECC_WorldStatic",
+          "CollisionEnabled": "ECollisionEnabled::NoCollision",
+          "CollisionProfileName": "NoCollision",
+          "CollisionResponses": {
+            "ResponseArray": [
+              {
+                "Channel": "Visibility",
+                "Response": "ECR_Ignore"
+              },
+              {
+                "Channel": "Camera",
+                "Response": "ECR_Ignore"
+              }
+            ]
+          }
+        },
+        "RelativeLocation": {
+          "X": -50.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "RelativeRotation": {
+          "Pitch": -90.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        }
+      }
+    },
+    {
+      "Type": "SceneComponent",
+      "Name": "DefaultSceneRoot_GEN_VARIABLE",
+      "Outer": "AbilityHitbox_s2022_Arrow_C",
+      "Class": "UScriptClass'SceneComponent'",
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted"
+    },
+    {
+      "Type": "SceneComponent",
+      "Name": "Root",
+      "Outer": "Default__AbilityHitbox_s2022_Arrow_C",
+      "Class": "UScriptClass'SceneComponent'",
+      "Template": {
+        "ObjectName": "SceneComponent'Default__AbilityHitbox_ProjectileBase_C:Root'",
+        "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/AbilityHitbox_ProjectileBase.12"
+      },
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted"
+    },
+    {
+      "Type": "SCS_Node",
+      "Name": "SCS_Node_0",
+      "Outer": "SimpleConstructionScript_0",
+      "Class": "UScriptClass'SCS_Node'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "ComponentClass": {
+          "ObjectName": "Class'SceneComponent'",
+          "ObjectPath": "/Script/Engine"
+        },
+        "ComponentTemplate": {
+          "ObjectName": "SceneComponent'AbilityHitbox_s2022_Arrow_C:DefaultSceneRoot_GEN_VARIABLE'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.14"
+        },
+        "VariableGuid": "E86EA2F5-4C50709A-3479878E-DD848DCA",
+        "InternalVariableName": "DefaultSceneRoot"
+      }
+    },
+    {
+      "Type": "SCS_Node",
+      "Name": "SCS_Node_1",
+      "Outer": "SimpleConstructionScript_0",
+      "Class": "UScriptClass'SCS_Node'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "ComponentClass": {
+          "ObjectName": "Class'AE_DamageComponent'",
+          "ObjectPath": "/Script/Zenith"
+        },
+        "ComponentTemplate": {
+          "ObjectName": "AE_DamageComponent'AbilityHitbox_s2022_Arrow_C:AE_Damage_GEN_VARIABLE'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.2"
+        },
+        "VariableGuid": "B2825BE5-47EBFAE6-4931D1A7-8AA3BC5D",
+        "InternalVariableName": "AE_Damage"
+      }
+    },
+    {
+      "Type": "SCS_Node",
+      "Name": "SCS_Node_2",
+      "Outer": "SimpleConstructionScript_0",
+      "Class": "UScriptClass'SCS_Node'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "ComponentClass": {
+          "ObjectName": "Class'AutoMoveComponent'",
+          "ObjectPath": "/Script/Zenith"
+        },
+        "ComponentTemplate": {
+          "ObjectName": "AutoMoveComponent'AbilityHitbox_s2022_Arrow_C:AutoMove_GEN_VARIABLE'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.10"
+        },
+        "VariableGuid": "DB6C1F2D-46B882E5-2748A689-E842C1C2",
+        "InternalVariableName": "AutoMove"
+      }
+    },
+    {
+      "Type": "SCS_Node",
+      "Name": "SCS_Node_3",
+      "Outer": "SimpleConstructionScript_0",
+      "Class": "UScriptClass'SCS_Node'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "ComponentClass": {
+          "ObjectName": "Class'AE_StaminaDamageAbsolute'",
+          "ObjectPath": "/Script/Zenith"
+        },
+        "ComponentTemplate": {
+          "ObjectName": "AE_StaminaDamageAbsolute'AbilityHitbox_s2022_Arrow_C:AE_StaminaDamageAbsolute_GEN_VARIABLE'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.8"
+        },
+        "VariableGuid": "A242C52E-4719DFEC-0555CCAE-47EAD23E",
+        "InternalVariableName": "AE_StaminaDamageAbsolute"
+      }
+    },
+    {
+      "Type": "SCS_Node",
+      "Name": "SCS_Node_5",
+      "Outer": "SimpleConstructionScript_0",
+      "Class": "UScriptClass'SCS_Node'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "ComponentClass": {
+          "ObjectName": "Class'AE_KnockbackComponent'",
+          "ObjectPath": "/Script/Zenith"
+        },
+        "ComponentTemplate": {
+          "ObjectName": "AE_KnockbackComponent'AbilityHitbox_s2022_Arrow_C:AE_Knockback_GEN_VARIABLE'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.5"
+        },
+        "VariableGuid": "1F242ECF-471786A2-22B3D4AF-040D3E50",
+        "InternalVariableName": "AE_Knockback"
+      }
+    },
+    {
+      "Type": "SCS_Node",
+      "Name": "SCS_Node_6",
+      "Outer": "SimpleConstructionScript_0",
+      "Class": "UScriptClass'SCS_Node'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "ComponentClass": {
+          "ObjectName": "Class'AE_StunDamageAbsolute'",
+          "ObjectPath": "/Script/Zenith"
+        },
+        "ComponentTemplate": {
+          "ObjectName": "AE_StunDamageAbsolute'AbilityHitbox_s2022_Arrow_C:AE_StunDamageAbsolute_GEN_VARIABLE'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.9"
+        },
+        "VariableGuid": "301F5D69-4AF1569B-3968F5B7-BD37C898",
+        "InternalVariableName": "AE_StunDamageAbsolute"
+      }
+    },
+    {
+      "Type": "SCS_Node",
+      "Name": "SCS_Node_7",
+      "Outer": "SimpleConstructionScript_0",
+      "Class": "UScriptClass'SCS_Node'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "ComponentClass": {
+          "ObjectName": "Class'BoxComponent'",
+          "ObjectPath": "/Script/Engine"
+        },
+        "ComponentTemplate": {
+          "ObjectName": "BoxComponent'AbilityHitbox_s2022_Arrow_C:Box_GEN_VARIABLE'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.11"
+        },
+        "ParentComponentOrVariableName": "Root",
+        "bIsParentComponentNative": true,
+        "VariableGuid": "A89633FF-4430532A-DAB586BE-385805BD",
+        "InternalVariableName": "Box"
+      }
+    },
+    {
+      "Type": "SCS_Node",
+      "Name": "SCS_Node_8",
+      "Outer": "SimpleConstructionScript_0",
+      "Class": "UScriptClass'SCS_Node'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "ComponentClass": {
+          "ObjectName": "Class'PaperSpriteComponent'",
+          "ObjectPath": "/Script/Paper2D"
+        },
+        "ComponentTemplate": {
+          "ObjectName": "PaperSpriteComponent'AbilityHitbox_s2022_Arrow_C:PaperSprite_GEN_VARIABLE'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.13"
+        },
+        "ParentComponentOrVariableName": "Root",
+        "bIsParentComponentNative": true,
+        "VariableGuid": "C31D7DE0-4BF89AA7-C4E13494-50D02D4D",
+        "InternalVariableName": "PaperSprite"
+      }
+    },
+    {
+      "Type": "SimpleConstructionScript",
+      "Name": "SimpleConstructionScript_0",
+      "Outer": "AbilityHitbox_s2022_Arrow_C",
+      "Class": "UScriptClass'SimpleConstructionScript'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "RootNodes": [
+          {
+            "ObjectName": "SCS_Node'AbilityHitbox_s2022_Arrow_C:SimpleConstructionScript_0.SCS_Node_5'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.20"
+          },
+          {
+            "ObjectName": "SCS_Node'AbilityHitbox_s2022_Arrow_C:SimpleConstructionScript_0.SCS_Node_1'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.17"
+          },
+          {
+            "ObjectName": "SCS_Node'AbilityHitbox_s2022_Arrow_C:SimpleConstructionScript_0.SCS_Node_2'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.18"
+          },
+          {
+            "ObjectName": "SCS_Node'AbilityHitbox_s2022_Arrow_C:SimpleConstructionScript_0.SCS_Node_3'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.19"
+          },
+          {
+            "ObjectName": "SCS_Node'AbilityHitbox_s2022_Arrow_C:SimpleConstructionScript_0.SCS_Node_6'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.21"
+          },
+          {
+            "ObjectName": "SCS_Node'AbilityHitbox_s2022_Arrow_C:SimpleConstructionScript_0.SCS_Node_7'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.22"
+          },
+          {
+            "ObjectName": "SCS_Node'AbilityHitbox_s2022_Arrow_C:SimpleConstructionScript_0.SCS_Node_8'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.23"
+          }
+        ],
+        "AllNodes": [
+          {
+            "ObjectName": "SCS_Node'AbilityHitbox_s2022_Arrow_C:SimpleConstructionScript_0.SCS_Node_5'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.20"
+          },
+          {
+            "ObjectName": "SCS_Node'AbilityHitbox_s2022_Arrow_C:SimpleConstructionScript_0.SCS_Node_1'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.17"
+          },
+          {
+            "ObjectName": "SCS_Node'AbilityHitbox_s2022_Arrow_C:SimpleConstructionScript_0.SCS_Node_2'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.18"
+          },
+          {
+            "ObjectName": "SCS_Node'AbilityHitbox_s2022_Arrow_C:SimpleConstructionScript_0.SCS_Node_3'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.19"
+          },
+          {
+            "ObjectName": "SCS_Node'AbilityHitbox_s2022_Arrow_C:SimpleConstructionScript_0.SCS_Node_6'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.21"
+          },
+          {
+            "ObjectName": "SCS_Node'AbilityHitbox_s2022_Arrow_C:SimpleConstructionScript_0.SCS_Node_7'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.22"
+          },
+          {
+            "ObjectName": "SCS_Node'AbilityHitbox_s2022_Arrow_C:SimpleConstructionScript_0.SCS_Node_8'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.23"
+          }
+        ],
+        "DefaultSceneRootNode": {
+          "ObjectName": "SCS_Node'AbilityHitbox_s2022_Arrow_C:SimpleConstructionScript_0.SCS_Node_0'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2022_Soldier/AbilityHitbox_s2022_Arrow.16"
+        }
+      }
+    }
+  ],
+  "summon": {
+    "SpiritClass": {
+      "ObjectName": "BlueprintGeneratedClass'BP_s2022_Soldier_C'",
+      "ObjectPath": "/Game/_Zenith/Characters/s2022_Soldier/BP_s2022_Soldier.0"
+    },
+    "SettingsSummonCastLimit": {
+      "CastLimitType": "ECommandSummonLimitType::CastCount",
+      "MaxCastCount": 16
+    },
+    "NextCombos": [
+      {
+        "Conditions": [
+          "ECommandCondition::IsGrounded"
+        ],
+        "CommandActionClass": {
+          "ObjectName": "BlueprintGeneratedClass'CACSummonEntry_s2022_GroundArrow_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/CommandActions/Summon/s2022_Soldier/CACSummonEntry_s2022_GroundArrow.0"
+        }
+      },
+      {
+        "Conditions": [
+          "ECommandCondition::IsAirborneOrSwimming"
+        ],
+        "CommandActionClass": {
+          "ObjectName": "BlueprintGeneratedClass'CACSummonEntry_s2022_AirArrow_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/CommandActions/Summon/s2022_Soldier/CACSummonEntry_s2022_AirArrow.0"
+        }
+      }
+    ],
+    "ResetComboOnInputs": 134,
+    "RecastTime": 3.5
+  }
+}

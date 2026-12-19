@@ -1,0 +1,549 @@
+{
+  "attack_A": [
+    {
+      "time": 0.7308737,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'hammer-swing-heavy'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5050/hammer-swing-heavy.0"
+        }
+      }
+    },
+    {
+      "time": 0.73333335,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AboveEnemyBelowPlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_ComSmoke'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_ComSmoke.17"
+        },
+        "LocationOffset": {
+          "X": 80.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "RotationOffset": {
+          "Pitch": 0.0,
+          "Yaw": 180.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": 2.0,
+          "Y": 2.0,
+          "Z": 2.0
+        }
+      }
+    },
+    {
+      "time": 0.73333335,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AboveEnemyBelowPlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_ComSmoke'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_ComSmoke.17"
+        },
+        "LocationOffset": {
+          "X": -80.0,
+          "Y": 0.0,
+          "Z": 15.0
+        },
+        "RotationOffset": {
+          "Pitch": 0.0,
+          "Yaw": 180.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": 2.4,
+          "Y": 2.4,
+          "Z": 2.4
+        }
+      }
+    },
+    {
+      "time": 0.7337168,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::EnemyBack",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5050_A'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5050_A.85"
+        },
+        "LocationOffset": {
+          "X": 50.0,
+          "Y": 0.0,
+          "Z": 150.0
+        },
+        "RotationOffset": {
+          "Pitch": 10.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": 2.0,
+          "Y": 1.0,
+          "Z": 1.2
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.7703243,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'hammer-swing-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5050/hammer-swing-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.79512686,
+      "type": "SpineAnimNotify_PlayCameraShake_C",
+      "properties": {
+        "CameraShake": {
+          "ObjectName": "BlueprintGeneratedClass'BP_CameraShakeLight_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/CameraShakes/BP_CameraShakeLight.0"
+        }
+      }
+    },
+    {
+      "time": 0.9016279,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AboveEnemyBelowPlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_ComSmoke'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_ComSmoke.17"
+        },
+        "LocationOffset": {
+          "X": -200.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Scale": {
+          "X": 1.8,
+          "Y": 1.8,
+          "Z": 1.8
+        }
+      }
+    }
+  ],
+  "attack_air_A": [
+    {
+      "time": 0.76513344,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'hammer-swing-heavy'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5050/hammer-swing-heavy.0"
+        }
+      }
+    },
+    {
+      "time": 0.77,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::Player",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5050_air_A'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5050_air_A.86"
+        },
+        "LocationOffset": {
+          "X": 12.0,
+          "Y": 0.0,
+          "Z": 40.0
+        },
+        "Scale": {
+          "X": 0.9,
+          "Y": 1.0,
+          "Z": 1.1
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.7860699,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'hammer-swing-02'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5050/hammer-swing-02.0"
+        }
+      }
+    },
+    {
+      "time": 0.7960247,
+      "type": "SpineAnimNotify_PlayCameraShake_C",
+      "properties": {
+        "CameraShake": {
+          "ObjectName": "BlueprintGeneratedClass'BP_CameraShakeLight_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/CameraShakes/BP_CameraShakeLight.0"
+        }
+      }
+    }
+  ],
+  "attack_B": [
+    {
+      "time": 0.39971825,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'hammer-slam-heavy'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5020/hammer-slam-heavy.0"
+        }
+      }
+    },
+    {
+      "time": 0.8013399,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'hammer-slam-heavy'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5020/hammer-slam-heavy.0"
+        }
+      }
+    },
+    {
+      "time": 0.90602803,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'magic-ball-down-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Magic/magic-ball-down-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.9383862,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'impact-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5050/impact-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.95551693,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::SpiritFront",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5050_poundIntro'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5050_poundIntro.62"
+        },
+        "LocationOffset": {
+          "X": 100.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Scale": {
+          "X": 0.8,
+          "Y": 0.8,
+          "Z": 0.8
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.9593238,
+      "type": "SpineAnimNotify_PlayCameraShake_C",
+      "properties": {
+        "CameraShake": {
+          "ObjectName": "BlueprintGeneratedClass'BP_CameraShakeLight_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/CameraShakes/BP_CameraShakeLight.0"
+        }
+      }
+    },
+    {
+      "time": 0.97645456,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::SpiritFront",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5050_pound01'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5050_pound01.148"
+        },
+        "LocationOffset": {
+          "X": 100.0,
+          "Y": 0.0,
+          "Z": -30.0
+        },
+        "Scale": {
+          "X": 1.4,
+          "Y": 1.0,
+          "Z": 1.6
+        }
+      }
+    }
+  ],
+  "attack_air_B": [
+    {
+      "time": 0.62748224,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::Player",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5050_air_A'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5050_air_A.86"
+        },
+        "LocationOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 100.0
+        },
+        "RotationOffset": {
+          "Pitch": 330.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": -1.2,
+          "Y": 1.2,
+          "Z": 1.2
+        }
+      }
+    },
+    {
+      "time": 0.6437799,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'hammer-swing-heavy'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5050/hammer-swing-heavy.0"
+        }
+      }
+    },
+    {
+      "time": 0.64472073,
+      "type": "SpineAnimNotify_PlayCameraShake_C",
+      "properties": {
+        "CameraShake": {
+          "ObjectName": "BlueprintGeneratedClass'BP_CameraShakeLight_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/CameraShakes/BP_CameraShakeLight.0"
+        }
+      }
+    },
+    {
+      "time": 0.67057854,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'hammer-slam-heavy'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5020/hammer-slam-heavy.0"
+        }
+      }
+    }
+  ],
+  "attack_SP_Lv1": [
+    {
+      "time": 0.013827071,
+      "triggerOffset": 0.0,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'ui-spattack-on-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/UI/ui-spattack-on-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.017883943,
+      "triggerOffset": 0.0,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5050_Attack_Sp_Intro'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5050_Attack_Sp_Intro.56"
+        },
+        "LocationOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 100.0
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.26627204,
+      "triggerOffset": 0.0,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'giant-roar'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5050/giant-roar.0"
+        }
+      }
+    },
+    {
+      "time": 0.31956488,
+      "triggerOffset": 0.0,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'magic-burning-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Magic/magic-burning-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.43144488,
+      "triggerOffset": 0.0,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5021_Attack_Sp_05'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5021_Attack_Sp_05.12"
+        },
+        "LocationOffset": {
+          "X": -10.0,
+          "Y": 0.0,
+          "Z": 120.0
+        },
+        "Scale": {
+          "X": 2.4,
+          "Y": 2.0,
+          "Z": 2.0
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.43276775,
+      "triggerOffset": 0.0,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5050_Attack_Sp_01'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5050_Attack_Sp_01.57"
+        },
+        "LocationOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 180.0
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.48107147,
+      "triggerOffset": 0.0,
+      "type": "SpineAnimNotify_PlayCameraShake_C",
+      "properties": {
+        "CameraShake": {
+          "ObjectName": "BlueprintGeneratedClass'BP_CameraShakeHeavy_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/CameraShakes/BP_CameraShakeHeavy.0"
+        }
+      }
+    }
+  ],
+  "attack_air_SP_Lv1": [
+    {
+      "time": 0.017883943,
+      "triggerOffset": 0.0,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5050_Attack_Sp_Intro'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5050_Attack_Sp_Intro.56"
+        },
+        "LocationOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 100.0
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.02172772,
+      "triggerOffset": 0.0,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'ui-spattack-on-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/UI/ui-spattack-on-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.26825914,
+      "triggerOffset": 0.0,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'giant-roar'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5050/giant-roar.0"
+        }
+      }
+    },
+    {
+      "time": 0.32155213,
+      "triggerOffset": 0.0,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'magic-burning-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Magic/magic-burning-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.431445,
+      "triggerOffset": 0.0,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5021_Attack_Sp_05'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5021_Attack_Sp_05.12"
+        },
+        "LocationOffset": {
+          "X": -10.0,
+          "Y": 0.0,
+          "Z": 120.0
+        },
+        "Scale": {
+          "X": 2.4,
+          "Y": 2.0,
+          "Z": 2.0
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.4347552,
+      "triggerOffset": 0.0,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5050_Attack_Sp_01'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5050_Attack_Sp_01.57"
+        },
+        "LocationOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 180.0
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.48305917,
+      "triggerOffset": 0.0,
+      "type": "SpineAnimNotify_PlayCameraShake_C",
+      "properties": {
+        "CameraShake": {
+          "ObjectName": "BlueprintGeneratedClass'BP_CameraShakeHeavy_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/CameraShakes/BP_CameraShakeHeavy.0"
+        }
+      }
+    }
+  ]
+}

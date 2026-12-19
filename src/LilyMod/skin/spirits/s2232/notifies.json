@@ -1,0 +1,185 @@
+{
+  "attack_A": [
+    {
+      "time": 0.028124481,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::EnemyBack",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2232_A'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2232_A.39"
+        },
+        "LocationOffset": {
+          "X": -12.0,
+          "Y": 0.0,
+          "Z": 20.0
+        },
+        "Bone": "ESpineBone::Head",
+        "bAttachToBone": true,
+        "bFollowBoneRotation": true
+      }
+    },
+    {
+      "time": 0.0351556,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'magic-ball-down-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Magic/magic-ball-down-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.07265491,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'magic-hit-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Magic/magic-hit-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.40311757,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AboveEnemyBelowPlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2232_A_02'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2232_A_02.84"
+        },
+        "LocationOffset": {
+          "X": 100.0,
+          "Y": 0.0,
+          "Z": -20.0
+        },
+        "Scale": {
+          "X": 0.8,
+          "Y": 1.0,
+          "Z": 0.8
+        }
+      }
+    }
+  ],
+  "fly_idle": [],
+  "rest": [],
+  "attack_A_Lv2": [
+    {
+      "time": 0.028124481,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::EnemyBack",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2232_A'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2232_A.39"
+        },
+        "LocationOffset": {
+          "X": -12.0,
+          "Y": 0.0,
+          "Z": 20.0
+        },
+        "Bone": "ESpineBone::Head",
+        "bAttachToBone": true,
+        "bFollowBoneRotation": true
+      }
+    },
+    {
+      "time": 0.02899951,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'magic-ball-down-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Magic/magic-ball-down-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.075289436,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'magic-hit-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Magic/magic-hit-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.39843017,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AboveEnemyBelowPlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2232_A_02'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2232_A_02.84"
+        },
+        "LocationOffset": {
+          "X": 100.0,
+          "Y": 0.0,
+          "Z": 20.0
+        }
+      }
+    }
+  ],
+  "attack_A_Lv3": [
+    {
+      "time": 0.028124481,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::EnemyBack",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2232_A'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2232_A.39"
+        },
+        "LocationOffset": {
+          "X": -12.0,
+          "Y": 0.0,
+          "Z": 20.0
+        },
+        "Bone": "ESpineBone::Head",
+        "bAttachToBone": true,
+        "bFollowBoneRotation": true
+      }
+    },
+    {
+      "time": 0.02899951,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'magic-ball-down-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Magic/magic-ball-down-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.075289436,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'magic-hit-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Magic/magic-hit-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.39608645,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AboveEnemyBelowPlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2232_A_02'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2232_A_02.84"
+        },
+        "LocationOffset": {
+          "X": 100.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Scale": {
+          "X": 1.2,
+          "Y": 1.0,
+          "Z": 1.1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,468 @@
+
+s2002_Knight.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+_common/Arm_Cloth_L_00_D1
+  rotate: false
+  xy: 799, 367
+  size: 102, 169
+  orig: 102, 169
+  offset: 0, 0
+  index: -1
+_common/Arm_Cloth_R_00_D1
+  rotate: false
+  xy: 493, 242
+  size: 94, 154
+  orig: 94, 158
+  offset: 0, 4
+  index: -1
+_common/Belt_00_D1
+  rotate: false
+  xy: 1553, 248
+  size: 204, 68
+  orig: 204, 68
+  offset: 0, 0
+  index: -1
+_common/Besague_L_00_D1
+  rotate: false
+  xy: 530, 690
+  size: 37, 91
+  orig: 37, 91
+  offset: 0, 0
+  index: -1
+_common/Besague_R_00_D1
+  rotate: false
+  xy: 748, 704
+  size: 32, 78
+  orig: 33, 78
+  offset: 0, 0
+  index: -1
+_common/Bust_00_D1
+  rotate: false
+  xy: 790, 525
+  size: 225, 257
+  orig: 226, 257
+  offset: 1, 0
+  index: -1
+_common/Elbow_Armor_L_00_D1
+  rotate: false
+  xy: 742, 33
+  size: 66, 113
+  orig: 68, 113
+  offset: 1, 0
+  index: -1
+_common/Elbow_Armor_R_00_D1
+  rotate: false
+  xy: 909, 70
+  size: 75, 110
+  orig: 76, 110
+  offset: 0, 0
+  index: -1
+_common/Foot_L_00_D1
+  rotate: false
+  xy: 970, 660
+  size: 79, 123
+  orig: 79, 123
+  offset: 0, 0
+  index: -1
+_common/Foot_L_01_D1
+  rotate: false
+  xy: 228, 93
+  size: 68, 151
+  orig: 68, 151
+  offset: 0, 0
+  index: -1
+_common/Foot_L_02_D1
+  rotate: false
+  xy: 1709, 57
+  size: 115, 101
+  orig: 116, 102
+  offset: 0, 0
+  index: -1
+_common/Foot_R_00_D1
+  rotate: false
+  xy: 105, 47
+  size: 114, 101
+  orig: 115, 102
+  offset: 1, 1
+  index: -1
+_common/Foot_R_01_D1
+  rotate: false
+  xy: 219, 240
+  size: 87, 164
+  orig: 88, 164
+  offset: 0, 0
+  index: -1
+_common/Hand_L_00_D1
+  rotate: false
+  xy: 1972, 50
+  size: 74, 92
+  orig: 76, 92
+  offset: 0, 0
+  index: -1
+_common/Hand_L_01_D1
+  rotate: false
+  xy: 1173, 74
+  size: 75, 145
+  orig: 76, 145
+  offset: 1, 0
+  index: -1
+_common/Hand_L_03_D1
+  rotate: false
+  xy: 1542, 314
+  size: 85, 83
+  orig: 85, 84
+  offset: 0, 1
+  index: -1
+_common/Hand_L_04_D1
+  rotate: false
+  xy: 1614, 67
+  size: 109, 110
+  orig: 109, 113
+  offset: 0, 1
+  index: -1
+_common/Hand_R_00_D1
+  rotate: false
+  xy: 897, 425
+  size: 70, 103
+  orig: 70, 103
+  offset: 0, 0
+  index: -1
+_common/Hand_R_01_D1
+  rotate: false
+  xy: 1105, 57
+  size: 67, 128
+  orig: 68, 131
+  offset: 0, 1
+  index: -1
+_common/Hand_R_02_D1
+  rotate: false
+  xy: 1355, 74
+  size: 97, 77
+  orig: 97, 77
+  offset: 0, 0
+  index: -1
+_common/Hand_R_03_D1
+  rotate: false
+  xy: 552, 59
+  size: 108, 108
+  orig: 108, 108
+  offset: 0, 0
+  index: -1
+_common/Hip_00_D1
+  rotate: false
+  xy: 1294, 450
+  size: 182, 146
+  orig: 182, 148
+  offset: 0, 2
+  index: -1
+_common/Knee_L_00_D1
+  rotate: false
+  xy: 1362, 153
+  size: 100, 140
+  orig: 102, 140
+  offset: 0, 0
+  index: -1
+_common/Knee_L_01_D1
+  rotate: false
+  xy: 722, 249
+  size: 113, 143
+  orig: 113, 143
+  offset: 0, 0
+  index: -1
+_common/Knee_L_02_D1
+  rotate: false
+  xy: 688, 114
+  size: 107, 145
+  orig: 107, 146
+  offset: 0, 1
+  index: -1
+_common/Knee_R_00_D1
+  rotate: false
+  xy: 1253, 82
+  size: 107, 146
+  orig: 107, 146
+  offset: 0, 0
+  index: -1
+_common/Knee_R_01_D1
+  rotate: false
+  xy: 457, 104
+  size: 114, 142
+  orig: 114, 144
+  offset: 0, 0
+  index: -1
+_common/Lowarm_L_00_D1
+  rotate: false
+  xy: 1470, 64
+  size: 79, 154
+  orig: 79, 154
+  offset: 0, 0
+  index: -1
+_common/Lowarm_L_01_D1
+  rotate: false
+  xy: 1888, 152
+  size: 144, 92
+  orig: 147, 92
+  offset: 1, 0
+  index: -1
+_common/Lowarm_R_00_D1
+  rotate: false
+  xy: 1532, 92
+  size: 87, 146
+  orig: 90, 147
+  offset: 2, 0
+  index: -1
+_common/Lowarm_R_01_D1
+  rotate: false
+  xy: 1595, 158
+  size: 153, 98
+  orig: 153, 98
+  offset: 0, 0
+  index: -1
+_common/Lowleg_L_00_D1
+  rotate: false
+  xy: 1576, 384
+  size: 104, 234
+  orig: 104, 234
+  offset: 0, 0
+  index: -1
+_common/Lowleg_L_01_D1
+  rotate: false
+  xy: 826, 167
+  size: 101, 143
+  orig: 101, 143
+  offset: 0, 0
+  index: -1
+_common/Lowleg_L_02_D1
+  rotate: false
+  xy: 1217, 308
+  size: 92, 214
+  orig: 92, 214
+  offset: 0, 0
+  index: -1
+_common/Lowleg_R_00_D1
+  rotate: false
+  xy: 1463, 209
+  size: 92, 213
+  orig: 92, 215
+  offset: 0, 2
+  index: -1
+_common/Lowleg_R_01_D1
+  rotate: false
+  xy: 1312, 298
+  size: 165, 153
+  orig: 165, 153
+  offset: 0, 0
+  index: -1
+_common/Neck_00_D1
+  rotate: false
+  xy: 790, 89
+  size: 118, 95
+  orig: 120, 95
+  offset: 0, 0
+  index: -1
+_common/Neck_Armor_00_D1
+  rotate: false
+  xy: 2, 73
+  size: 100, 69
+  orig: 103, 72
+  offset: 1, 2
+  index: -1
+_common/Shoulder_Armor_L_00_D1
+  rotate: false
+  xy: 1895, 568
+  size: 140, 214
+  orig: 140, 214
+  offset: 0, 0
+  index: -1
+_common/Shoulder_Armor_L_01_D1
+  rotate: false
+  xy: 1721, 171
+  size: 195, 96
+  orig: 197, 96
+  offset: 2, 0
+  index: -1
+_common/Shoulder_Armor_R_00_D1
+  rotate: false
+  xy: 659, 3
+  size: 52, 163
+  orig: 53, 163
+  offset: 1, 0
+  index: -1
+_common/Shoulder_Armor_R_00_D1_B
+  rotate: false
+  xy: 1762, 367
+  size: 140, 200
+  orig: 140, 203
+  offset: 0, 3
+  index: -1
+_common/Shoulder_Armor_R_01_D1
+  rotate: false
+  xy: 945, 108
+  size: 189, 92
+  orig: 190, 93
+  offset: 0, 1
+  index: -1
+_common/Skirt_F_00_D1
+  rotate: false
+  xy: 1474, 420
+  size: 101, 213
+  orig: 101, 217
+  offset: 0, 0
+  index: -1
+_common/Skirt_L_00_D1
+  rotate: false
+  xy: 1657, 312
+  size: 119, 190
+  orig: 119, 190
+  offset: 0, 0
+  index: -1
+_common/Skirt_L_01_D1
+  rotate: false
+  xy: 1194, 204
+  size: 204, 95
+  orig: 204, 95
+  offset: 0, 0
+  index: -1
+_common/Skirt_R_00_D1
+  rotate: false
+  xy: 1897, 245
+  size: 122, 179
+  orig: 122, 179
+  offset: 0, 0
+  index: -1
+_common/Skirt_R_01_D1
+  rotate: false
+  xy: 1793, 94
+  size: 204, 76
+  orig: 204, 76
+  offset: 0, 0
+  index: -1
+_common/Sword_00_D1
+  rotate: false
+  xy: 1016, 182
+  size: 134, 600
+  orig: 142, 600
+  offset: 5, 0
+  index: -1
+_common/Sword_00_D2
+  rotate: false
+  xy: 1151, 182
+  size: 41, 600
+  orig: 41, 600
+  offset: 0, 0
+  index: -1
+_common/Uparm_L_00_D1
+  rotate: false
+  xy: 960, 352
+  size: 98, 212
+  orig: 98, 218
+  offset: 0, 6
+  index: -1
+_common/Uparm_L_01_D1
+  rotate: false
+  xy: 581, 283
+  size: 149, 112
+  orig: 149, 114
+  offset: 0, 0
+  index: -1
+_common/Uparm_R_00_D1
+  rotate: false
+  xy: 902, 210
+  size: 106, 203
+  orig: 106, 203
+  offset: 0, 0
+  index: -1
+_common/Uparm_R_01_D1
+  rotate: false
+  xy: 1762, 250
+  size: 152, 109
+  orig: 152, 109
+  offset: 0, 0
+  index: -1
+_common/Upleg_L_00_D1
+  rotate: false
+  xy: 1194, 523
+  size: 116, 259
+  orig: 116, 259
+  offset: 0, 0
+  index: -1
+_common/Upleg_L_01_D1
+  rotate: false
+  xy: 1910, 390
+  size: 135, 179
+  orig: 135, 179
+  offset: 0, 0
+  index: -1
+_common/Upleg_L_02_D1
+  rotate: false
+  xy: 1792, 537
+  size: 106, 246
+  orig: 106, 246
+  offset: 0, 0
+  index: -1
+_common/Upleg_R_00_D1
+  rotate: false
+  xy: 1682, 534
+  size: 109, 250
+  orig: 109, 250
+  offset: 0, 0
+  index: -1
+_common/Upleg_R_01_D1
+  rotate: false
+  xy: 1485, 617
+  size: 202, 165
+  orig: 202, 165
+  offset: 0, 0
+  index: -1
+_common/Waist_00_D1
+  rotate: false
+  xy: 1305, 613
+  size: 178, 170
+  orig: 178, 172
+  offset: 0, 0
+  index: -1
+_common/White
+  rotate: false
+  xy: 25, 778
+  size: 4, 4
+  orig: 4, 4
+  offset: 0, 0
+  index: -1
+s2002_Knight/Eye_02_D1
+  rotate: false
+  xy: 2, 760
+  size: 21, 22
+  orig: 27, 28
+  offset: 3, 3
+  index: -1
+s2002_Knight/Head_02_D1
+  rotate: false
+  xy: 587, 165
+  size: 145, 101
+  orig: 145, 101
+  offset: 0, 0
+  index: -1
+s2002_Knight/Mantle_01_D1
+  rotate: false
+  xy: 279, 120
+  size: 262, 663
+  orig: 262, 668
+  offset: 0, 5
+  index: -1
+s2002_Knight/Mantle_01_D3
+  rotate: false
+  xy: 2, 138
+  size: 276, 645
+  orig: 277, 669
+  offset: 1, 24
+  index: -1
+s2002_Knight/Shield_00_D1
+  rotate: false
+  xy: 543, 396
+  size: 254, 386
+  orig: 254, 386
+  offset: 0, 0
+  index: -1

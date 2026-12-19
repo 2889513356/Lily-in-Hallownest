@@ -1,4 +1,4 @@
-# Source history only. Extracted game assets and local toolchains stay local.
+# Keep generated build output out of history; runtime assets required by the mod are tracked.
 /*
 !/.gitignore
 !/.gitattributes
@@ -11,8 +11,6 @@
 !/scripts/
 !/docs/
 !/tests/
-/src/LilyMod/skin/
-/src/LilyMod/el*
 !/src/LilyMod/*.cs
 **/bin/
 **/obj/

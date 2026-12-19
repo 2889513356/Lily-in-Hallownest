@@ -1,0 +1,615 @@
+
+s2232_Dragon.png
+size: 1024,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+s2232_Dragon/Body
+  rotate: false
+  xy: 89, 1745
+  size: 223, 199
+  orig: 223, 199
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Body_03
+  rotate: false
+  xy: 499, 1820
+  size: 68, 130
+  orig: 68, 130
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Body_Spine_2232
+  rotate: false
+  xy: 529, 139
+  size: 60, 59
+  orig: 62, 61
+  offset: 1, 1
+  index: -1
+s2232_Dragon/Brain_arm_01
+  rotate: false
+  xy: 128, 8
+  size: 52, 34
+  orig: 52, 34
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Brain_arm_02
+  rotate: false
+  xy: 572, 200
+  size: 23, 60
+  orig: 23, 61
+  offset: 0, 1
+  index: -1
+s2232_Dragon/Brain_arm_03
+  rotate: false
+  xy: 563, 262
+  size: 34, 59
+  orig: 34, 60
+  offset: 0, 1
+  index: -1
+s2232_Dragon/Brain_arm_04
+  rotate: false
+  xy: 520, 383
+  size: 47, 48
+  orig: 47, 48
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Brain_body
+  rotate: false
+  xy: 444, 1254
+  size: 96, 144
+  orig: 96, 144
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Brain_head
+  rotate: false
+  xy: 512, 682
+  size: 87, 84
+  orig: 89, 85
+  offset: 1, 0
+  index: -1
+s2232_Dragon/Bust
+  rotate: false
+  xy: 220, 1279
+  size: 154, 321
+  orig: 154, 321
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Bust_Spine_2232_01
+  rotate: false
+  xy: 2, 1528
+  size: 30, 83
+  orig: 30, 83
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Bust_Spine_2232_02
+  rotate: false
+  xy: 34, 1564
+  size: 25, 47
+  orig: 25, 47
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Bust_Spine_2232_03
+  rotate: false
+  xy: 407, 1926
+  size: 27, 24
+  orig: 29, 26
+  offset: 1, 1
+  index: -1
+s2232_Dragon/Chin_01
+  rotate: false
+  xy: 429, 382
+  size: 89, 122
+  orig: 89, 122
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Chin_02
+  rotate: false
+  xy: 451, 1471
+  size: 72, 116
+  orig: 72, 116
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Eye_00
+  rotate: false
+  xy: 2, 1489
+  size: 33, 37
+  orig: 35, 39
+  offset: 1, 1
+  index: -1
+s2232_Dragon/Eye_01
+  rotate: false
+  xy: 334, 1670
+  size: 43, 48
+  orig: 43, 48
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Finger_L_1_1_00
+  rotate: false
+  xy: 302, 1832
+  size: 52, 32
+  orig: 52, 32
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Finger_L_1_2_00
+  rotate: false
+  xy: 324, 7
+  size: 54, 61
+  orig: 54, 61
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Finger_L_1_3_00
+  rotate: false
+  xy: 2, 1898
+  size: 34, 52
+  orig: 34, 52
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Finger_L_2_1_00
+  rotate: false
+  xy: 452, 4
+  size: 56, 45
+  orig: 56, 45
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Finger_L_2_2_00
+  rotate: false
+  xy: 403, 1807
+  size: 59, 60
+  orig: 59, 60
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Finger_L_2_3_00
+  rotate: false
+  xy: 148, 1617
+  size: 24, 53
+  orig: 24, 53
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Finger_R_1_1_00
+  rotate: false
+  xy: 73, 9
+  size: 33, 25
+  orig: 34, 26
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Finger_R_1_2_00
+  rotate: false
+  xy: 181, 1438
+  size: 35, 64
+  orig: 35, 64
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Finger_R_1_3_00
+  rotate: false
+  xy: 423, 1855
+  size: 21, 47
+  orig: 21, 47
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Finger_R_2_1_00
+  rotate: false
+  xy: 119, 1722
+  size: 26, 30
+  orig: 26, 30
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Finger_R_2_2_00
+  rotate: false
+  xy: 224, 1902
+  size: 43, 49
+  orig: 43, 49
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Finger_R_2_3_00
+  rotate: false
+  xy: 2, 1709
+  size: 23, 45
+  orig: 23, 46
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Foot_L
+  rotate: false
+  xy: 460, 236
+  size: 102, 144
+  orig: 102, 144
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Foot_R
+  rotate: false
+  xy: 518, 1176
+  size: 75, 130
+  orig: 75, 130
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Hand_L_00
+  rotate: false
+  xy: 175, 3
+  size: 106, 66
+  orig: 106, 66
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Hand_R_00
+  rotate: false
+  xy: 2, 5
+  size: 71, 59
+  orig: 71, 62
+  offset: 0, 1
+  index: -1
+s2232_Dragon/Head_01
+  rotate: false
+  xy: 2, 1262
+  size: 181, 209
+  orig: 181, 209
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Head_02
+  rotate: false
+  xy: 377, 33
+  size: 73, 114
+  orig: 73, 114
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Knee_L
+  rotate: false
+  xy: 192, 1698
+  size: 34, 48
+  orig: 34, 48
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Knee_R
+  rotate: false
+  xy: 372, 1780
+  size: 37, 48
+  orig: 38, 49
+  offset: 0, 1
+  index: -1
+s2232_Dragon/LowWing_L_00
+  rotate: false
+  xy: 2, 105
+  size: 243, 238
+  orig: 243, 238
+  offset: 0, 0
+  index: -1
+s2232_Dragon/LowWing_L_01
+  rotate: false
+  xy: 190, 84
+  size: 288, 149
+  orig: 288, 149
+  offset: 0, 0
+  index: -1
+s2232_Dragon/LowWing_R_00
+  rotate: false
+  xy: 517, 1342
+  size: 59, 155
+  orig: 59, 155
+  offset: 0, 0
+  index: -1
+s2232_Dragon/LowWing_R_01
+  rotate: false
+  xy: 183, 210
+  size: 255, 207
+  orig: 255, 207
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Lowarm_L_00
+  rotate: false
+  xy: 353, 649
+  size: 164, 143
+  orig: 164, 145
+  offset: 0, 2
+  index: -1
+s2232_Dragon/Lowarm_L_01
+  rotate: false
+  xy: 389, 1124
+  size: 138, 145
+  orig: 138, 146
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Lowarm_R_00
+  rotate: false
+  xy: 478, 1589
+  size: 83, 166
+  orig: 83, 166
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Lowarm_R_01
+  rotate: false
+  xy: 171, 36
+  size: 152, 132
+  orig: 153, 132
+  offset: 1, 0
+  index: -1
+s2232_Dragon/Lowleg_L
+  rotate: false
+  xy: 376, 522
+  size: 135, 123
+  orig: 135, 123
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Lowleg_R
+  rotate: false
+  xy: 50, 30
+  size: 148, 97
+  orig: 148, 97
+  offset: 0, 0
+  index: -1
+s2232_Dragon/MidWing_L_00
+  rotate: false
+  xy: 39, 521
+  size: 423, 174
+  orig: 424, 174
+  offset: 1, 0
+  index: -1
+s2232_Dragon/MidWing_L_01
+  rotate: false
+  xy: 2, 614
+  size: 383, 208
+  orig: 383, 208
+  offset: 0, 0
+  index: -1
+s2232_Dragon/MidWing_R_00
+  rotate: false
+  xy: 502, 944
+  size: 66, 226
+  orig: 66, 226
+  offset: 0, 0
+  index: -1
+s2232_Dragon/MidWing_R_01
+  rotate: false
+  xy: 41, 1036
+  size: 372, 303
+  orig: 372, 303
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Neck_1
+  rotate: false
+  xy: 479, 30
+  size: 83, 144
+  orig: 83, 144
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Neck_2
+  rotate: false
+  xy: 435, 937
+  size: 77, 194
+  orig: 77, 194
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Neck_2_Spine_2232
+  rotate: false
+  xy: 148, 1672
+  size: 42, 71
+  orig: 42, 71
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Shoulder
+  rotate: false
+  xy: 474, 497
+  size: 89, 215
+  orig: 89, 215
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Tail_1
+  rotate: false
+  xy: 2, 1473
+  size: 144, 477
+  orig: 144, 477
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Tail_2
+  rotate: false
+  xy: 360, 1269
+  size: 111, 379
+  orig: 111, 379
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Tail_3
+  rotate: false
+  xy: 500, 773
+  size: 63, 177
+  orig: 63, 177
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Toe_L_1_1
+  rotate: false
+  xy: 281, 1569
+  size: 25, 54
+  orig: 25, 55
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Toe_L_1_2
+  rotate: false
+  xy: 283, 4
+  size: 32, 33
+  orig: 34, 33
+  offset: 1, 0
+  index: -1
+s2232_Dragon/Toe_L_2_1
+  rotate: false
+  xy: 518, 1541
+  size: 79, 87
+  orig: 79, 87
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Toe_L_2_2
+  rotate: false
+  xy: 569, 368
+  size: 29, 32
+  orig: 30, 32
+  offset: 1, 0
+  index: -1
+s2232_Dragon/Toe_L_2_3
+  rotate: false
+  xy: 185, 1376
+  size: 46, 60
+  orig: 47, 62
+  offset: 1, 1
+  index: -1
+s2232_Dragon/Toe_L_3_1
+  rotate: false
+  xy: 517, 329
+  size: 78, 66
+  orig: 78, 66
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Toe_L_3_2
+  rotate: false
+  xy: 316, 6
+  size: 25, 28
+  orig: 27, 29
+  offset: 1, 0
+  index: -1
+s2232_Dragon/Toe_L_3_3
+  rotate: false
+  xy: 550, 10
+  size: 44, 58
+  orig: 44, 58
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Toe_R_1_1
+  rotate: false
+  xy: 202, 1501
+  size: 43, 33
+  orig: 43, 34
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Toe_R_1_2
+  rotate: false
+  xy: 529, 4
+  size: 24, 39
+  orig: 25, 39
+  offset: 1, 0
+  index: -1
+s2232_Dragon/Toe_R_2_1
+  rotate: false
+  xy: 2, 1614
+  size: 43, 95
+  orig: 43, 95
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Toe_R_2_2
+  rotate: false
+  xy: 350, 1847
+  size: 23, 32
+  orig: 23, 32
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Toe_R_2_3
+  rotate: false
+  xy: 352, 1721
+  size: 31, 66
+  orig: 32, 66
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Toe_R_3_1
+  rotate: false
+  xy: 305, 1595
+  size: 50, 85
+  orig: 51, 85
+  offset: 1, 0
+  index: -1
+s2232_Dragon/Toe_R_3_2
+  rotate: false
+  xy: 34, 1532
+  size: 23, 31
+  orig: 23, 31
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Toe_R_3_3
+  rotate: false
+  xy: 566, 51
+  size: 32, 61
+  orig: 33, 61
+  offset: 1, 0
+  index: -1
+s2232_Dragon/UpWing_L_00
+  rotate: false
+  xy: 2, 820
+  size: 475, 218
+  orig: 475, 218
+  offset: 0, 0
+  index: -1
+s2232_Dragon/UpWing_L_01
+  rotate: false
+  xy: 127, 1474
+  size: 305, 444
+  orig: 305, 444
+  offset: 0, 0
+  index: -1
+s2232_Dragon/UpWing_R_00
+  rotate: false
+  xy: 447, 1640
+  size: 60, 307
+  orig: 60, 307
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Uparm_L_00
+  rotate: false
+  xy: 343, 832
+  size: 157, 122
+  orig: 157, 122
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Uparm_L_01
+  rotate: false
+  xy: 380, 1584
+  size: 93, 221
+  orig: 94, 221
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Uparm_R_00
+  rotate: false
+  xy: 270, 1865
+  size: 135, 85
+  orig: 135, 85
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Uparm_R_01
+  rotate: false
+  xy: 383, 184
+  size: 136, 196
+  orig: 136, 196
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Upleg_L
+  rotate: false
+  xy: 193, 373
+  size: 233, 159
+  orig: 233, 159
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Upleg_R
+  rotate: false
+  xy: 2, 359
+  size: 209, 192
+  orig: 209, 192
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Waist
+  rotate: false
+  xy: 260, 946
+  size: 174, 300
+  orig: 174, 300
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Waist_Spine_2232_01
+  rotate: false
+  xy: 508, 1757
+  size: 88, 50
+  orig: 88, 50
+  offset: 0, 0
+  index: -1
+s2232_Dragon/Waist_Spine_2232_02
+  rotate: false
+  xy: 265, 1925
+  size: 31, 25
+  orig: 33, 27
+  offset: 1, 1
+  index: -1
+s2232_Dragon/Waist_Spine_2232_03
+  rotate: false
+  xy: 176, 1924
+  size: 24, 26
+  orig: 27, 28
+  offset: 2, 1
+  index: -1

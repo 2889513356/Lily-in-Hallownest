@@ -1,0 +1,405 @@
+
+s2122_Fungus.png
+size: 1024,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+s2122_Fungus/Body_1
+  rotate: false
+  xy: 2, 287
+  size: 333, 477
+  orig: 334, 477
+  offset: 1, 0
+  index: -1
+s2122_Fungus/Body_2
+  rotate: false
+  xy: 759, 785
+  size: 115, 254
+  orig: 115, 254
+  offset: 0, 0
+  index: -1
+s2122_Fungus/Body_3
+  rotate: false
+  xy: 771, 535
+  size: 93, 249
+  orig: 93, 249
+  offset: 0, 0
+  index: -1
+s2122_Fungus/Body_Cloth
+  rotate: false
+  xy: 331, 570
+  size: 385, 273
+  orig: 391, 279
+  offset: 3, 3
+  index: -1
+s2122_Fungus/Body_Cloth_B
+  rotate: false
+  xy: 2, 1358
+  size: 118, 135
+  orig: 124, 141
+  offset: 3, 3
+  index: -1
+s2122_Fungus/EyeLight_L
+  rotate: false
+  xy: 94, 1224
+  size: 23, 17
+  orig: 29, 23
+  offset: 3, 3
+  index: -1
+s2122_Fungus/EyeLight_R
+  rotate: false
+  xy: 99, 1276
+  size: 21, 14
+  orig: 27, 20
+  offset: 3, 3
+  index: -1
+s2122_Fungus/Eye_L
+  rotate: false
+  xy: 254, 797
+  size: 68, 46
+  orig: 74, 52
+  offset: 3, 3
+  index: -1
+s2122_Fungus/Eye_R
+  rotate: false
+  xy: 2, 710
+  size: 48, 56
+  orig: 54, 62
+  offset: 3, 3
+  index: -1
+s2122_Fungus/Finger_L_1_1
+  rotate: false
+  xy: 254, 59
+  size: 64, 87
+  orig: 64, 88
+  offset: 0, 0
+  index: -1
+s2122_Fungus/Finger_L_1_2
+  rotate: false
+  xy: 564, 118
+  size: 51, 73
+  orig: 53, 74
+  offset: 2, 1
+  index: -1
+s2122_Fungus/Finger_L_1_3
+  rotate: false
+  xy: 375, 59
+  size: 34, 76
+  orig: 36, 78
+  offset: 0, 0
+  index: -1
+s2122_Fungus/Finger_L_2_1
+  rotate: false
+  xy: 351, 1384
+  size: 75, 73
+  orig: 78, 74
+  offset: 3, 1
+  index: -1
+s2122_Fungus/Finger_L_2_2
+  rotate: false
+  xy: 88, 690
+  size: 55, 77
+  orig: 55, 84
+  offset: 0, 3
+  index: -1
+s2122_Fungus/Finger_L_2_3
+  rotate: false
+  xy: 592, 1406
+  size: 33, 83
+  orig: 38, 85
+  offset: 3, 0
+  index: -1
+s2122_Fungus/Finger_L_3_1
+  rotate: false
+  xy: 657, 1034
+  size: 55, 83
+  orig: 57, 83
+  offset: 0, 0
+  index: -1
+s2122_Fungus/Finger_L_3_2
+  rotate: false
+  xy: 570, 1326
+  size: 46, 90
+  orig: 48, 90
+  offset: 2, 0
+  index: -1
+s2122_Fungus/Finger_L_3_3
+  rotate: false
+  xy: 726, 1184
+  size: 38, 91
+  orig: 42, 102
+  offset: 2, 0
+  index: -1
+s2122_Fungus/Finger_L_4_1
+  rotate: false
+  xy: 99, 1288
+  size: 42, 69
+  orig: 42, 71
+  offset: 0, 2
+  index: -1
+s2122_Fungus/Finger_L_4_2
+  rotate: false
+  xy: 171, 708
+  size: 43, 72
+  orig: 43, 76
+  offset: 0, 2
+  index: -1
+s2122_Fungus/Finger_L_4_3
+  rotate: false
+  xy: 634, 1439
+  size: 38, 55
+  orig: 40, 60
+  offset: 2, 1
+  index: -1
+s2122_Fungus/Finger_R_1_1
+  rotate: false
+  xy: 224, 38
+  size: 55, 107
+  orig: 55, 107
+  offset: 0, 0
+  index: -1
+s2122_Fungus/Finger_R_1_2
+  rotate: false
+  xy: 348, 18
+  size: 37, 81
+  orig: 39, 85
+  offset: 1, 4
+  index: -1
+s2122_Fungus/Finger_R_1_3
+  rotate: false
+  xy: 467, 846
+  size: 79, 37
+  orig: 83, 38
+  offset: 2, 1
+  index: -1
+s2122_Fungus/Finger_R_2_1
+  rotate: false
+  xy: 507, 1293
+  size: 62, 83
+  orig: 63, 83
+  offset: 0, 0
+  index: -1
+s2122_Fungus/Finger_R_2_2
+  rotate: false
+  xy: 88, 994
+  size: 62, 59
+  orig: 62, 61
+  offset: 0, 1
+  index: -1
+s2122_Fungus/Finger_R_2_3
+  rotate: false
+  xy: 200, 1239
+  size: 67, 67
+  orig: 68, 68
+  offset: 0, 0
+  index: -1
+s2122_Fungus/Finger_R_3_1
+  rotate: false
+  xy: 627, 1251
+  size: 55, 56
+  orig: 56, 56
+  offset: 1, 0
+  index: -1
+s2122_Fungus/Finger_R_3_2
+  rotate: false
+  xy: 647, 1359
+  size: 79, 42
+  orig: 81, 46
+  offset: 2, 2
+  index: -1
+s2122_Fungus/Finger_R_3_3
+  rotate: false
+  xy: 2, 1144
+  size: 79, 49
+  orig: 79, 49
+  offset: 0, 0
+  index: -1
+s2122_Fungus/Finger_R_4_1
+  rotate: false
+  xy: 122, 1365
+  size: 38, 47
+  orig: 38, 47
+  offset: 0, 0
+  index: -1
+s2122_Fungus/Finger_R_4_2
+  rotate: false
+  xy: 267, 12
+  size: 80, 42
+  orig: 82, 43
+  offset: 0, 0
+  index: -1
+s2122_Fungus/Finger_R_4_3
+  rotate: false
+  xy: 470, 1069
+  size: 65, 34
+  orig: 67, 34
+  offset: 2, 0
+  index: -1
+s2122_Fungus/Hand_L
+  rotate: false
+  xy: 644, 1401
+  size: 127, 93
+  orig: 129, 94
+  offset: 0, 0
+  index: -1
+s2122_Fungus/Hand_R
+  rotate: false
+  xy: 457, 1322
+  size: 134, 171
+  orig: 134, 171
+  offset: 0, 0
+  index: -1
+s2122_Fungus/Head
+  rotate: false
+  xy: 2, 3
+  size: 220, 282
+  orig: 220, 282
+  offset: 0, 0
+  index: -1
+s2122_Fungus/Lowarm_L
+  rotate: false
+  xy: 167, 693
+  size: 142, 150
+  orig: 142, 150
+  offset: 0, 0
+  index: -1
+s2122_Fungus/Lowarm_R
+  rotate: false
+  xy: 762, 1145
+  size: 95, 221
+  orig: 97, 221
+  offset: 2, 0
+  index: -1
+s2122_Fungus/Mouth
+  rotate: false
+  xy: 2, 1194
+  size: 90, 47
+  orig: 96, 53
+  offset: 3, 3
+  index: -1
+s2122_Fungus/Neck_Attachment
+  rotate: false
+  xy: 563, 1258
+  size: 62, 59
+  orig: 68, 65
+  offset: 3, 3
+  index: -1
+s2122_Fungus/Neck_Cloth_B
+  rotate: false
+  xy: 2, 768
+  size: 163, 75
+  orig: 169, 81
+  offset: 3, 3
+  index: -1
+s2122_Fungus/Neck_Cloth_F
+  rotate: false
+  xy: 224, 147
+  size: 249, 118
+  orig: 255, 124
+  offset: 3, 3
+  index: -1
+s2122_Fungus/OreLight_1
+  rotate: false
+  xy: 122, 1413
+  size: 48, 80
+  orig: 54, 86
+  offset: 3, 3
+  index: -1
+s2122_Fungus/OreLight_2
+  rotate: false
+  xy: 2, 1243
+  size: 95, 113
+  orig: 101, 119
+  offset: 3, 3
+  index: -1
+s2122_Fungus/Ore_1
+  rotate: false
+  xy: 2, 992
+  size: 48, 80
+  orig: 54, 86
+  offset: 3, 3
+  index: -1
+s2122_Fungus/Ore_2
+  rotate: false
+  xy: 181, 1380
+  size: 95, 113
+  orig: 101, 119
+  offset: 3, 3
+  index: -1
+s2122_Fungus/Pendant
+  rotate: false
+  xy: 189, 1299
+  size: 59, 79
+  orig: 65, 85
+  offset: 3, 3
+  index: -1
+s2122_Fungus/Shoulder_L
+  rotate: false
+  xy: 537, 1067
+  size: 164, 110
+  orig: 164, 111
+  offset: 0, 1
+  index: -1
+s2122_Fungus/Shoulder_R
+  rotate: false
+  xy: 317, 1417
+  size: 144, 76
+  orig: 144, 77
+  offset: 0, 1
+  index: -1
+s2122_Fungus/Staff_1
+  rotate: false
+  xy: 691, 141
+  size: 144, 956
+  orig: 144, 956
+  offset: 0, 0
+  index: -1
+s2122_Fungus/Staff_2
+  rotate: false
+  xy: 626, 1271
+  size: 176, 191
+  orig: 177, 192
+  offset: 1, 1
+  index: -1
+s2122_Fungus/Staff_3
+  rotate: false
+  xy: 589, 5
+  size: 145, 323
+  orig: 147, 323
+  offset: 0, 0
+  index: -1
+s2122_Fungus/Umbrella_00
+  rotate: false
+  xy: 336, 267
+  size: 314, 301
+  orig: 314, 301
+  offset: 0, 0
+  index: -1
+s2122_Fungus/Umbrella_01
+  rotate: false
+  xy: 2, 1049
+  size: 676, 445
+  orig: 678, 445
+  offset: 0, 0
+  index: -1
+s2122_Fungus/Umbrella_02
+  rotate: false
+  xy: 2, 845
+  size: 716, 228
+  orig: 716, 230
+  offset: 0, 0
+  index: -1
+s2122_Fungus/Uparm_L
+  rotate: false
+  xy: 430, 18
+  size: 148, 247
+  orig: 151, 247
+  offset: 2, 0
+  index: -1
+s2122_Fungus/Uparm_R
+  rotate: false
+  xy: 629, 1040
+  size: 204, 230
+  orig: 206, 232
+  offset: 0, 0
+  index: -1

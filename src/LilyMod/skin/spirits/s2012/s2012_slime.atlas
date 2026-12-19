@@ -1,0 +1,202 @@
+
+s2012_Slime.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+s2012_Slime/Body_00_D1
+  rotate: false
+  xy: 241, 215
+  size: 268, 261
+  orig: 268, 261
+  offset: 0, 0
+  index: -1
+s2012_Slime/Body_Light_00_D1
+  rotate: false
+  xy: 508, 199
+  size: 262, 255
+  orig: 262, 255
+  offset: 0, 0
+  index: -1
+s2012_Slime/Bone01_00_D1
+  rotate: false
+  xy: 715, 569
+  size: 63, 48
+  orig: 63, 48
+  offset: 0, 0
+  index: -1
+s2012_Slime/Bone02_00_D1
+  rotate: false
+  xy: 2, 731
+  size: 33, 19
+  orig: 33, 19
+  offset: 0, 0
+  index: -1
+s2012_Slime/Bone08_00_D1
+  rotate: false
+  xy: 392, 577
+  size: 26, 72
+  orig: 26, 72
+  offset: 0, 0
+  index: -1
+s2012_Slime/Bone09_00_D1
+  rotate: false
+  xy: 2, 26
+  size: 112, 62
+  orig: 112, 62
+  offset: 0, 0
+  index: -1
+s2012_Slime/Bust_00_D1
+  rotate: false
+  xy: 421, 438
+  size: 276, 296
+  orig: 276, 296
+  offset: 0, 0
+  index: -1
+s2012_Slime/Bust_Light_00_D1
+  rotate: false
+  xy: 2, 329
+  size: 270, 290
+  orig: 270, 290
+  offset: 0, 0
+  index: -1
+s2012_Slime/Eye_Light
+  rotate: false
+  xy: 2, 563
+  size: 27, 31
+  orig: 27, 31
+  offset: 0, 0
+  index: -1
+s2012_Slime/Head_00_D1
+  rotate: false
+  xy: 587, 7
+  size: 205, 222
+  orig: 205, 222
+  offset: 0, 0
+  index: -1
+s2012_Slime/Head_Light_00_D1
+  rotate: false
+  xy: 274, 490
+  size: 116, 116
+  orig: 193, 211
+  offset: 13, 27
+  index: -1
+s2012_Slime/Jelly_L
+  rotate: false
+  xy: 715, 439
+  size: 50, 128
+  orig: 50, 128
+  offset: 0, 0
+  index: -1
+s2012_Slime/Jelly_R
+  rotate: false
+  xy: 2, 270
+  size: 40, 107
+  orig: 40, 107
+  offset: 0, 0
+  index: -1
+s2012_Slime/Neck_00_D1
+  rotate: false
+  xy: 30, 86
+  size: 230, 243
+  orig: 236, 243
+  offset: 3, 0
+  index: -1
+s2012_Slime/Puddle_00_D1
+  rotate: false
+  xy: 230, 4
+  size: 367, 62
+  orig: 373, 111
+  offset: 4, 1
+  index: -1
+s2012_Slime/Puddle_01_D1
+  rotate: false
+  xy: 2, 607
+  size: 634, 176
+  orig: 634, 176
+  offset: 0, 0
+  index: -1
+s2012_Slime/ShoulderBone_L_00_D1
+  rotate: false
+  xy: 116, 14
+  size: 47, 70
+  orig: 53, 76
+  offset: 3, 3
+  index: -1
+s2012_Slime/ShoulderBone_R_00_D1
+  rotate: false
+  xy: 751, 522
+  size: 53, 45
+  orig: 59, 51
+  offset: 3, 3
+  index: -1
+s2012_Slime/Tentacle01_00_D1
+  rotate: false
+  xy: 748, 192
+  size: 34, 104
+  orig: 40, 110
+  offset: 3, 3
+  index: -1
+s2012_Slime/Tentacle02_00_D1
+  rotate: false
+  xy: 2, 637
+  size: 78, 84
+  orig: 84, 90
+  offset: 3, 3
+  index: -1
+s2012_Slime/Tentacle03_00_D1
+  rotate: false
+  xy: 699, 619
+  size: 59, 51
+  orig: 65, 57
+  offset: 3, 3
+  index: -1
+s2012_Slime/Tentacle04_00_D1
+  rotate: false
+  xy: 419, 215
+  size: 96, 43
+  orig: 102, 49
+  offset: 3, 3
+  index: -1
+s2012_Slime/Tentacle05_00_D1
+  rotate: false
+  xy: 685, 672
+  size: 64, 34
+  orig: 70, 40
+  offset: 3, 3
+  index: -1
+s2012_Slime/Tentacle06_00_D1
+  rotate: false
+  xy: 638, 713
+  size: 132, 51
+  orig: 138, 57
+  offset: 3, 3
+  index: -1
+s2012_Slime/Tentacle07_00_D1
+  rotate: false
+  xy: 165, 6
+  size: 75, 42
+  orig: 81, 48
+  offset: 3, 3
+  index: -1
+s2012_Slime/Tentacle08_00_D1
+  rotate: false
+  xy: 165, 64
+  size: 87, 23
+  orig: 93, 29
+  offset: 3, 3
+  index: -1
+s2012_Slime/Tentacle09_00_D1
+  rotate: false
+  xy: 2, 596
+  size: 65, 39
+  orig: 71, 45
+  offset: 3, 3
+  index: -1
+s2012_Slime/Waist_00_D1
+  rotate: false
+  xy: 261, 65
+  size: 247, 148
+  orig: 253, 154
+  offset: 3, 3
+  index: -1

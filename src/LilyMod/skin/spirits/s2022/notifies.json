@@ -1,0 +1,214 @@
+{
+  "attack_A": [
+    {
+      "time": 0.017091878,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent's2022-attackA-shoot'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2022/s2022-attackA-shoot.0"
+        }
+      }
+    },
+    {
+      "time": 0.033333335,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2022_A_02'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2022_A_02.93"
+        },
+        "LocationOffset": {
+          "X": 10.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "RotationOffset": {
+          "Pitch": 90.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Bone": "ESpineBone::HandRight",
+        "bAttachToBone": true,
+        "bFollowBoneRotation": true
+      }
+    }
+  ],
+  "attack_B": [
+    {
+      "time": 0.017092,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent's2022-attackA-shoot'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2022/s2022-attackA-shoot.0"
+        }
+      }
+    },
+    {
+      "time": 0.033333,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2022_A_02'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2022_A_02.93"
+        },
+        "LocationOffset": {
+          "X": 10.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "RotationOffset": {
+          "Pitch": 90.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Bone": "ESpineBone::HandRight",
+        "bAttachToBone": true,
+        "bFollowBoneRotation": true
+      }
+    }
+  ],
+  "idle": [],
+  "rest": [],
+  "attack_A_Lv2": [
+    {
+      "time": 0.017092,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent's2022-attackA-shoot'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2022/s2022-attackA-shoot.0"
+        }
+      }
+    },
+    {
+      "time": 0.033333,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2022_A_02'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2022_A_02.93"
+        },
+        "LocationOffset": {
+          "X": 10.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "RotationOffset": {
+          "Pitch": 90.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Bone": "ESpineBone::HandRight",
+        "bAttachToBone": true,
+        "bFollowBoneRotation": true
+      }
+    }
+  ],
+  "attack_A_Lv3": [
+    {
+      "time": 0.017092,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent's2022-attackA-shoot'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2022/s2022-attackA-shoot.0"
+        }
+      }
+    },
+    {
+      "time": 0.033333,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2022_A_02'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2022_A_02.93"
+        },
+        "LocationOffset": {
+          "X": 10.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "RotationOffset": {
+          "Pitch": 90.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Bone": "ESpineBone::HandRight",
+        "bAttachToBone": true,
+        "bFollowBoneRotation": true
+      }
+    }
+  ],
+  "attack_B_Lv2": [
+    {
+      "time": 0.017092,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent's2022-attackA-shoot'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2022/s2022-attackA-shoot.0"
+        }
+      }
+    },
+    {
+      "time": 0.033333,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2022_A_02'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2022_A_02.93"
+        },
+        "LocationOffset": {
+          "X": 10.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "RotationOffset": {
+          "Pitch": 90.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Bone": "ESpineBone::HandRight",
+        "bAttachToBone": true,
+        "bFollowBoneRotation": true
+      }
+    }
+  ],
+  "attack_B_Lv3": [
+    {
+      "time": 0.017092,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent's2022-attackA-shoot'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2022/s2022-attackA-shoot.0"
+        }
+      }
+    },
+    {
+      "time": 0.033333,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2022_A_02'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2022_A_02.93"
+        },
+        "LocationOffset": {
+          "X": 10.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "RotationOffset": {
+          "Pitch": 90.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Bone": "ESpineBone::HandRight",
+        "bAttachToBone": true,
+        "bFollowBoneRotation": true
+      }
+    }
+  ]
+}

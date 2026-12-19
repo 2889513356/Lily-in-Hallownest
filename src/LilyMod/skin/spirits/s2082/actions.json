@@ -1,0 +1,1943 @@
+{
+  "attack": {
+    "SpiritDirectionStyle": "ESpiritDirectionStyle::NoChange",
+    "Animations": [
+      {
+        "AnimationName": "attack_A_Lv3",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": true,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "bCanWalkOffLedges": false,
+    "StateTimeline": {
+      "StateEntries": [
+        {
+          "State": {
+            "ObjectName": "BlueprintGeneratedClass'STATE_LockMoveInput_C'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/States/STATE_LockMoveInput.0"
+          },
+          "From": 0.0,
+          "To": 0.7
+        }
+      ]
+    },
+    "AbilityTimeline": {
+      "Entries": [
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2082_LV3_Default_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2082_Dog/AbilityHitbox_s2082_LV3_Default.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.2
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 70.0
+              },
+              "Scale3D": {
+                "X": 2.2,
+                "Y": 1.0,
+                "Z": 1.5
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::Root",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.2,
+          "To": 0.4,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2082_LV3_Default_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2082_Dog/AbilityHitbox_s2082_LV3_Default.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.35
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 120.0
+              },
+              "Scale3D": {
+                "X": 2.2,
+                "Y": 1.0,
+                "Z": 2.4
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::Root",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.35,
+          "To": 0.55,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2082_LV3_Default_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2082_Dog/AbilityHitbox_s2082_LV3_Default.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.45
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 110.0
+              },
+              "Scale3D": {
+                "X": 3.0,
+                "Y": 1.0,
+                "Z": 2.2
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::Root",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.4,
+          "To": 0.6,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        }
+      ]
+    }
+  },
+  "summon": {
+    "SpiritClass": {
+      "ObjectName": "BlueprintGeneratedClass'BP_s2082_Dog_LV3_C'",
+      "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog_LV3.0"
+    },
+    "SettingsSummon": {
+      "ResummonType": "EResummonType::UnsummonIfSummoned",
+      "SpiritEndType": "ESpiritEndType::Manual",
+      "TimeUntilAutoEnd": 10.0
+    },
+    "SettingsSummonCastLimit": {
+      "CastLimitType": "ECommandSummonLimitType::AttackCount",
+      "MaxCastCount": 50,
+      "MaxTime": 60.0,
+      "MaxAttackCount": 60
+    },
+    "RecastTime": 0.5
+  },
+  "pawn": [
+    {
+      "Type": "Function",
+      "Name": "ExecuteUbergraph_BP_s2082_Dog",
+      "Outer": "BP_s2082_Dog_C",
+      "Class": "UScriptClass'Function'",
+      "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+      "ChildProperties": [
+        {
+          "Type": "IntProperty",
+          "Name": "EntryPoint",
+          "Flags": "RF_Public",
+          "ElementSize": 4,
+          "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm"
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "K2Node_ComponentBoundEvent_OverlappedComponent",
+          "Flags": "RF_Public",
+          "ElementSize": 8,
+          "PropertyFlags": "InstancedReference",
+          "PropertyClass": {
+            "ObjectName": "Class'PrimitiveComponent'",
+            "ObjectPath": "/Script/Engine"
+          }
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "K2Node_ComponentBoundEvent_OtherActor_1",
+          "Flags": "RF_Public",
+          "ElementSize": 8,
+          "PropertyClass": {
+            "ObjectName": "Class'Actor'",
+            "ObjectPath": "/Script/Engine"
+          }
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "K2Node_ComponentBoundEvent_OtherComp_1",
+          "Flags": "RF_Public",
+          "ElementSize": 8,
+          "PropertyFlags": "InstancedReference",
+          "PropertyClass": {
+            "ObjectName": "Class'PrimitiveComponent'",
+            "ObjectPath": "/Script/Engine"
+          }
+        },
+        {
+          "Type": "IntProperty",
+          "Name": "K2Node_ComponentBoundEvent_OtherBodyIndex",
+          "Flags": "RF_Public",
+          "ElementSize": 4
+        },
+        {
+          "Type": "BoolProperty",
+          "Name": "K2Node_ComponentBoundEvent_bFromSweep",
+          "Flags": "RF_Public",
+          "ElementSize": 1,
+          "FieldSize": 1,
+          "ByteOffset": 0,
+          "ByteMask": 1,
+          "FieldMask": 255,
+          "BoolSize": 1,
+          "bIsNativeBool": true
+        },
+        {
+          "Type": "StructProperty",
+          "Name": "K2Node_ComponentBoundEvent_SweepResult",
+          "Flags": "RF_Public",
+          "ElementSize": 148,
+          "PropertyFlags": "ConstParm | ContainsInstancedReference",
+          "Struct": {
+            "ObjectName": "Class'HitResult'",
+            "ObjectPath": "/Script/Engine"
+          }
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "CallFunc_GetBlackboard_ReturnValue",
+          "Flags": "RF_Public",
+          "ElementSize": 8,
+          "PropertyFlags": "InstancedReference",
+          "PropertyClass": {
+            "ObjectName": "Class'BlackboardComponent'",
+            "ObjectPath": "/Script/AIModule"
+          }
+        },
+        {
+          "Type": "BoolProperty",
+          "Name": "CallFunc_IsValid_ReturnValue",
+          "Flags": "RF_Public",
+          "ElementSize": 1,
+          "FieldSize": 1,
+          "ByteOffset": 0,
+          "ByteMask": 1,
+          "FieldMask": 255,
+          "BoolSize": 1,
+          "bIsNativeBool": true
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "K2Node_ComponentBoundEvent_HitComponent",
+          "Flags": "RF_Public",
+          "ElementSize": 8,
+          "PropertyFlags": "InstancedReference",
+          "PropertyClass": {
+            "ObjectName": "Class'PrimitiveComponent'",
+            "ObjectPath": "/Script/Engine"
+          }
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "K2Node_ComponentBoundEvent_OtherActor",
+          "Flags": "RF_Public",
+          "ElementSize": 8,
+          "PropertyClass": {
+            "ObjectName": "Class'Actor'",
+            "ObjectPath": "/Script/Engine"
+          }
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "K2Node_ComponentBoundEvent_OtherComp",
+          "Flags": "RF_Public",
+          "ElementSize": 8,
+          "PropertyFlags": "InstancedReference",
+          "PropertyClass": {
+            "ObjectName": "Class'PrimitiveComponent'",
+            "ObjectPath": "/Script/Engine"
+          }
+        },
+        {
+          "Type": "StructProperty",
+          "Name": "K2Node_ComponentBoundEvent_NormalImpulse",
+          "Flags": "RF_Public",
+          "ElementSize": 12,
+          "Struct": {
+            "ObjectName": "Class'Vector'",
+            "ObjectPath": "/Script/CoreUObject"
+          }
+        },
+        {
+          "Type": "StructProperty",
+          "Name": "K2Node_ComponentBoundEvent_Hit",
+          "Flags": "RF_Public",
+          "ElementSize": 148,
+          "PropertyFlags": "ConstParm | ContainsInstancedReference",
+          "Struct": {
+            "ObjectName": "Class'HitResult'",
+            "ObjectPath": "/Script/Engine"
+          }
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "CallFunc_GetBlackboard_ReturnValue_1",
+          "Flags": "RF_Public",
+          "ElementSize": 8,
+          "PropertyFlags": "InstancedReference",
+          "PropertyClass": {
+            "ObjectName": "Class'BlackboardComponent'",
+            "ObjectPath": "/Script/AIModule"
+          }
+        },
+        {
+          "Type": "BoolProperty",
+          "Name": "CallFunc_BreakHitResult_bBlockingHit",
+          "Flags": "RF_Public",
+          "ElementSize": 1,
+          "FieldSize": 1,
+          "ByteOffset": 0,
+          "ByteMask": 1,
+          "FieldMask": 255,
+          "BoolSize": 1,
+          "bIsNativeBool": true
+        },
+        {
+          "Type": "BoolProperty",
+          "Name": "CallFunc_BreakHitResult_bInitialOverlap",
+          "Flags": "RF_Public",
+          "ElementSize": 1,
+          "FieldSize": 1,
+          "ByteOffset": 0,
+          "ByteMask": 1,
+          "FieldMask": 255,
+          "BoolSize": 1,
+          "bIsNativeBool": true
+        },
+        {
+          "Type": "FloatProperty",
+          "Name": "CallFunc_BreakHitResult_Time",
+          "Flags": "RF_Public",
+          "ElementSize": 4
+        },
+        {
+          "Type": "FloatProperty",
+          "Name": "CallFunc_BreakHitResult_Distance",
+          "Flags": "RF_Public",
+          "ElementSize": 4
+        },
+        {
+          "Type": "StructProperty",
+          "Name": "CallFunc_BreakHitResult_Location",
+          "Flags": "RF_Public",
+          "ElementSize": 12,
+          "Struct": {
+            "ObjectName": "Class'Vector'",
+            "ObjectPath": "/Script/CoreUObject"
+          }
+        },
+        {
+          "Type": "StructProperty",
+          "Name": "CallFunc_BreakHitResult_ImpactPoint",
+          "Flags": "RF_Public",
+          "ElementSize": 12,
+          "Struct": {
+            "ObjectName": "Class'Vector'",
+            "ObjectPath": "/Script/CoreUObject"
+          }
+        },
+        {
+          "Type": "StructProperty",
+          "Name": "CallFunc_BreakHitResult_Normal",
+          "Flags": "RF_Public",
+          "ElementSize": 12,
+          "Struct": {
+            "ObjectName": "Class'Vector'",
+            "ObjectPath": "/Script/CoreUObject"
+          }
+        },
+        {
+          "Type": "StructProperty",
+          "Name": "CallFunc_BreakHitResult_ImpactNormal",
+          "Flags": "RF_Public",
+          "ElementSize": 12,
+          "Struct": {
+            "ObjectName": "Class'Vector'",
+            "ObjectPath": "/Script/CoreUObject"
+          }
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "CallFunc_BreakHitResult_PhysMat",
+          "Flags": "RF_Public",
+          "ElementSize": 8,
+          "PropertyClass": {
+            "ObjectName": "Class'PhysicalMaterial'",
+            "ObjectPath": "/Script/PhysicsCore"
+          }
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "CallFunc_BreakHitResult_HitActor",
+          "Flags": "RF_Public",
+          "ElementSize": 8,
+          "PropertyClass": {
+            "ObjectName": "Class'Actor'",
+            "ObjectPath": "/Script/Engine"
+          }
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "CallFunc_BreakHitResult_HitComponent",
+          "Flags": "RF_Public",
+          "ElementSize": 8,
+          "PropertyFlags": "InstancedReference",
+          "PropertyClass": {
+            "ObjectName": "Class'PrimitiveComponent'",
+            "ObjectPath": "/Script/Engine"
+          }
+        },
+        {
+          "Type": "NameProperty",
+          "Name": "CallFunc_BreakHitResult_HitBoneName",
+          "Flags": "RF_Public",
+          "ElementSize": 12
+        },
+        {
+          "Type": "IntProperty",
+          "Name": "CallFunc_BreakHitResult_HitItem",
+          "Flags": "RF_Public",
+          "ElementSize": 4
+        },
+        {
+          "Type": "IntProperty",
+          "Name": "CallFunc_BreakHitResult_FaceIndex",
+          "Flags": "RF_Public",
+          "ElementSize": 4
+        },
+        {
+          "Type": "StructProperty",
+          "Name": "CallFunc_BreakHitResult_TraceStart",
+          "Flags": "RF_Public",
+          "ElementSize": 12,
+          "Struct": {
+            "ObjectName": "Class'Vector'",
+            "ObjectPath": "/Script/CoreUObject"
+          }
+        },
+        {
+          "Type": "StructProperty",
+          "Name": "CallFunc_BreakHitResult_TraceEnd",
+          "Flags": "RF_Public",
+          "ElementSize": 12,
+          "Struct": {
+            "ObjectName": "Class'Vector'",
+            "ObjectPath": "/Script/CoreUObject"
+          }
+        },
+        {
+          "Type": "FloatProperty",
+          "Name": "CallFunc_Dot_VectorVector_ReturnValue",
+          "Flags": "RF_Public",
+          "ElementSize": 4
+        },
+        {
+          "Type": "BoolProperty",
+          "Name": "CallFunc_IsValid_ReturnValue_1",
+          "Flags": "RF_Public",
+          "ElementSize": 1,
+          "FieldSize": 1,
+          "ByteOffset": 0,
+          "ByteMask": 1,
+          "FieldMask": 255,
+          "BoolSize": 1,
+          "bIsNativeBool": true
+        },
+        {
+          "Type": "BoolProperty",
+          "Name": "CallFunc_LessEqual_FloatFloat_ReturnValue",
+          "Flags": "RF_Public",
+          "ElementSize": 1,
+          "FieldSize": 1,
+          "ByteOffset": 0,
+          "ByteMask": 1,
+          "FieldMask": 255,
+          "BoolSize": 1,
+          "bIsNativeBool": true
+        },
+        {
+          "Type": "BoolProperty",
+          "Name": "CallFunc_GreaterEqual_FloatFloat_ReturnValue",
+          "Flags": "RF_Public",
+          "ElementSize": 1,
+          "FieldSize": 1,
+          "ByteOffset": 0,
+          "ByteMask": 1,
+          "FieldMask": 255,
+          "BoolSize": 1,
+          "bIsNativeBool": true
+        },
+        {
+          "Type": "BoolProperty",
+          "Name": "CallFunc_BooleanOR_ReturnValue",
+          "Flags": "RF_Public",
+          "ElementSize": 1,
+          "FieldSize": 1,
+          "ByteOffset": 0,
+          "ByteMask": 1,
+          "FieldMask": 255,
+          "BoolSize": 1,
+          "bIsNativeBool": true
+        }
+      ],
+      "FunctionFlags": "FUNC_Final | FUNC_UbergraphFunction | FUNC_HasDefaults"
+    },
+    {
+      "Type": "Function",
+      "Name": "BndEvt__CapsuleComponent_K2Node_ComponentBoundEvent_1_ComponentHitSignature__DelegateSignature",
+      "Outer": "BP_s2082_Dog_C",
+      "Class": "UScriptClass'Function'",
+      "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+      "ChildProperties": [
+        {
+          "Type": "ObjectProperty",
+          "Name": "HitComponent",
+          "Flags": "RF_Public",
+          "ElementSize": 8,
+          "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm | InstancedReference",
+          "PropertyClass": {
+            "ObjectName": "Class'PrimitiveComponent'",
+            "ObjectPath": "/Script/Engine"
+          }
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "OtherActor",
+          "Flags": "RF_Public",
+          "ElementSize": 8,
+          "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm",
+          "PropertyClass": {
+            "ObjectName": "Class'Actor'",
+            "ObjectPath": "/Script/Engine"
+          }
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "OtherComp",
+          "Flags": "RF_Public",
+          "ElementSize": 8,
+          "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm | InstancedReference",
+          "PropertyClass": {
+            "ObjectName": "Class'PrimitiveComponent'",
+            "ObjectPath": "/Script/Engine"
+          }
+        },
+        {
+          "Type": "StructProperty",
+          "Name": "NormalImpulse",
+          "Flags": "RF_Public",
+          "ElementSize": 12,
+          "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm",
+          "Struct": {
+            "ObjectName": "Class'Vector'",
+            "ObjectPath": "/Script/CoreUObject"
+          }
+        },
+        {
+          "Type": "StructProperty",
+          "Name": "Hit",
+          "Flags": "RF_Public",
+          "ElementSize": 148,
+          "PropertyFlags": "ConstParm | BlueprintVisible | BlueprintReadOnly | Parm | OutParm | ReferenceParm | ContainsInstancedReference",
+          "Struct": {
+            "ObjectName": "Class'HitResult'",
+            "ObjectPath": "/Script/Engine"
+          }
+        }
+      ],
+      "FunctionFlags": "FUNC_HasOutParms | FUNC_BlueprintEvent"
+    },
+    {
+      "Type": "Function",
+      "Name": "BndEvt__AttackTrigger_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature",
+      "Outer": "BP_s2082_Dog_C",
+      "Class": "UScriptClass'Function'",
+      "Flags": "RF_Public | RF_WasLoaded | RF_LoadCompleted",
+      "ChildProperties": [
+        {
+          "Type": "ObjectProperty",
+          "Name": "OverlappedComponent",
+          "Flags": "RF_Public",
+          "ElementSize": 8,
+          "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm | InstancedReference",
+          "PropertyClass": {
+            "ObjectName": "Class'PrimitiveComponent'",
+            "ObjectPath": "/Script/Engine"
+          }
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "OtherActor",
+          "Flags": "RF_Public",
+          "ElementSize": 8,
+          "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm",
+          "PropertyClass": {
+            "ObjectName": "Class'Actor'",
+            "ObjectPath": "/Script/Engine"
+          }
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "OtherComp",
+          "Flags": "RF_Public",
+          "ElementSize": 8,
+          "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm | InstancedReference",
+          "PropertyClass": {
+            "ObjectName": "Class'PrimitiveComponent'",
+            "ObjectPath": "/Script/Engine"
+          }
+        },
+        {
+          "Type": "IntProperty",
+          "Name": "OtherBodyIndex",
+          "Flags": "RF_Public",
+          "ElementSize": 4,
+          "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm"
+        },
+        {
+          "Type": "BoolProperty",
+          "Name": "bFromSweep",
+          "Flags": "RF_Public",
+          "ElementSize": 1,
+          "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm",
+          "FieldSize": 1,
+          "ByteOffset": 0,
+          "ByteMask": 1,
+          "FieldMask": 255,
+          "BoolSize": 1,
+          "bIsNativeBool": true
+        },
+        {
+          "Type": "StructProperty",
+          "Name": "SweepResult",
+          "Flags": "RF_Public",
+          "ElementSize": 148,
+          "PropertyFlags": "ConstParm | BlueprintVisible | BlueprintReadOnly | Parm | OutParm | ReferenceParm | ContainsInstancedReference",
+          "Struct": {
+            "ObjectName": "Class'HitResult'",
+            "ObjectPath": "/Script/Engine"
+          }
+        }
+      ],
+      "FunctionFlags": "FUNC_HasOutParms | FUNC_BlueprintEvent"
+    },
+    {
+      "Type": "BlueprintGeneratedClass",
+      "Name": "BP_s2082_Dog_C",
+      "Class": "UScriptClass'BlueprintGeneratedClass'",
+      "Super": {
+        "ObjectName": "BlueprintGeneratedClass'BP_SpiritCharacterBase_C'",
+        "ObjectPath": "/Game/_Zenith/Core/Pawns/BP_SpiritCharacterBase.10"
+      },
+      "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "DynamicBindingObjects": [
+          {
+            "ObjectName": "ComponentDelegateBinding'BP_s2082_Dog_C:ComponentDelegateBinding_0'",
+            "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.9"
+          }
+        ],
+        "SimpleConstructionScript": {
+          "ObjectName": "SimpleConstructionScript'BP_s2082_Dog_C:SimpleConstructionScript_0'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.19"
+        },
+        "InheritableComponentHandler": {
+          "ObjectName": "InheritableComponentHandler'BP_s2082_Dog_C:InheritableComponentHandler'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.12"
+        },
+        "UberGraphFunction": {
+          "ObjectName": "Function'BP_s2082_Dog_C:ExecuteUbergraph_BP_s2082_Dog'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.0"
+        }
+      },
+      "Children": [
+        {
+          "ObjectName": "Function'BP_s2082_Dog_C:BndEvt__AttackTrigger_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.2"
+        },
+        {
+          "ObjectName": "Function'BP_s2082_Dog_C:BndEvt__CapsuleComponent_K2Node_ComponentBoundEvent_1_ComponentHitSignature__DelegateSignature'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.1"
+        },
+        {
+          "ObjectName": "Function'BP_s2082_Dog_C:ExecuteUbergraph_BP_s2082_Dog'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.0"
+        }
+      ],
+      "ChildProperties": [
+        {
+          "Type": "StructProperty",
+          "Name": "UberGraphFrame",
+          "Flags": "RF_Public | RF_LoadCompleted",
+          "ElementSize": 16,
+          "PropertyFlags": "Transient | DuplicateTransient",
+          "Struct": {
+            "ObjectName": "Class'PointerToUberGraphFrame'",
+            "ObjectPath": "/Script/Engine"
+          }
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "PhysicsVolumeDetector",
+          "Flags": "RF_Public | RF_LoadCompleted",
+          "ElementSize": 8,
+          "PropertyFlags": "BlueprintVisible | InstancedReference | NonTransactional | UObjectWrapper",
+          "PropertyClass": {
+            "ObjectName": "Class'PhysicsVolumeDetectorComponent'",
+            "ObjectPath": "/Script/Zenith"
+          }
+        },
+        {
+          "Type": "ObjectProperty",
+          "Name": "AttackTrigger",
+          "Flags": "RF_Public | RF_LoadCompleted",
+          "ElementSize": 8,
+          "PropertyFlags": "BlueprintVisible | InstancedReference | NonTransactional | UObjectWrapper",
+          "PropertyClass": {
+            "ObjectName": "Class'BoxComponent'",
+            "ObjectPath": "/Script/Engine"
+          }
+        },
+        {
+          "Type": "NameProperty",
+          "Name": "ShouldTriggerAttackKeyName",
+          "Flags": "RF_Public | RF_LoadCompleted",
+          "ElementSize": 12,
+          "PropertyFlags": "Edit | BlueprintVisible | BlueprintReadOnly"
+        },
+        {
+          "Type": "NameProperty",
+          "Name": "HitWallKeyName",
+          "Flags": "RF_Public | RF_LoadCompleted",
+          "ElementSize": 12,
+          "PropertyFlags": "Edit | BlueprintVisible | BlueprintReadOnly"
+        }
+      ],
+      "FuncMap": {
+        "ExecuteUbergraph_BP_s2082_Dog": {
+          "ObjectName": "Function'BP_s2082_Dog_C:ExecuteUbergraph_BP_s2082_Dog'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.0"
+        },
+        "BndEvt__CapsuleComponent_K2Node_ComponentBoundEvent_1_ComponentHitSignature__DelegateSignature": {
+          "ObjectName": "Function'BP_s2082_Dog_C:BndEvt__CapsuleComponent_K2Node_ComponentBoundEvent_1_ComponentHitSignature__DelegateSignature'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.1"
+        },
+        "BndEvt__AttackTrigger_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature": {
+          "ObjectName": "Function'BP_s2082_Dog_C:BndEvt__AttackTrigger_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.2"
+        }
+      },
+      "ClassFlags": "CLASS_Config | CLASS_Optional | CLASS_ReplicationDataIsSetUp | CLASS_CompiledFromBlueprint | CLASS_HasInstancedReference",
+      "ClassWithin": {
+        "ObjectName": "Class'Object'",
+        "ObjectPath": "/Script/CoreUObject"
+      },
+      "ClassConfigName": "Game",
+      "bCooked": true,
+      "ClassDefaultObject": {
+        "ObjectName": "BP_s2082_Dog_C'Default__BP_s2082_Dog_C'",
+        "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.4"
+      }
+    },
+    {
+      "Type": "BP_s2082_Dog_C",
+      "Name": "Default__BP_s2082_Dog_C",
+      "Class": "BlueprintGeneratedClass'/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.BP_s2082_Dog_C'",
+      "Template": {
+        "ObjectName": "BP_SpiritCharacterBase_C'Default__BP_SpiritCharacterBase_C'",
+        "ObjectPath": "/Game/_Zenith/Core/Pawns/BP_SpiritCharacterBase.11"
+      },
+      "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "UberGraphFrame": {},
+        "ShouldTriggerAttackKeyName": "TriggerAttack",
+        "HitWallKeyName": "HitWall",
+        "CommandQueueComponent": {
+          "ObjectName": "CommandQueueComponent'Default__BP_s2082_Dog_C:CommandQueueComponent'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.8"
+        },
+        "StateComponent": {
+          "ObjectName": "StateComponent'Default__BP_s2082_Dog_C:StateComponent'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.24"
+        },
+        "FactionComponent": {
+          "ObjectName": "FactionComponent'Default__BP_s2082_Dog_C:FactionComponent'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.10"
+        },
+        "AbilityComponent": {
+          "ObjectName": "AbilityComponent'Default__BP_s2082_Dog_C:AbilityComponent'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.5"
+        },
+        "HitStopComponent": {
+          "ObjectName": "HitStopComponent'Default__BP_s2082_Dog_C:HitStopComponent'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.11"
+        },
+        "ZenithInputComponent": {
+          "ObjectName": "ZenithInputComponent'Default__BP_s2082_Dog_C:InputComponent'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.26"
+        },
+        "LocomotionComponent": {
+          "ObjectName": "LocomotionComponent'Default__BP_s2082_Dog_C:LocomotionComponent'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.13"
+        },
+        "bUnsummonOnSpiritSwim": true,
+        "Mesh": {
+          "ObjectName": "SkeletalMeshComponent'Default__BP_s2082_Dog_C:CharacterMesh0'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.20"
+        },
+        "CharacterMovement": {
+          "ObjectName": "ZenithCharacterMovementComponent'Default__BP_s2082_Dog_C:CharMoveComp'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.25"
+        },
+        "CapsuleComponent": {
+          "ObjectName": "CapsuleComponent'Default__BP_s2082_Dog_C:CollisionCylinder'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.7"
+        },
+        "AIControllerClass": {
+          "ObjectName": "BlueprintGeneratedClass'AIC_s2082_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/Controllers/AIC_s2082.0"
+        },
+        "RootComponent": {
+          "ObjectName": "CapsuleComponent'Default__BP_s2082_Dog_C:CollisionCylinder'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.7"
+        }
+      }
+    },
+    {
+      "Type": "AbilityComponent",
+      "Name": "AbilityComponent",
+      "Outer": "Default__BP_s2082_Dog_C",
+      "Class": "UScriptClass'AbilityComponent'",
+      "Template": {
+        "ObjectName": "AbilityComponent'Default__BP_SpiritCharacterBase_C:AbilityComponent'",
+        "ObjectPath": "/Game/_Zenith/Core/Pawns/BP_SpiritCharacterBase.12"
+      },
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted"
+    },
+    {
+      "Type": "BoxComponent",
+      "Name": "AttackTrigger_GEN_VARIABLE",
+      "Outer": "BP_s2082_Dog_C",
+      "Class": "UScriptClass'BoxComponent'",
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "BoxExtent": {
+          "X": 50.0,
+          "Y": 50.0,
+          "Z": 50.0
+        },
+        "AreaClass": {
+          "ObjectName": "Class'NavArea_Obstacle'",
+          "ObjectPath": "/Script/NavigationSystem"
+        },
+        "BodyInstance": {
+          "CollisionProfileName": "Custom",
+          "CollisionResponses": {
+            "ResponseArray": [
+              {
+                "Channel": "Visibility",
+                "Response": "ECR_Ignore"
+              },
+              {
+                "Channel": "Camera",
+                "Response": "ECR_Ignore"
+              },
+              {
+                "Channel": "WorldStatic",
+                "Response": "ECR_Ignore"
+              },
+              {
+                "Channel": "WorldDynamic",
+                "Response": "ECR_Ignore"
+              },
+              {
+                "Channel": "Pawn",
+                "Response": "ECR_Ignore"
+              },
+              {
+                "Channel": "PhysicsBody",
+                "Response": "ECR_Ignore"
+              },
+              {
+                "Channel": "Vehicle",
+                "Response": "ECR_Ignore"
+              },
+              {
+                "Channel": "Destructible",
+                "Response": "ECR_Ignore"
+              },
+              {
+                "Channel": "PlayerPawn",
+                "Response": "ECR_Ignore"
+              },
+              {
+                "Channel": "Hitbox",
+                "Response": "ECR_Ignore"
+              },
+              {
+                "Channel": "EnemyPawn",
+                "Response": "ECR_Overlap"
+              }
+            ]
+          }
+        },
+        "RelativeLocation": {
+          "X": 150.0,
+          "Y": 0.0,
+          "Z": 10.0
+        },
+        "RelativeScale3D": {
+          "X": 2.0,
+          "Y": 1.0,
+          "Z": 1.0
+        }
+      }
+    },
+    {
+      "Type": "CapsuleComponent",
+      "Name": "CollisionCylinder",
+      "Outer": "Default__BP_s2082_Dog_C",
+      "Class": "UScriptClass'CapsuleComponent'",
+      "Template": {
+        "ObjectName": "CapsuleComponent'Default__BP_SpiritCharacterBase_C:CollisionCylinder'",
+        "ObjectPath": "/Game/_Zenith/Core/Pawns/BP_SpiritCharacterBase.15"
+      },
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "CapsuleHalfHeight": 50.0,
+        "CapsuleRadius": 50.0
+      }
+    },
+    {
+      "Type": "CommandQueueComponent",
+      "Name": "CommandQueueComponent",
+      "Outer": "Default__BP_s2082_Dog_C",
+      "Class": "UScriptClass'CommandQueueComponent'",
+      "Template": {
+        "ObjectName": "CommandQueueComponent'Default__BP_SpiritCharacterBase_C:CommandQueueComponent'",
+        "ObjectPath": "/Game/_Zenith/Core/Pawns/BP_SpiritCharacterBase.16"
+      },
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted"
+    },
+    {
+      "Type": "ComponentDelegateBinding",
+      "Name": "ComponentDelegateBinding_0",
+      "Outer": "BP_s2082_Dog_C",
+      "Class": "UScriptClass'ComponentDelegateBinding'",
+      "Flags": "RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "ComponentDelegateBindings": [
+          {
+            "ComponentPropertyName": "CapsuleComponent",
+            "DelegatePropertyName": "OnComponentHit",
+            "FunctionNameToBind": "BndEvt__CapsuleComponent_K2Node_ComponentBoundEvent_1_ComponentHitSignature__DelegateSignature"
+          },
+          {
+            "ComponentPropertyName": "AttackTrigger",
+            "DelegatePropertyName": "OnComponentBeginOverlap",
+            "FunctionNameToBind": "BndEvt__AttackTrigger_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature"
+          }
+        ]
+      }
+    },
+    {
+      "Type": "FactionComponent",
+      "Name": "FactionComponent",
+      "Outer": "Default__BP_s2082_Dog_C",
+      "Class": "UScriptClass'FactionComponent'",
+      "Template": {
+        "ObjectName": "FactionComponent'Default__BP_SpiritCharacterBase_C:FactionComponent'",
+        "ObjectPath": "/Game/_Zenith/Core/Pawns/BP_SpiritCharacterBase.19"
+      },
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted"
+    },
+    {
+      "Type": "HitStopComponent",
+      "Name": "HitStopComponent",
+      "Outer": "Default__BP_s2082_Dog_C",
+      "Class": "UScriptClass'HitStopComponent'",
+      "Template": {
+        "ObjectName": "HitStopComponent'Default__BP_SpiritCharacterBase_C:HitStopComponent'",
+        "ObjectPath": "/Game/_Zenith/Core/Pawns/BP_SpiritCharacterBase.20"
+      },
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted"
+    },
+    {
+      "Type": "InheritableComponentHandler",
+      "Name": "InheritableComponentHandler",
+      "Outer": "BP_s2082_Dog_C",
+      "Class": "UScriptClass'InheritableComponentHandler'",
+      "Flags": "RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "Records": [
+          {
+            "ComponentClass": {
+              "ObjectName": "Class'SpineSkeletonAnimationExComponent'",
+              "ObjectPath": "/Script/SpineExtensionPlugin"
+            },
+            "ComponentTemplate": {
+              "ObjectName": "SpineSkeletonAnimationExComponent'BP_s2082_Dog_C:SpineSkeletonAnimationEx_GEN_VARIABLE'",
+              "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.22"
+            },
+            "ComponentKey": {
+              "OwnerClass": {
+                "ObjectName": "BlueprintGeneratedClass'BP_SpiritCharacterBase_C'",
+                "ObjectPath": "/Game/_Zenith/Core/Pawns/BP_SpiritCharacterBase.10"
+              },
+              "SCSVariableName": "SpineSkeletonAnimationEx",
+              "AssociatedGuid": "FFB3F57B-4C1AF6E4-019AE081-8DD382B7"
+            },
+            "CookedComponentInstancingData": {
+              "ChangedPropertyList": [],
+              "bHasValidCookedData": false
+            }
+          },
+          {
+            "ComponentClass": {
+              "ObjectName": "Class'SpineSkeletonRendererComponent'",
+              "ObjectPath": "/Script/SpinePlugin"
+            },
+            "ComponentTemplate": {
+              "ObjectName": "SpineSkeletonRendererComponent'BP_s2082_Dog_C:SpineSkeletonRenderer_GEN_VARIABLE'",
+              "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.23"
+            },
+            "ComponentKey": {
+              "OwnerClass": {
+                "ObjectName": "BlueprintGeneratedClass'BP_SpiritCharacterBase_C'",
+                "ObjectPath": "/Game/_Zenith/Core/Pawns/BP_SpiritCharacterBase.10"
+              },
+              "SCSVariableName": "SpineSkeletonRenderer",
+              "AssociatedGuid": "69C9912F-4BE45E34-7B475A89-FDAA0206"
+            },
+            "CookedComponentInstancingData": {
+              "ChangedPropertyList": [],
+              "bHasValidCookedData": false
+            }
+          },
+          {
+            "ComponentClass": {
+              "ObjectName": "Class'SpineAnimationComponent'",
+              "ObjectPath": "/Script/Zenith"
+            },
+            "ComponentTemplate": {
+              "ObjectName": "SpineAnimationComponent'BP_s2082_Dog_C:SpineAnimation_GEN_VARIABLE'",
+              "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.21"
+            },
+            "ComponentKey": {
+              "OwnerClass": {
+                "ObjectName": "BlueprintGeneratedClass'BP_SpiritCharacterBase_C'",
+                "ObjectPath": "/Game/_Zenith/Core/Pawns/BP_SpiritCharacterBase.10"
+              },
+              "SCSVariableName": "SpineAnimation",
+              "AssociatedGuid": "47C6C0E1-4AAE5D3D-9AA2B880-B19B1805"
+            },
+            "CookedComponentInstancingData": {
+              "ChangedPropertyList": [],
+              "bHasValidCookedData": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "Type": "LocomotionComponent",
+      "Name": "LocomotionComponent",
+      "Outer": "Default__BP_s2082_Dog_C",
+      "Class": "UScriptClass'LocomotionComponent'",
+      "Template": {
+        "ObjectName": "LocomotionComponent'Default__BP_SpiritCharacterBase_C:LocomotionComponent'",
+        "ObjectPath": "/Game/_Zenith/Core/Pawns/BP_SpiritCharacterBase.23"
+      },
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted"
+    },
+    {
+      "Type": "PhysicsVolumeDetectorComponent",
+      "Name": "PhysicsVolumeDetector_GEN_VARIABLE",
+      "Outer": "BP_s2082_Dog_C",
+      "Class": "UScriptClass'PhysicsVolumeDetectorComponent'",
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted"
+    },
+    {
+      "Type": "SceneComponent",
+      "Name": "DefaultSceneRoot_GEN_VARIABLE",
+      "Outer": "BP_s2082_Dog_C",
+      "Class": "UScriptClass'SceneComponent'",
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted"
+    },
+    {
+      "Type": "SCS_Node",
+      "Name": "SCS_Node_0",
+      "Outer": "SimpleConstructionScript_0",
+      "Class": "UScriptClass'SCS_Node'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "ComponentClass": {
+          "ObjectName": "Class'SceneComponent'",
+          "ObjectPath": "/Script/Engine"
+        },
+        "ComponentTemplate": {
+          "ObjectName": "SceneComponent'BP_s2082_Dog_C:DefaultSceneRoot_GEN_VARIABLE'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.15"
+        },
+        "VariableGuid": "C06A6AC2-4768E89D-55132CA1-6E0FE40A",
+        "InternalVariableName": "DefaultSceneRoot"
+      }
+    },
+    {
+      "Type": "SCS_Node",
+      "Name": "SCS_Node_1",
+      "Outer": "SimpleConstructionScript_0",
+      "Class": "UScriptClass'SCS_Node'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "ComponentClass": {
+          "ObjectName": "Class'BoxComponent'",
+          "ObjectPath": "/Script/Engine"
+        },
+        "ComponentTemplate": {
+          "ObjectName": "BoxComponent'BP_s2082_Dog_C:AttackTrigger_GEN_VARIABLE'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.6"
+        },
+        "ParentComponentOrVariableName": "CollisionCylinder",
+        "bIsParentComponentNative": true,
+        "VariableGuid": "6344E2C9-44FEA8C1-2D2A97A5-CAC6248F",
+        "InternalVariableName": "AttackTrigger"
+      }
+    },
+    {
+      "Type": "SCS_Node",
+      "Name": "SCS_Node_2",
+      "Outer": "SimpleConstructionScript_0",
+      "Class": "UScriptClass'SCS_Node'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "ComponentClass": {
+          "ObjectName": "Class'PhysicsVolumeDetectorComponent'",
+          "ObjectPath": "/Script/Zenith"
+        },
+        "ComponentTemplate": {
+          "ObjectName": "PhysicsVolumeDetectorComponent'BP_s2082_Dog_C:PhysicsVolumeDetector_GEN_VARIABLE'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.14"
+        },
+        "VariableGuid": "D76EAF5A-47ABA81E-9E3B6EB7-E49208A9",
+        "InternalVariableName": "PhysicsVolumeDetector"
+      }
+    },
+    {
+      "Type": "SimpleConstructionScript",
+      "Name": "SimpleConstructionScript_0",
+      "Outer": "BP_s2082_Dog_C",
+      "Class": "UScriptClass'SimpleConstructionScript'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "RootNodes": [
+          {
+            "ObjectName": "SCS_Node'BP_s2082_Dog_C:SimpleConstructionScript_0.SCS_Node_1'",
+            "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.17"
+          },
+          {
+            "ObjectName": "SCS_Node'BP_s2082_Dog_C:SimpleConstructionScript_0.SCS_Node_2'",
+            "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.18"
+          }
+        ],
+        "AllNodes": [
+          {
+            "ObjectName": "SCS_Node'BP_s2082_Dog_C:SimpleConstructionScript_0.SCS_Node_1'",
+            "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.17"
+          },
+          {
+            "ObjectName": "SCS_Node'BP_s2082_Dog_C:SimpleConstructionScript_0.SCS_Node_2'",
+            "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.18"
+          }
+        ],
+        "DefaultSceneRootNode": {
+          "ObjectName": "SCS_Node'BP_s2082_Dog_C:SimpleConstructionScript_0.SCS_Node_0'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.16"
+        }
+      }
+    },
+    {
+      "Type": "SkeletalMeshComponent",
+      "Name": "CharacterMesh0",
+      "Outer": "Default__BP_s2082_Dog_C",
+      "Class": "UScriptClass'SkeletalMeshComponent'",
+      "Template": {
+        "ObjectName": "SkeletalMeshComponent'Default__BP_SpiritCharacterBase_C:CharacterMesh0'",
+        "ObjectPath": "/Game/_Zenith/Core/Pawns/BP_SpiritCharacterBase.38"
+      },
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "AttachParent": {
+          "ObjectName": "CapsuleComponent'Default__BP_s2082_Dog_C:CollisionCylinder'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.7"
+        }
+      }
+    },
+    {
+      "Type": "SpineAnimationComponent",
+      "Name": "SpineAnimation_GEN_VARIABLE",
+      "Outer": "BP_s2082_Dog_C",
+      "Class": "UScriptClass'SpineAnimationComponent'",
+      "Template": {
+        "ObjectName": "SpineAnimationComponent'BP_SpiritCharacterBase_C:SpineAnimation_GEN_VARIABLE'",
+        "ObjectPath": "/Game/_Zenith/Core/Pawns/BP_SpiritCharacterBase.39"
+      },
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted | RF_InheritableComponentTemplate",
+      "Properties": {
+        "TurnSlowDefinition": {
+          "AnimationName": "run_turn"
+        },
+        "TurnFastDefinition": {
+          "AnimationName": "run_turn"
+        },
+        "bUpdateAnimationsInTick": true
+      }
+    },
+    {
+      "Type": "SpineSkeletonAnimationExComponent",
+      "Name": "SpineSkeletonAnimationEx_GEN_VARIABLE",
+      "Outer": "BP_s2082_Dog_C",
+      "Class": "UScriptClass'SpineSkeletonAnimationExComponent'",
+      "Template": {
+        "ObjectName": "SpineSkeletonAnimationExComponent'BP_SpiritCharacterBase_C:SpineSkeletonAnimationEx_GEN_VARIABLE'",
+        "ObjectPath": "/Game/_Zenith/Core/Pawns/BP_SpiritCharacterBase.41"
+      },
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted | RF_InheritableComponentTemplate",
+      "Properties": {
+        "NotifyData": {
+          "ObjectName": "SpineNotifyAsset's2082_Dog-notify'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/s2082_Dog-notify.34"
+        },
+        "AnimationStart": {
+          "InvocationList": [
+            {
+              "Object": {
+                "ObjectName": "SpineSkeletonAnimationExComponent'BP_s2082_Dog_C:SpineSkeletonAnimationEx_GEN_VARIABLE'",
+                "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.22"
+              },
+              "FunctionName": "OnAnimationStart"
+            }
+          ]
+        },
+        "Atlas": {
+          "ObjectName": "SpineAtlasAsset's2082_Dog-atlas'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/s2082_Dog.0"
+        },
+        "SkeletonData": {
+          "ObjectName": "SpineSkeletonDataAsset's2082_Dog-data'",
+          "ObjectPath": "/Game/_Zenith/Characters/s2082_Dog/s2082_Dog.1"
+        }
+      }
+    },
+    {
+      "Type": "SpineSkeletonRendererComponent",
+      "Name": "SpineSkeletonRenderer_GEN_VARIABLE",
+      "Outer": "BP_s2082_Dog_C",
+      "Class": "UScriptClass'SpineSkeletonRendererComponent'",
+      "Template": {
+        "ObjectName": "SpineSkeletonRendererComponent'BP_SpiritCharacterBase_C:SpineSkeletonRenderer_GEN_VARIABLE'",
+        "ObjectPath": "/Game/_Zenith/Core/Pawns/BP_SpiritCharacterBase.42"
+      },
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted | RF_InheritableComponentTemplate",
+      "Properties": {
+        "RelativeLocation": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": -50.0
+        },
+        "RelativeRotation": {
+          "Pitch": 0.0,
+          "Yaw": 180.0,
+          "Roll": 0.0
+        }
+      }
+    },
+    {
+      "Type": "StateComponent",
+      "Name": "StateComponent",
+      "Outer": "Default__BP_s2082_Dog_C",
+      "Class": "UScriptClass'StateComponent'",
+      "Template": {
+        "ObjectName": "StateComponent'Default__BP_SpiritCharacterBase_C:StateComponent'",
+        "ObjectPath": "/Game/_Zenith/Core/Pawns/BP_SpiritCharacterBase.43"
+      },
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted"
+    },
+    {
+      "Type": "ZenithCharacterMovementComponent",
+      "Name": "CharMoveComp",
+      "Outer": "Default__BP_s2082_Dog_C",
+      "Class": "UScriptClass'ZenithCharacterMovementComponent'",
+      "Template": {
+        "ObjectName": "ZenithCharacterMovementComponent'Default__BP_SpiritCharacterBase_C:CharMoveComp'",
+        "ObjectPath": "/Game/_Zenith/Core/Pawns/BP_SpiritCharacterBase.46"
+      },
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "MaxRunSpeed": 500.0
+      }
+    },
+    {
+      "Type": "ZenithInputComponent",
+      "Name": "InputComponent",
+      "Outer": "Default__BP_s2082_Dog_C",
+      "Class": "UScriptClass'ZenithInputComponent'",
+      "Template": {
+        "ObjectName": "ZenithInputComponent'Default__BP_SpiritCharacterBase_C:InputComponent'",
+        "ObjectPath": "/Game/_Zenith/Core/Pawns/BP_SpiritCharacterBase.47"
+      },
+      "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted"
+    }
+  ],
+  "tree": [
+    {
+      "Type": "BehaviorTree",
+      "Name": "BT_s2082_Dog_LV3",
+      "Class": "UScriptClass'BehaviorTree'",
+      "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "RootNode": {
+          "ObjectName": "BTComposite_Selector'BT_s2082_Dog_LV3:BTComposite_Selector_2'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.1"
+        },
+        "BlackboardAsset": {
+          "ObjectName": "BlackboardData'BB_s2082'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BB_s2082.0"
+        }
+      }
+    },
+    {
+      "Type": "BTComposite_Selector",
+      "Name": "BTComposite_Selector_2",
+      "Outer": "BT_s2082_Dog_LV3",
+      "Class": "UScriptClass'BTComposite_Selector'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "Children": [
+          {
+            "ChildComposite": {
+              "ObjectName": "BTComposite_SimpleParallel'BT_s2082_Dog_LV3:BTComposite_SimpleParallel_0'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.6"
+            },
+            "ChildTask": null,
+            "Decorators": [],
+            "DecoratorOps": []
+          }
+        ],
+        "Services": [
+          {
+            "ObjectName": "FindClosestEnemy'BT_s2082_Dog_LV3:FindClosestEnemy_0'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.18"
+          }
+        ],
+        "TreeAsset": {
+          "ObjectName": "BehaviorTree'BT_s2082_Dog_LV3'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.0"
+        }
+      }
+    },
+    {
+      "Type": "BTComposite_Selector",
+      "Name": "BTComposite_Selector_5",
+      "Outer": "BT_s2082_Dog_LV3",
+      "Class": "UScriptClass'BTComposite_Selector'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "Children": [
+          {
+            "ChildComposite": {
+              "ObjectName": "BTComposite_Sequence'BT_s2082_Dog_LV3:BTComposite_Sequence_13'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.4"
+            },
+            "ChildTask": null,
+            "Decorators": [
+              {
+                "ObjectName": "BTDecorator_IsInRange_C'BT_s2082_Dog_LV3:BTDecorator_IsInRange_C_9'",
+                "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.10"
+              },
+              {
+                "ObjectName": "BTDecorator_IsInRange_C'BT_s2082_Dog_LV3:BTDecorator_IsInRange_C_10'",
+                "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.8"
+              }
+            ],
+            "DecoratorOps": []
+          },
+          {
+            "ChildComposite": {
+              "ObjectName": "BTComposite_Sequence'BT_s2082_Dog_LV3:BTComposite_Sequence_12'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.3"
+            },
+            "ChildTask": null,
+            "Decorators": [
+              {
+                "ObjectName": "BTDecorator_Blackboard'BT_s2082_Dog_LV3:BTDecorator_Blackboard_6'",
+                "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.7"
+              }
+            ],
+            "DecoratorOps": []
+          },
+          {
+            "ChildComposite": {
+              "ObjectName": "BTComposite_Sequence'BT_s2082_Dog_LV3:BTComposite_Sequence_6'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.5"
+            },
+            "ChildTask": null,
+            "Decorators": [
+              {
+                "ObjectName": "BTDecorator_IsInRange_C'BT_s2082_Dog_LV3:BTDecorator_IsInRange_C_13'",
+                "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.9"
+              }
+            ],
+            "DecoratorOps": []
+          }
+        ],
+        "TreeAsset": {
+          "ObjectName": "BehaviorTree'BT_s2082_Dog_LV3'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.0"
+        },
+        "ParentNode": {
+          "ObjectName": "BTComposite_SimpleParallel'BT_s2082_Dog_LV3:BTComposite_SimpleParallel_0'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.6"
+        }
+      }
+    },
+    {
+      "Type": "BTComposite_Sequence",
+      "Name": "BTComposite_Sequence_12",
+      "Outer": "BT_s2082_Dog_LV3",
+      "Class": "UScriptClass'BTComposite_Sequence'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "Children": [
+          {
+            "ChildComposite": null,
+            "ChildTask": {
+              "ObjectName": "BTTask_FaceToggle_C'BT_s2082_Dog_LV3:BTTask_FaceToggle_C_3'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.14"
+            },
+            "Decorators": [],
+            "DecoratorOps": []
+          },
+          {
+            "ChildComposite": null,
+            "ChildTask": {
+              "ObjectName": "BTTask_FinishWithResult'BT_s2082_Dog_LV3:BTTask_FinishWithResult_4'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.15"
+            },
+            "Decorators": [
+              {
+                "ObjectName": "SetBlackboardBoolValue'BT_s2082_Dog_LV3:SetBlackboardBoolValue_1'",
+                "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.19"
+              }
+            ],
+            "DecoratorOps": []
+          },
+          {
+            "ChildComposite": null,
+            "ChildTask": {
+              "ObjectName": "BTTask_FinishWithResult'BT_s2082_Dog_LV3:BTTask_FinishWithResult_5'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.16"
+            },
+            "Decorators": [],
+            "DecoratorOps": []
+          }
+        ],
+        "TreeAsset": {
+          "ObjectName": "BehaviorTree'BT_s2082_Dog_LV3'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.0"
+        },
+        "ParentNode": {
+          "ObjectName": "BTComposite_Selector'BT_s2082_Dog_LV3:BTComposite_Selector_5'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.2"
+        }
+      }
+    },
+    {
+      "Type": "BTComposite_Sequence",
+      "Name": "BTComposite_Sequence_13",
+      "Outer": "BT_s2082_Dog_LV3",
+      "Class": "UScriptClass'BTComposite_Sequence'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "Children": [
+          {
+            "ChildComposite": null,
+            "ChildTask": {
+              "ObjectName": "BTTask_FaceTarget_C'BT_s2082_Dog_LV3:BTTask_FaceTarget_C_1'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.13"
+            },
+            "Decorators": [],
+            "DecoratorOps": []
+          },
+          {
+            "ChildComposite": null,
+            "ChildTask": {
+              "ObjectName": "BTTask_ExecuteActionCustom_C'BT_s2082_Dog_LV3:BTTask_ExecuteActionCustom_C_1'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.11"
+            },
+            "Decorators": [],
+            "DecoratorOps": []
+          }
+        ],
+        "TreeAsset": {
+          "ObjectName": "BehaviorTree'BT_s2082_Dog_LV3'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.0"
+        },
+        "ParentNode": {
+          "ObjectName": "BTComposite_Selector'BT_s2082_Dog_LV3:BTComposite_Selector_5'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.2"
+        }
+      }
+    },
+    {
+      "Type": "BTComposite_Sequence",
+      "Name": "BTComposite_Sequence_6",
+      "Outer": "BT_s2082_Dog_LV3",
+      "Class": "UScriptClass'BTComposite_Sequence'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "Children": [
+          {
+            "ChildComposite": null,
+            "ChildTask": {
+              "ObjectName": "BTTask_FaceTarget_C'BT_s2082_Dog_LV3:BTTask_FaceTarget_C_0'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.12"
+            },
+            "Decorators": [],
+            "DecoratorOps": []
+          }
+        ],
+        "TreeAsset": {
+          "ObjectName": "BehaviorTree'BT_s2082_Dog_LV3'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.0"
+        },
+        "ParentNode": {
+          "ObjectName": "BTComposite_Selector'BT_s2082_Dog_LV3:BTComposite_Selector_5'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.2"
+        }
+      }
+    },
+    {
+      "Type": "BTComposite_SimpleParallel",
+      "Name": "BTComposite_SimpleParallel_0",
+      "Outer": "BT_s2082_Dog_LV3",
+      "Class": "UScriptClass'BTComposite_SimpleParallel'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "Children": [
+          {
+            "ChildComposite": null,
+            "ChildTask": {
+              "ObjectName": "BTTask_MoveForward_C'BT_s2082_Dog_LV3:BTTask_MoveForward_C_2'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.17"
+            },
+            "Decorators": [],
+            "DecoratorOps": []
+          },
+          {
+            "ChildComposite": {
+              "ObjectName": "BTComposite_Selector'BT_s2082_Dog_LV3:BTComposite_Selector_5'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.2"
+            },
+            "ChildTask": null,
+            "Decorators": [],
+            "DecoratorOps": []
+          }
+        ],
+        "TreeAsset": {
+          "ObjectName": "BehaviorTree'BT_s2082_Dog_LV3'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.0"
+        },
+        "ParentNode": {
+          "ObjectName": "BTComposite_Selector'BT_s2082_Dog_LV3:BTComposite_Selector_2'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.1"
+        }
+      }
+    },
+    {
+      "Type": "BTDecorator_Blackboard",
+      "Name": "BTDecorator_Blackboard_6",
+      "Outer": "BT_s2082_Dog_LV3",
+      "Class": "UScriptClass'BTDecorator_Blackboard'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "CachedDescription": "HitWall is Is Set",
+        "BlackboardKey": {
+          "SelectedKeyName": "HitWall"
+        },
+        "TreeAsset": {
+          "ObjectName": "BehaviorTree'BT_s2082_Dog_LV3'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.0"
+        },
+        "ParentNode": {
+          "ObjectName": "BTComposite_Selector'BT_s2082_Dog_LV3:BTComposite_Selector_5'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.2"
+        }
+      }
+    },
+    {
+      "Type": "BTDecorator_IsInRange_C",
+      "Name": "BTDecorator_IsInRange_C_10",
+      "Outer": "BT_s2082_Dog_LV3",
+      "Class": "BlueprintGeneratedClass'/Game/_Zenith/Core/AI/Decorators/BTDecorator_IsInRange.BTDecorator_IsInRange_C'",
+      "Template": {
+        "ObjectName": "BTDecorator_IsInRange_C'Default__BTDecorator_IsInRange_C'",
+        "ObjectPath": "/Game/_Zenith/Core/AI/Decorators/BTDecorator_IsInRange.2"
+      },
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "Target": {
+          "SelectedKeyName": "SummonerActor"
+        },
+        "Range": 800.0,
+        "TreeAsset": {
+          "ObjectName": "BehaviorTree'BT_s2082_Dog_LV3'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.0"
+        },
+        "ParentNode": {
+          "ObjectName": "BTComposite_Selector'BT_s2082_Dog_LV3:BTComposite_Selector_5'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.2"
+        }
+      }
+    },
+    {
+      "Type": "BTDecorator_IsInRange_C",
+      "Name": "BTDecorator_IsInRange_C_13",
+      "Outer": "BT_s2082_Dog_LV3",
+      "Class": "BlueprintGeneratedClass'/Game/_Zenith/Core/AI/Decorators/BTDecorator_IsInRange.BTDecorator_IsInRange_C'",
+      "Template": {
+        "ObjectName": "BTDecorator_IsInRange_C'Default__BTDecorator_IsInRange_C'",
+        "ObjectPath": "/Game/_Zenith/Core/AI/Decorators/BTDecorator_IsInRange.2"
+      },
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "Target": {
+          "SelectedKeyName": "SummonerActor"
+        },
+        "Range": 100.0,
+        "bInverseCondition": true,
+        "TreeAsset": {
+          "ObjectName": "BehaviorTree'BT_s2082_Dog_LV3'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.0"
+        },
+        "ParentNode": {
+          "ObjectName": "BTComposite_Selector'BT_s2082_Dog_LV3:BTComposite_Selector_5'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.2"
+        }
+      }
+    },
+    {
+      "Type": "BTDecorator_IsInRange_C",
+      "Name": "BTDecorator_IsInRange_C_9",
+      "Outer": "BT_s2082_Dog_LV3",
+      "Class": "BlueprintGeneratedClass'/Game/_Zenith/Core/AI/Decorators/BTDecorator_IsInRange.BTDecorator_IsInRange_C'",
+      "Template": {
+        "ObjectName": "BTDecorator_IsInRange_C'Default__BTDecorator_IsInRange_C'",
+        "ObjectPath": "/Game/_Zenith/Core/AI/Decorators/BTDecorator_IsInRange.2"
+      },
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "Target": {
+          "SelectedKeyName": "ClosestEnemyPawn"
+        },
+        "Range": 350.0,
+        "TreeAsset": {
+          "ObjectName": "BehaviorTree'BT_s2082_Dog_LV3'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.0"
+        },
+        "ParentNode": {
+          "ObjectName": "BTComposite_Selector'BT_s2082_Dog_LV3:BTComposite_Selector_5'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.2"
+        }
+      }
+    },
+    {
+      "Type": "BTTask_ExecuteActionCustom_C",
+      "Name": "BTTask_ExecuteActionCustom_C_1",
+      "Outer": "BT_s2082_Dog_LV3",
+      "Class": "BlueprintGeneratedClass'/Game/_Zenith/Core/AI/Tasks/BTTask_ExecuteActionCustom.BTTask_ExecuteActionCustom_C'",
+      "Template": {
+        "ObjectName": "BTTask_ExecuteActionCustom_C'Default__BTTask_ExecuteActionCustom_C'",
+        "ObjectPath": "/Game/_Zenith/Core/AI/Tasks/BTTask_ExecuteActionCustom.2"
+      },
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "Action": {
+          "ObjectName": "BlueprintGeneratedClass'CA_s2082_LV3_AttackA_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/CommandActions/Spirits/s2082_Dog/CA_s2082_LV3_AttackA.0"
+        },
+        "bShowPropertyDetails": false,
+        "NodeName": "Attack LV3",
+        "TreeAsset": {
+          "ObjectName": "BehaviorTree'BT_s2082_Dog_LV3'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.0"
+        },
+        "ParentNode": {
+          "ObjectName": "BTComposite_Sequence'BT_s2082_Dog_LV3:BTComposite_Sequence_13'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.4"
+        }
+      }
+    },
+    {
+      "Type": "BTTask_FaceTarget_C",
+      "Name": "BTTask_FaceTarget_C_0",
+      "Outer": "BT_s2082_Dog_LV3",
+      "Class": "BlueprintGeneratedClass'/Game/_Zenith/Core/AI/Tasks/BTTask_FaceTarget.BTTask_FaceTarget_C'",
+      "Template": {
+        "ObjectName": "BTTask_FaceTarget_C'Default__BTTask_FaceTarget_C'",
+        "ObjectPath": "/Game/_Zenith/Core/AI/Tasks/BTTask_FaceTarget.3"
+      },
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "TargetKey": {
+          "SelectedKeyName": "SummonerActor"
+        },
+        "PlayTurnAnimation": true,
+        "TurnAnimation": "run_turn",
+        "TreeAsset": {
+          "ObjectName": "BehaviorTree'BT_s2082_Dog_LV3'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.0"
+        },
+        "ParentNode": {
+          "ObjectName": "BTComposite_Sequence'BT_s2082_Dog_LV3:BTComposite_Sequence_6'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.5"
+        }
+      }
+    },
+    {
+      "Type": "BTTask_FaceTarget_C",
+      "Name": "BTTask_FaceTarget_C_1",
+      "Outer": "BT_s2082_Dog_LV3",
+      "Class": "BlueprintGeneratedClass'/Game/_Zenith/Core/AI/Tasks/BTTask_FaceTarget.BTTask_FaceTarget_C'",
+      "Template": {
+        "ObjectName": "BTTask_FaceTarget_C'Default__BTTask_FaceTarget_C'",
+        "ObjectPath": "/Game/_Zenith/Core/AI/Tasks/BTTask_FaceTarget.3"
+      },
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "TargetKey": {
+          "SelectedKeyName": "ClosestEnemyPawn"
+        },
+        "PlayTurnAnimation": true,
+        "TurnAnimation": "run_turn",
+        "TreeAsset": {
+          "ObjectName": "BehaviorTree'BT_s2082_Dog_LV3'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.0"
+        },
+        "ParentNode": {
+          "ObjectName": "BTComposite_Sequence'BT_s2082_Dog_LV3:BTComposite_Sequence_13'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.4"
+        }
+      }
+    },
+    {
+      "Type": "BTTask_FaceToggle_C",
+      "Name": "BTTask_FaceToggle_C_3",
+      "Outer": "BT_s2082_Dog_LV3",
+      "Class": "BlueprintGeneratedClass'/Game/_Zenith/Core/AI/Tasks/BTTask_FaceToggle.BTTask_FaceToggle_C'",
+      "Template": {
+        "ObjectName": "BTTask_FaceToggle_C'Default__BTTask_FaceToggle_C'",
+        "ObjectPath": "/Game/_Zenith/Core/AI/Tasks/BTTask_FaceToggle.3"
+      },
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "PlayTurnAnimation": true,
+        "TurnAnimation": "run_turn",
+        "TreeAsset": {
+          "ObjectName": "BehaviorTree'BT_s2082_Dog_LV3'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.0"
+        },
+        "ParentNode": {
+          "ObjectName": "BTComposite_Sequence'BT_s2082_Dog_LV3:BTComposite_Sequence_12'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.3"
+        }
+      }
+    },
+    {
+      "Type": "BTTask_FinishWithResult",
+      "Name": "BTTask_FinishWithResult_4",
+      "Outer": "BT_s2082_Dog_LV3",
+      "Class": "UScriptClass'BTTask_FinishWithResult'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "TreeAsset": {
+          "ObjectName": "BehaviorTree'BT_s2082_Dog_LV3'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.0"
+        },
+        "ParentNode": {
+          "ObjectName": "BTComposite_Sequence'BT_s2082_Dog_LV3:BTComposite_Sequence_12'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.3"
+        }
+      }
+    },
+    {
+      "Type": "BTTask_FinishWithResult",
+      "Name": "BTTask_FinishWithResult_5",
+      "Outer": "BT_s2082_Dog_LV3",
+      "Class": "UScriptClass'BTTask_FinishWithResult'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "TreeAsset": {
+          "ObjectName": "BehaviorTree'BT_s2082_Dog_LV3'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.0"
+        },
+        "ParentNode": {
+          "ObjectName": "BTComposite_Sequence'BT_s2082_Dog_LV3:BTComposite_Sequence_12'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.3"
+        }
+      }
+    },
+    {
+      "Type": "BTTask_MoveForward_C",
+      "Name": "BTTask_MoveForward_C_2",
+      "Outer": "BT_s2082_Dog_LV3",
+      "Class": "BlueprintGeneratedClass'/Game/_Zenith/Core/AI/Tasks/BTTask_MoveForward.BTTask_MoveForward_C'",
+      "Template": {
+        "ObjectName": "BTTask_MoveForward_C'Default__BTTask_MoveForward_C'",
+        "ObjectPath": "/Game/_Zenith/Core/AI/Tasks/BTTask_MoveForward.4"
+      },
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "TreeAsset": {
+          "ObjectName": "BehaviorTree'BT_s2082_Dog_LV3'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.0"
+        },
+        "ParentNode": {
+          "ObjectName": "BTComposite_SimpleParallel'BT_s2082_Dog_LV3:BTComposite_SimpleParallel_0'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.6"
+        }
+      }
+    },
+    {
+      "Type": "FindClosestEnemy",
+      "Name": "FindClosestEnemy_0",
+      "Outer": "BT_s2082_Dog_LV3",
+      "Class": "UScriptClass'FindClosestEnemy'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "KeyResult": {
+          "SelectedKeyName": "ClosestEnemyPawn"
+        },
+        "MinDistance": 100.0,
+        "MaxDistance": 700.0,
+        "bCheckFront": true,
+        "bCheckLineOfSight": true,
+        "bCallTickOnSearchStart": true,
+        "TreeAsset": {
+          "ObjectName": "BehaviorTree'BT_s2082_Dog_LV3'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.0"
+        },
+        "ParentNode": {
+          "ObjectName": "BTComposite_Selector'BT_s2082_Dog_LV3:BTComposite_Selector_2'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.1"
+        }
+      }
+    },
+    {
+      "Type": "SetBlackboardBoolValue",
+      "Name": "SetBlackboardBoolValue_1",
+      "Outer": "BT_s2082_Dog_LV3",
+      "Class": "UScriptClass'SetBlackboardBoolValue'",
+      "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+      "Properties": {
+        "KeyToChange": {
+          "SelectedKeyName": "HitWall"
+        },
+        "TreeAsset": {
+          "ObjectName": "BehaviorTree'BT_s2082_Dog_LV3'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.0"
+        },
+        "ParentNode": {
+          "ObjectName": "BTComposite_Sequence'BT_s2082_Dog_LV3:BTComposite_Sequence_12'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/AI/BT_s2082_Dog_LV3.3"
+        }
+      }
+    }
+  ]
+}

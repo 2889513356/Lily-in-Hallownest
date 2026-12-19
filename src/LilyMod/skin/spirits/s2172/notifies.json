@@ -1,0 +1,467 @@
+{
+  "attack_A": [
+    {
+      "time": 0.1656051,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_ComSmoke'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_ComSmoke.17"
+        }
+      }
+    },
+    {
+      "time": 0.2822808,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2172_A'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2172_A.85"
+        },
+        "LocationOffset": {
+          "X": 20.0,
+          "Y": 0.0,
+          "Z": 150.0
+        },
+        "Scale": {
+          "X": 1.2,
+          "Y": 1.0,
+          "Z": 1.7
+        }
+      }
+    },
+    {
+      "time": 0.2871863,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5011-attackB-swing'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5011/e5011-attackB-swing.0"
+        }
+      }
+    }
+  ],
+  "idle": [],
+  "attack_B": [
+    {
+      "time": 0.24713582,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5011-attackB-swing'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5011/e5011-attackB-swing.0"
+        }
+      }
+    },
+    {
+      "time": 0.26789325,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2172_A'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2172_A.85"
+        },
+        "LocationOffset": {
+          "X": 10.0,
+          "Y": 0.0,
+          "Z": 145.0
+        },
+        "Scale": {
+          "X": 1.2,
+          "Y": 1.0,
+          "Z": 0.9
+        },
+        "bAttachToBone": true
+      }
+    }
+  ],
+  "rest": [],
+  "attack_A_Lv2": [
+    {
+      "time": 0.165605,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_ComSmoke'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_ComSmoke.17"
+        }
+      }
+    },
+    {
+      "time": 0.1702304,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_E5081_C_03'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_E5081_C_03.30"
+        },
+        "LocationOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": -70.0
+        }
+      }
+    },
+    {
+      "time": 0.23379746,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5011-backstep-jump'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5011/e5011-backstep-jump.0"
+        }
+      }
+    },
+    {
+      "time": 0.2671971,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5011-attackB-swing'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5011/e5011-attackB-swing.0"
+        }
+      }
+    },
+    {
+      "time": 0.282281,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2172_A'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2172_A.85"
+        },
+        "LocationOffset": {
+          "X": 20.0,
+          "Y": 0.0,
+          "Z": 150.0
+        },
+        "Scale": {
+          "X": 1.2,
+          "Y": 1.0,
+          "Z": 1.7
+        }
+      }
+    },
+    {
+      "time": 0.36200896,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_E2220_B'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_E2220_B.104"
+        },
+        "LocationOffset": {
+          "X": -50.0,
+          "Y": 0.0,
+          "Z": -60.0
+        },
+        "RotationOffset": {
+          "Pitch": 200.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": 0.6,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "Bone": "ESpineBone::HandLeft",
+        "bAttachToBone": true,
+        "bFollowBoneRotation": true
+      }
+    }
+  ],
+  "attack_A_Lv3": [
+    {
+      "time": 0.1675312,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_ComSmoke'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_ComSmoke.17"
+        }
+      }
+    },
+    {
+      "time": 0.16858487,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_E5081_C_03'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_E5081_C_03.30"
+        },
+        "LocationOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": -70.0
+        }
+      }
+    },
+    {
+      "time": 0.23285784,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5011-backstep-jump'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5011/e5011-backstep-jump.0"
+        }
+      }
+    },
+    {
+      "time": 0.26973578,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5011-attackB-swing'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5011/e5011-attackB-swing.0"
+        }
+      }
+    },
+    {
+      "time": 0.28027233,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2172_A'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2172_A.85"
+        },
+        "LocationOffset": {
+          "X": 20.0,
+          "Y": 0.0,
+          "Z": 150.0
+        },
+        "Scale": {
+          "X": 1.2,
+          "Y": 1.0,
+          "Z": 1.7
+        }
+      }
+    },
+    {
+      "time": 0.3687794,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_E2220_B'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_E2220_B.104"
+        },
+        "LocationOffset": {
+          "X": -50.0,
+          "Y": 0.0,
+          "Z": -60.0
+        },
+        "RotationOffset": {
+          "Pitch": 200.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": 0.6,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "Bone": "ESpineBone::HandLeft",
+        "bAttachToBone": true,
+        "bFollowBoneRotation": true
+      }
+    }
+  ],
+  "attack_B_Lv2": [
+    {
+      "time": 0.16710974,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_E5081_C_03'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_E5081_C_03.30"
+        },
+        "LocationOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": -70.0
+        }
+      }
+    },
+    {
+      "time": 0.17076242,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_ComSmoke'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_ComSmoke.17"
+        }
+      }
+    },
+    {
+      "time": 0.23468417,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5011-backstep-jump'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5011/e5011-backstep-jump.0"
+        }
+      }
+    },
+    {
+      "time": 0.26664504,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5011-attackB-swing'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5011/e5011-attackB-swing.0"
+        }
+      }
+    },
+    {
+      "time": 0.28125575,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2172_A'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2172_A.85"
+        },
+        "LocationOffset": {
+          "X": 10.0,
+          "Y": 0.0,
+          "Z": 145.0
+        },
+        "Scale": {
+          "X": 1.2,
+          "Y": 1.0,
+          "Z": 0.9
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.3652672,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_E2220_B'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_E2220_B.104"
+        },
+        "LocationOffset": {
+          "X": -50.0,
+          "Y": 0.0,
+          "Z": -60.0
+        },
+        "RotationOffset": {
+          "Pitch": 200.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": 0.6,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "Bone": "ESpineBone::HandLeft",
+        "bAttachToBone": true,
+        "bFollowBoneRotation": true
+      }
+    }
+  ],
+  "attack_B_Lv3": [
+    {
+      "time": 0.16528341,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_E5081_C_03'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_E5081_C_03.30"
+        },
+        "LocationOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": -70.0
+        }
+      }
+    },
+    {
+      "time": 0.16893607,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_ComSmoke'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_ComSmoke.17"
+        }
+      }
+    },
+    {
+      "time": 0.23377101,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5011-backstep-jump'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5011/e5011-backstep-jump.0"
+        }
+      }
+    },
+    {
+      "time": 0.26481873,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5011-attackB-swing'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5011/e5011-attackB-swing.0"
+        }
+      }
+    },
+    {
+      "time": 0.2849084,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2172_A'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2172_A.85"
+        },
+        "LocationOffset": {
+          "X": 10.0,
+          "Y": 0.0,
+          "Z": 145.0
+        },
+        "Scale": {
+          "X": 1.2,
+          "Y": 1.0,
+          "Z": 0.9
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.36891988,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_E2220_B'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_E2220_B.104"
+        },
+        "LocationOffset": {
+          "X": -50.0,
+          "Y": 0.0,
+          "Z": -60.0
+        },
+        "RotationOffset": {
+          "Pitch": 200.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": 0.6,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "Bone": "ESpineBone::HandLeft",
+        "bAttachToBone": true,
+        "bFollowBoneRotation": true
+      }
+    }
+  ]
+}

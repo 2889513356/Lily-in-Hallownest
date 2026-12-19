@@ -1,0 +1,135 @@
+{
+  "attack": {
+    "Animations": [
+      {
+        "AnimationName": "attack_A_Lv3",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": true,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "AbilityTimeline": {
+      "Entries": [
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2232_Bless_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2232_Dragon/AbilityHitbox_s2232_Bless.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.35
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 100.0,
+                "Y": 0.0,
+                "Z": -150.0
+              },
+              "Scale3D": {
+                "X": 11.0,
+                "Y": 1.0,
+                "Z": 4.5
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": true
+          },
+          "From": 0.35,
+          "To": 5.35,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        }
+      ]
+    }
+  },
+  "summon": {
+    "SpiritClass": {
+      "ObjectName": "BlueprintGeneratedClass'BP_s2232_Dragon_C'",
+      "ObjectPath": "/Game/_Zenith/Characters/s2232_Dragon/BP_s2232_Dragon.0"
+    },
+    "SpiritCommandList": {
+      "AvailableCommands": [
+        {
+          "Conditions": [],
+          "CommandActionClasses": [
+            {
+              "ObjectName": "BlueprintGeneratedClass'CA_s2232_LV3_Attack_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/CommandActions/Spirits/s2232_Dragon/CA_s2232_LV3_Attack.0"
+            }
+          ]
+        }
+      ]
+    },
+    "SettingsSummon": {
+      "LocationOffset": {
+        "X": -50.0,
+        "Y": 0.0,
+        "Z": 25.0
+      }
+    },
+    "SettingsSummonCastLimit": {
+      "CastLimitType": "ECommandSummonLimitType::CastCount",
+      "MaxCastCount": 10
+    },
+    "RecastTime": 6.5
+  },
+  "ability": {
+    "RetriggerContactAfter": 0.7,
+    "SkipCollisionIfTargetHasAnyStates": [],
+    "RootSceneComponent": {
+      "ObjectName": "SceneComponent'Default__AbilityHitbox_s2232_Bless_C:Root'",
+      "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2232_Dragon/AbilityHitbox_s2232_Bless.14"
+    },
+    "bCanBeJustGuarded": false,
+    "RootComponent": {
+      "ObjectName": "SceneComponent'Default__AbilityHitbox_s2232_Bless_C:Root'",
+      "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2232_Dragon/AbilityHitbox_s2232_Bless.14"
+    }
+  },
+  "inherited": {
+    "UberGraphFrame": {},
+    "RootSceneComponent": {
+      "ObjectName": "SceneComponent'Default__AbilityHitbox_DelayedHitbox_C:Root'",
+      "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/AbilityHitbox_DelayedHitbox.8"
+    },
+    "MaxExecutionTime": 5.0,
+    "bEnableCollisionOnActivate": false,
+    "RootComponent": {
+      "ObjectName": "SceneComponent'Default__AbilityHitbox_DelayedHitbox_C:Root'",
+      "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/AbilityHitbox_DelayedHitbox.8"
+    }
+  }
+}

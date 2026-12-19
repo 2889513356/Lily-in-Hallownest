@@ -1,0 +1,1375 @@
+{
+  "schemaVersion": 1,
+  "materials": [
+    {
+      "key": "MI_CampSmoke_A",
+      "parent": "M_ColorMask",
+      "mode": 0,
+      "blend": "BLEND_Translucent",
+      "twoSided": true,
+      "baseColor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "outlineColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "edgeColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "depthFade": 10.0,
+      "emissiveStrength": 1,
+      "density": 2,
+      "radial": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "radialNoise": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radialNoiseScale": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "mask": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "mainTexture": "T_CampSmokeW_G",
+      "source": "shader-raw/mi_campsmoke_a.json",
+      "basePropertyEvidence": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "provenance": "MI_CampSmoke_A explicit override"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "provenance": "MI_CampSmoke_A explicit override"
+        },
+        "TwoSided": {
+          "value": true,
+          "provenance": "MI_CampSmoke_A explicit override"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "provenance": "not overridden; parent omits this property, engine CDO default not recovered here"
+        }
+      }
+    },
+    {
+      "key": "MI_Charge05",
+      "parent": "M_Radial",
+      "mode": 4,
+      "blend": "BLEND_Translucent",
+      "twoSided": true,
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "outlineColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "edgeColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "depthFade": 10,
+      "emissiveStrength": 1,
+      "density": 2,
+      "radial": [
+        2.0,
+        -1.0,
+        1.0,
+        2.0
+      ],
+      "radialNoise": [
+        0.0,
+        0.0,
+        0.0,
+        0
+      ],
+      "radialNoiseScale": [
+        5.0,
+        1.0,
+        0,
+        0
+      ],
+      "mask": [
+        1.0,
+        1.0,
+        5.0,
+        1.5
+      ],
+      "mainTexture": "T_P01AttackU_G",
+      "noiseTexture": "T_Aura01",
+      "source": "shader-raw/mi_charge05.json",
+      "basePropertyEvidence": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "provenance": "M_Radial inherited serialized value"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "provenance": "M_Radial inherited serialized value"
+        },
+        "TwoSided": {
+          "value": true,
+          "provenance": "MI_Charge05 explicit override"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "provenance": "not overridden; parent omits this property, engine CDO default not recovered here"
+        }
+      }
+    },
+    {
+      "key": "MI_Hahen102",
+      "parent": "M_ColorMask",
+      "mode": 0,
+      "blend": "BLEND_Translucent",
+      "twoSided": false,
+      "baseColor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "outlineColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "edgeColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "depthFade": 10.0,
+      "emissiveStrength": 1,
+      "density": 2,
+      "radial": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "radialNoise": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radialNoiseScale": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "mask": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "mainTexture": "T_Hahen_G",
+      "source": "shader-raw/mi_hahen102.json",
+      "basePropertyEvidence": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "provenance": "M_ColorMask inherited serialized value"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "provenance": "M_ColorMask inherited serialized value"
+        },
+        "TwoSided": {
+          "value": null,
+          "provenance": "not overridden; parent omits this property, engine CDO default not recovered here"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "provenance": "not overridden; parent omits this property, engine CDO default not recovered here"
+        }
+      }
+    },
+    {
+      "key": "MI_Hane100",
+      "parent": "M_RGBA_Suv1",
+      "mode": 2,
+      "blend": "BLEND_Translucent",
+      "twoSided": true,
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "outlineColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "edgeColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "depthFade": 10,
+      "emissiveStrength": 1,
+      "density": 2,
+      "radial": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "radialNoise": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radialNoiseScale": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "mask": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "mainTexture": "T_Hane_A2",
+      "source": "shader-raw/mi_hane100.json",
+      "basePropertyEvidence": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "provenance": "MI_Hane100 explicit override"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "provenance": "M_RGBA_Suv1 inherited serialized value"
+        },
+        "TwoSided": {
+          "value": true,
+          "provenance": "MI_Hane100 explicit override"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "provenance": "not overridden; parent omits this property, engine CDO default not recovered here"
+        }
+      }
+    },
+    {
+      "key": "MI_Kegare01",
+      "parent": "M_ColorMask",
+      "mode": 0,
+      "blend": "BLEND_Translucent",
+      "twoSided": true,
+      "baseColor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "outlineColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "edgeColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "depthFade": 10.0,
+      "emissiveStrength": 1,
+      "density": 2,
+      "radial": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "radialNoise": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radialNoiseScale": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "mask": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "mainTexture": "T_Kegare01",
+      "source": "shader-raw/mi_kegare01.json",
+      "basePropertyEvidence": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "provenance": "MI_Kegare01 explicit override"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "provenance": "MI_Kegare01 explicit override"
+        },
+        "TwoSided": {
+          "value": true,
+          "provenance": "MI_Kegare01 explicit override"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "provenance": "not overridden; parent omits this property, engine CDO default not recovered here"
+        }
+      }
+    },
+    {
+      "key": "MI_OutlineColor02",
+      "parent": "M_OutlineParticleColor",
+      "mode": 3,
+      "blend": "BLEND_Translucent",
+      "twoSided": true,
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "outlineColor": [
+        0.674934,
+        0.023262,
+        1.0,
+        0.0
+      ],
+      "edgeColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "depthFade": 10,
+      "emissiveStrength": 1.0,
+      "density": 2,
+      "radial": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "radialNoise": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radialNoiseScale": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "mask": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "mainTexture": "T_BallSoft_G",
+      "source": "shader-raw/mi_outlinecolor02.json",
+      "basePropertyEvidence": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "provenance": "MI_OutlineColor02 explicit override"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "provenance": "MI_OutlineColor02 explicit override"
+        },
+        "TwoSided": {
+          "value": true,
+          "provenance": "MI_OutlineColor02 explicit override"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "provenance": "not overridden; parent omits this property, engine CDO default not recovered here"
+        }
+      }
+    },
+    {
+      "key": "MI_ProjectileLine01",
+      "parent": "M_AtkBase",
+      "mode": 1,
+      "blend": "BLEND_Translucent",
+      "twoSided": true,
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "outlineColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "edgeColor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "depthFade": 10.0,
+      "emissiveStrength": 1,
+      "density": 2,
+      "radial": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "radialNoise": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radialNoiseScale": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "mask": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "mainTexture": "T_ProjectileLine01",
+      "dissolveTexture": "T_Dissolve01",
+      "noiseTexture": "T_DummyRGBA8888",
+      "source": "shader-raw/mi_projectileline01.json",
+      "basePropertyEvidence": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "provenance": "MI_ProjectileLine01 explicit override"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "provenance": "MI_ProjectileLine01 explicit override"
+        },
+        "TwoSided": {
+          "value": true,
+          "provenance": "MI_ProjectileLine01 explicit override"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "provenance": "not overridden; parent omits this property, engine CDO default not recovered here"
+        }
+      }
+    },
+    {
+      "key": "MI_ProjectileLine02",
+      "parent": "M_AtkBase",
+      "mode": 1,
+      "blend": "BLEND_Translucent",
+      "twoSided": true,
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "outlineColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "edgeColor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "depthFade": 10.0,
+      "emissiveStrength": 1,
+      "density": 2,
+      "radial": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "radialNoise": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radialNoiseScale": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "mask": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "mainTexture": "T_ProjectileLine01",
+      "dissolveTexture": "T_Dissolve02",
+      "noiseTexture": "T_DummyRGBA8888",
+      "source": "shader-raw/mi_projectileline02.json",
+      "basePropertyEvidence": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "provenance": "MI_ProjectileLine02 explicit override"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "provenance": "MI_ProjectileLine02 explicit override"
+        },
+        "TwoSided": {
+          "value": true,
+          "provenance": "MI_ProjectileLine02 explicit override"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "provenance": "not overridden; parent omits this property, engine CDO default not recovered here"
+        }
+      }
+    },
+    {
+      "key": "MI_Ring",
+      "parent": "M_ColorMask",
+      "mode": 0,
+      "blend": "BLEND_Additive",
+      "twoSided": true,
+      "baseColor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "outlineColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "edgeColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "depthFade": 10.0,
+      "emissiveStrength": 1,
+      "density": 2,
+      "radial": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "radialNoise": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radialNoiseScale": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "mask": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "mainTexture": "T_Ring",
+      "source": "shader-raw/mi_ring.json",
+      "basePropertyEvidence": {
+        "BlendMode": {
+          "value": "BLEND_Additive",
+          "provenance": "MI_Ring explicit override"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "provenance": "MI_Ring explicit override"
+        },
+        "TwoSided": {
+          "value": true,
+          "provenance": "MI_Ring explicit override"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "provenance": "not overridden; parent omits this property, engine CDO default not recovered here"
+        }
+      }
+    },
+    {
+      "key": "MI_BallHard",
+      "parent": "M_ProcedureBallSoft",
+      "mode": 5,
+      "blend": "BLEND_Translucent",
+      "twoSided": false,
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "outlineColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "edgeColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "depthFade": 10.0,
+      "emissiveStrength": 1,
+      "density": 16.0,
+      "radial": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "radialNoise": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radialNoiseScale": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "mask": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "source": "liquid-raw/mi_ballhard.json",
+      "basePropertyEvidence": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "provenance": "MI_BallHard explicit override"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "provenance": "M_ProcedureBallSoft inherited serialized value"
+        },
+        "TwoSided": {
+          "value": null,
+          "provenance": "not overridden; parent omits this property, engine CDO default not recovered here"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "provenance": "not overridden; parent omits this property, engine CDO default not recovered here"
+        }
+      }
+    },
+    {
+      "key": "MI_Liquid",
+      "parent": "M_Grayscale_Suv1",
+      "mode": 6,
+      "blend": "BLEND_Translucent",
+      "twoSided": false,
+      "baseColor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "outlineColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "edgeColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "depthFade": 10.0,
+      "emissiveStrength": 1,
+      "density": 2,
+      "radial": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "radialNoise": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "radialNoiseScale": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "mask": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "mainTexture": "T_Liquid",
+      "source": "liquid-raw/mi_liquid.json",
+      "basePropertyEvidence": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "provenance": "MI_Liquid explicit override"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "provenance": "MI_Liquid explicit override"
+        },
+        "TwoSided": {
+          "value": null,
+          "provenance": "not overridden; parent omits this property, engine CDO default not recovered here"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "provenance": "not overridden; parent omits this property, engine CDO default not recovered here"
+        }
+      }
+    }
+  ],
+  "textures": [
+    {
+      "key": "T_Aura01",
+      "file": "textures/T_Aura01.bin",
+      "format": "PF_BC5",
+      "width": 128,
+      "height": 128,
+      "mipCount": 1,
+      "sRGB": false,
+      "sha256": "184BD4C72AE152C6FDA22AFDEF63355AA0966D9A65F859B1BC76B022137B4E35",
+      "filter": "Bilinear",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat",
+      "mips": [
+        {
+          "index": 0,
+          "width": 128,
+          "height": 128,
+          "offset": 0,
+          "length": 16384
+        }
+      ],
+      "source": "shader-raw/t_aura01.json",
+      "originalSerializedProperties": {
+        "ImportedSize": {
+          "X": 128,
+          "Y": 128
+        },
+        "LightingGuid": "28A3409A-49F0F341-D8EC97BB-152D034C",
+        "CompressionSettings": "TC_Normalmap",
+        "LODGroup": "TEXTUREGROUP_Effects",
+        "SRGB": false
+      },
+      "samplingEvidence": "SRGB: asset explicit; omitted Filter resolves to native TF_Default=3. Originalpak BaseDeviceProfiles.ini:117 Effects MinMagFilter=linear, MipFilter=point; no project Effects override. Omitted AddressX/Y native CDO zero and constructors preserve TA_Wrap=0.",
+      "samplingAssumptions": "Effective runtime sampler overrides have not been captured; requested anisotropy1 preserves the linear min-mag Effects group.",
+      "anisoLevel": 1
+    },
+    {
+      "key": "T_BallSoft_G",
+      "file": "textures/T_BallSoft_G.bin",
+      "format": "PF_G8",
+      "width": 64,
+      "height": 64,
+      "mipCount": 1,
+      "sRGB": false,
+      "sha256": "FD9B61EE6D364D09DB49189ADC1EAEDBEDE976E602706201EBA44B2F43308FBB",
+      "filter": "Bilinear",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat",
+      "mips": [
+        {
+          "index": 0,
+          "width": 64,
+          "height": 64,
+          "offset": 0,
+          "length": 4096
+        }
+      ],
+      "source": "shader-raw/t_ballsoft_g.json",
+      "originalSerializedProperties": {
+        "ImportedSize": {
+          "X": 64,
+          "Y": 64
+        },
+        "LightingGuid": "05BEE6DC-4CE396B4-995180A0-DD410B9D",
+        "CompressionSettings": "TC_Grayscale",
+        "SRGB": false
+      },
+      "samplingEvidence": "SRGB: asset explicit; omitted Filter resolves to native TF_Default=3. Omitted AddressX/Y native CDO zero and constructors preserve TA_Wrap=0. Omitted LODGroup native CDO zero resolves World; original Windows DeviceProfiles uses aniso min-mag/point mip. Local saved sg.TextureQuality=3 maps to MaxAnisotropy=8.",
+      "samplingAssumptions": "Requested anisotropy8 derives from the local saved source quality setting and original scalability config, not a captured runtime sampler. Host global anisotropicFiltering may override this request.",
+      "anisoLevel": 8
+    },
+    {
+      "key": "T_CampSmokeW_G",
+      "file": "textures/T_CampSmokeW_G.bin",
+      "format": "PF_G8",
+      "width": 256,
+      "height": 256,
+      "mipCount": 1,
+      "sRGB": false,
+      "sha256": "F337FF4BF3FD650EA3AC35705D72743D845E3B8E013CAC5700F1506461484F96",
+      "filter": "Bilinear",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat",
+      "mips": [
+        {
+          "index": 0,
+          "width": 256,
+          "height": 256,
+          "offset": 0,
+          "length": 65536
+        }
+      ],
+      "source": "shader-raw/t_campsmokew_g.json",
+      "originalSerializedProperties": {
+        "ImportedSize": {
+          "X": 256,
+          "Y": 256
+        },
+        "LightingGuid": "AAADA295-46F2E28F-5A456695-DB9ECE89",
+        "CompressionSettings": "TC_Grayscale",
+        "SRGB": false
+      },
+      "samplingEvidence": "SRGB: asset explicit; omitted Filter resolves to native TF_Default=3. Omitted AddressX/Y native CDO zero and constructors preserve TA_Wrap=0. Omitted LODGroup native CDO zero resolves World; original Windows DeviceProfiles uses aniso min-mag/point mip. Local saved sg.TextureQuality=3 maps to MaxAnisotropy=8.",
+      "samplingAssumptions": "Requested anisotropy8 derives from the local saved source quality setting and original scalability config, not a captured runtime sampler. Host global anisotropicFiltering may override this request.",
+      "anisoLevel": 8
+    },
+    {
+      "key": "T_Dissolve01",
+      "file": "textures/T_Dissolve01.bin",
+      "format": "PF_G8",
+      "width": 64,
+      "height": 64,
+      "mipCount": 1,
+      "sRGB": false,
+      "sha256": "641D6C28797642C31FE4F2566D84A253CEC4FAFE43309E391A870D31979FF747",
+      "filter": "Bilinear",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat",
+      "mips": [
+        {
+          "index": 0,
+          "width": 64,
+          "height": 64,
+          "offset": 0,
+          "length": 4096
+        }
+      ],
+      "source": "shader-raw/t_dissolve01.json",
+      "originalSerializedProperties": {
+        "ImportedSize": {
+          "X": 64,
+          "Y": 64
+        },
+        "LightingGuid": "BA689D47-4A847EE6-5EE880A4-1D382BBF",
+        "CompressionSettings": "TC_Grayscale",
+        "LODGroup": "TEXTUREGROUP_Effects",
+        "SRGB": false
+      },
+      "samplingEvidence": "SRGB: asset explicit; omitted Filter resolves to native TF_Default=3. Originalpak BaseDeviceProfiles.ini:117 Effects MinMagFilter=linear, MipFilter=point; no project Effects override. Omitted AddressX/Y native CDO zero and constructors preserve TA_Wrap=0.",
+      "samplingAssumptions": "Effective runtime sampler overrides have not been captured; requested anisotropy1 preserves the linear min-mag Effects group.",
+      "anisoLevel": 1
+    },
+    {
+      "key": "T_Dissolve02",
+      "file": "textures/T_Dissolve02.bin",
+      "format": "PF_G8",
+      "width": 64,
+      "height": 64,
+      "mipCount": 1,
+      "sRGB": false,
+      "sha256": "76F741860D78DB3D0648436E61F58C8E84EE19E03983E47C744A5D5E4319A8F6",
+      "filter": "Bilinear",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat",
+      "mips": [
+        {
+          "index": 0,
+          "width": 64,
+          "height": 64,
+          "offset": 0,
+          "length": 4096
+        }
+      ],
+      "source": "shader-raw/t_dissolve02.json",
+      "originalSerializedProperties": {
+        "ImportedSize": {
+          "X": 64,
+          "Y": 64
+        },
+        "LightingGuid": "5CE1DF09-4D4DD979-A6D31587-61168AB5",
+        "CompressionSettings": "TC_Grayscale",
+        "LODGroup": "TEXTUREGROUP_Effects",
+        "SRGB": false
+      },
+      "samplingEvidence": "SRGB: asset explicit; omitted Filter resolves to native TF_Default=3. Originalpak BaseDeviceProfiles.ini:117 Effects MinMagFilter=linear, MipFilter=point; no project Effects override. Omitted AddressX/Y native CDO zero and constructors preserve TA_Wrap=0.",
+      "samplingAssumptions": "Effective runtime sampler overrides have not been captured; requested anisotropy1 preserves the linear min-mag Effects group.",
+      "anisoLevel": 1
+    },
+    {
+      "key": "T_DummyRGBA8888",
+      "file": "textures/T_DummyRGBA8888.bin",
+      "format": "PF_DXT5",
+      "width": 4,
+      "height": 4,
+      "mipCount": 1,
+      "sRGB": true,
+      "sha256": "2C196E395BE31C581C1DE27927B4A371D5C6888F7959244B59784DBE23DBDA6C",
+      "filter": "Bilinear",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat",
+      "mips": [
+        {
+          "index": 0,
+          "width": 4,
+          "height": 4,
+          "offset": 0,
+          "length": 16
+        }
+      ],
+      "source": "shader-raw/t_dummyrgba8888.json",
+      "originalSerializedProperties": {
+        "ImportedSize": {
+          "X": 4,
+          "Y": 4
+        },
+        "LightingGuid": "BF3713B2-49E8B752-2AE631A6-1C700642"
+      },
+      "samplingEvidence": "SRGB: native ctor1428C668C/1428C6710 OR[obj+85],1; named SRGB setter142AE3710 same bit; omitted Filter resolves to native TF_Default=3. Omitted AddressX/Y native CDO zero and constructors preserve TA_Wrap=0. Omitted LODGroup native CDO zero resolves World; original Windows DeviceProfiles uses aniso min-mag/point mip. Local saved sg.TextureQuality=3 maps to MaxAnisotropy=8.",
+      "samplingAssumptions": "Requested anisotropy8 derives from the local saved source quality setting and original scalability config, not a captured runtime sampler. Host global anisotropicFiltering may override this request.",
+      "anisoLevel": 8
+    },
+    {
+      "key": "T_Hahen_G",
+      "file": "textures/T_Hahen_G.bin",
+      "format": "PF_G8",
+      "width": 128,
+      "height": 128,
+      "mipCount": 8,
+      "sRGB": false,
+      "sha256": "068E4B4CF7B87D8C5B4B2E439EA3F7D51F32786B2C4E13E7CD35151C43ADF672",
+      "filter": "Bilinear",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat",
+      "mips": [
+        {
+          "index": 0,
+          "width": 128,
+          "height": 128,
+          "offset": 0,
+          "length": 16384
+        },
+        {
+          "index": 1,
+          "width": 64,
+          "height": 64,
+          "offset": 16384,
+          "length": 4096
+        },
+        {
+          "index": 2,
+          "width": 32,
+          "height": 32,
+          "offset": 20480,
+          "length": 1024
+        },
+        {
+          "index": 3,
+          "width": 16,
+          "height": 16,
+          "offset": 21504,
+          "length": 256
+        },
+        {
+          "index": 4,
+          "width": 8,
+          "height": 8,
+          "offset": 21760,
+          "length": 64
+        },
+        {
+          "index": 5,
+          "width": 4,
+          "height": 4,
+          "offset": 21824,
+          "length": 16
+        },
+        {
+          "index": 6,
+          "width": 2,
+          "height": 2,
+          "offset": 21840,
+          "length": 4
+        },
+        {
+          "index": 7,
+          "width": 1,
+          "height": 1,
+          "offset": 21844,
+          "length": 1
+        }
+      ],
+      "source": "shader-raw/t_hahen_g.json",
+      "originalSerializedProperties": {
+        "ImportedSize": {
+          "X": 128,
+          "Y": 128
+        },
+        "LightingGuid": "3EEFE4B5-4C24F2A6-5F9C1EA1-8C47FDD2",
+        "CompressionSettings": "TC_Grayscale",
+        "LODGroup": "TEXTUREGROUP_Effects",
+        "SRGB": false
+      },
+      "samplingEvidence": "SRGB: asset explicit; omitted Filter resolves to native TF_Default=3. Originalpak BaseDeviceProfiles.ini:117 Effects MinMagFilter=linear, MipFilter=point; no project Effects override. Omitted AddressX/Y native CDO zero and constructors preserve TA_Wrap=0.",
+      "samplingAssumptions": "Effective runtime sampler overrides have not been captured; requested anisotropy1 preserves the linear min-mag Effects group.",
+      "anisoLevel": 1
+    },
+    {
+      "key": "T_Hane_A2",
+      "file": "textures/T_Hane_A2.bin",
+      "format": "PF_DXT5",
+      "width": 256,
+      "height": 256,
+      "mipCount": 9,
+      "sRGB": true,
+      "sha256": "3F3C9876BB665FF9FF5436F8E4D33DDDC9C5FC3A799FB46EC3666BC9CF0874CB",
+      "filter": "Bilinear",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat",
+      "mips": [
+        {
+          "index": 0,
+          "width": 256,
+          "height": 256,
+          "offset": 0,
+          "length": 65536
+        },
+        {
+          "index": 1,
+          "width": 128,
+          "height": 128,
+          "offset": 65536,
+          "length": 16384
+        },
+        {
+          "index": 2,
+          "width": 64,
+          "height": 64,
+          "offset": 81920,
+          "length": 4096
+        },
+        {
+          "index": 3,
+          "width": 32,
+          "height": 32,
+          "offset": 86016,
+          "length": 1024
+        },
+        {
+          "index": 4,
+          "width": 16,
+          "height": 16,
+          "offset": 87040,
+          "length": 256
+        },
+        {
+          "index": 5,
+          "width": 8,
+          "height": 8,
+          "offset": 87296,
+          "length": 64
+        },
+        {
+          "index": 6,
+          "width": 4,
+          "height": 4,
+          "offset": 87360,
+          "length": 16
+        },
+        {
+          "index": 7,
+          "width": 4,
+          "height": 4,
+          "offset": 87376,
+          "length": 16
+        },
+        {
+          "index": 8,
+          "width": 4,
+          "height": 4,
+          "offset": 87392,
+          "length": 16
+        }
+      ],
+      "source": "shader-raw/t_hane_a2.json",
+      "originalSerializedProperties": {
+        "ImportedSize": {
+          "X": 256,
+          "Y": 256
+        },
+        "LightingGuid": "080C2511-4B3D1AF9-7A076B82-B812120D",
+        "LODGroup": "TEXTUREGROUP_Effects"
+      },
+      "samplingEvidence": "SRGB: native ctor1428C668C/1428C6710 OR[obj+85],1; named SRGB setter142AE3710 same bit; omitted Filter resolves to native TF_Default=3. Originalpak BaseDeviceProfiles.ini:117 Effects MinMagFilter=linear, MipFilter=point; no project Effects override. Omitted AddressX/Y native CDO zero and constructors preserve TA_Wrap=0.",
+      "samplingAssumptions": "Effective runtime sampler overrides have not been captured; requested anisotropy1 preserves the linear min-mag Effects group.",
+      "anisoLevel": 1
+    },
+    {
+      "key": "T_Kegare01",
+      "file": "textures/T_Kegare01.bin",
+      "format": "PF_G8",
+      "width": 256,
+      "height": 256,
+      "mipCount": 1,
+      "sRGB": false,
+      "sha256": "2431A8F914C55842FCC2251FA674643A393AB10856A85ADB1FE4D436DAD6CF9F",
+      "filter": "Bilinear",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat",
+      "mips": [
+        {
+          "index": 0,
+          "width": 256,
+          "height": 256,
+          "offset": 0,
+          "length": 65536
+        }
+      ],
+      "source": "shader-raw/t_kegare01.json",
+      "originalSerializedProperties": {
+        "ImportedSize": {
+          "X": 256,
+          "Y": 256
+        },
+        "LightingGuid": "EC193886-48EA2034-682105B4-D35369E4",
+        "CompressionSettings": "TC_Grayscale",
+        "LODGroup": "TEXTUREGROUP_Effects",
+        "SRGB": false
+      },
+      "samplingEvidence": "SRGB: asset explicit; omitted Filter resolves to native TF_Default=3. Originalpak BaseDeviceProfiles.ini:117 Effects MinMagFilter=linear, MipFilter=point; no project Effects override. Omitted AddressX/Y native CDO zero and constructors preserve TA_Wrap=0.",
+      "samplingAssumptions": "Effective runtime sampler overrides have not been captured; requested anisotropy1 preserves the linear min-mag Effects group.",
+      "anisoLevel": 1
+    },
+    {
+      "key": "T_Liquid",
+      "file": "textures/T_Liquid.bin",
+      "format": "PF_G8",
+      "width": 512,
+      "height": 512,
+      "mipCount": 1,
+      "sRGB": false,
+      "sha256": "BDBDA68181345CFA25D8C93039B8A5387B23B91FF137E2317E7F93806988EFA8",
+      "filter": "Bilinear",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat",
+      "mips": [
+        {
+          "index": 0,
+          "width": 512,
+          "height": 512,
+          "offset": 0,
+          "length": 262144
+        }
+      ],
+      "source": "liquid-raw/t_liquid.json",
+      "originalSerializedProperties": {
+        "ImportedSize": {
+          "X": 512,
+          "Y": 512
+        },
+        "LightingGuid": "9509FCC1-43A2325E-90DCC499-F1D08D2C",
+        "CompressionSettings": "TC_Grayscale",
+        "LODGroup": "TEXTUREGROUP_Effects",
+        "SRGB": false
+      },
+      "samplingEvidence": "SRGB: asset explicit; omitted Filter resolves to native TF_Default=3. Originalpak BaseDeviceProfiles.ini:117 Effects MinMagFilter=linear, MipFilter=point; no project Effects override. Omitted AddressX/Y native CDO zero and constructors preserve TA_Wrap=0.",
+      "samplingAssumptions": "Effective runtime sampler overrides have not been captured; requested anisotropy1 preserves the linear min-mag Effects group.",
+      "anisoLevel": 1
+    },
+    {
+      "key": "T_P01AttackU_G",
+      "file": "textures/T_P01AttackU_G.bin",
+      "format": "PF_G8",
+      "width": 512,
+      "height": 256,
+      "mipCount": 1,
+      "sRGB": false,
+      "sha256": "91C3EB06AC33A742B3ACF24B98B9DF018E1D30E61F883023481CFFCF89B1CE2C",
+      "filter": "Bilinear",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat",
+      "mips": [
+        {
+          "index": 0,
+          "width": 512,
+          "height": 256,
+          "offset": 0,
+          "length": 131072
+        }
+      ],
+      "source": "shader-raw/t_p01attacku_g.json",
+      "originalSerializedProperties": {
+        "ImportedSize": {
+          "X": 512,
+          "Y": 256
+        },
+        "LightingGuid": "99BBCC1E-44DC234C-2C56C58C-8B84914D",
+        "CompressionSettings": "TC_Grayscale",
+        "SRGB": false
+      },
+      "samplingEvidence": "SRGB: asset explicit; omitted Filter resolves to native TF_Default=3. Omitted AddressX/Y native CDO zero and constructors preserve TA_Wrap=0. Omitted LODGroup native CDO zero resolves World; original Windows DeviceProfiles uses aniso min-mag/point mip. Local saved sg.TextureQuality=3 maps to MaxAnisotropy=8.",
+      "samplingAssumptions": "Requested anisotropy8 derives from the local saved source quality setting and original scalability config, not a captured runtime sampler. Host global anisotropicFiltering may override this request.",
+      "anisoLevel": 8
+    },
+    {
+      "key": "T_ProjectileLine01",
+      "file": "textures/T_ProjectileLine01.bin",
+      "format": "PF_G8",
+      "width": 128,
+      "height": 128,
+      "mipCount": 1,
+      "sRGB": false,
+      "sha256": "C8CCC394190BD628709A02DAD6F12D39BFFC6C6CC31EA8571CF2506989885699",
+      "filter": "Bilinear",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat",
+      "mips": [
+        {
+          "index": 0,
+          "width": 128,
+          "height": 128,
+          "offset": 0,
+          "length": 16384
+        }
+      ],
+      "source": "shader-raw/t_projectileline01.json",
+      "originalSerializedProperties": {
+        "ImportedSize": {
+          "X": 128,
+          "Y": 128
+        },
+        "LightingGuid": "53CC35FF-4C02FDC6-DC564DA6-0395A337",
+        "CompressionSettings": "TC_Grayscale",
+        "LODGroup": "TEXTUREGROUP_Effects",
+        "SRGB": false
+      },
+      "samplingEvidence": "SRGB: asset explicit; omitted Filter resolves to native TF_Default=3. Originalpak BaseDeviceProfiles.ini:117 Effects MinMagFilter=linear, MipFilter=point; no project Effects override. Omitted AddressX/Y native CDO zero and constructors preserve TA_Wrap=0.",
+      "samplingAssumptions": "Effective runtime sampler overrides have not been captured; requested anisotropy1 preserves the linear min-mag Effects group.",
+      "anisoLevel": 1
+    },
+    {
+      "key": "T_Ring",
+      "file": "textures/T_Ring.bin",
+      "format": "PF_G8",
+      "width": 256,
+      "height": 256,
+      "mipCount": 1,
+      "sRGB": false,
+      "sha256": "0E86259EEE0ACEF24F4DF636423F85D251BADC5DFC289C9F96A7FC30D7160983",
+      "filter": "Bilinear",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat",
+      "mips": [
+        {
+          "index": 0,
+          "width": 256,
+          "height": 256,
+          "offset": 0,
+          "length": 65536
+        }
+      ],
+      "source": "shader-raw/t_ring.json",
+      "originalSerializedProperties": {
+        "ImportedSize": {
+          "X": 256,
+          "Y": 256
+        },
+        "LightingGuid": "A5FA27C2-4BE70182-C834A0A9-5F1EACA3",
+        "CompressionSettings": "TC_Grayscale",
+        "LODGroup": "TEXTUREGROUP_Effects",
+        "SRGB": false
+      },
+      "samplingEvidence": "SRGB: asset explicit; omitted Filter resolves to native TF_Default=3. Originalpak BaseDeviceProfiles.ini:117 Effects MinMagFilter=linear, MipFilter=point; no project Effects override. Omitted AddressX/Y native CDO zero and constructors preserve TA_Wrap=0.",
+      "samplingAssumptions": "Effective runtime sampler overrides have not been captured; requested anisotropy1 preserves the linear min-mag Effects group.",
+      "anisoLevel": 1
+    }
+  ],
+  "provenance": "Original cooked ShaderMap DXBC kernels; original resolved MI values; raw native texture blocks and every cooked mip.",
+  "scenePipelineLimits": [
+    "Non-editor SelectionColor assumed zero.",
+    "Original UE volumetric fog, preExposure and full scene tone mapping/bloom are not implemented by this material transport.",
+    "Host camera depthFade is enabled only if a usable depth texture has been verified.",
+    "Native texture sRGB/Wrap/LODGroup/TF_Default and originalpak group filters are recovered. World anisotropy8 is derived from local saved TextureQuality3; effective runtime source samplers and host global overrides remain uncaptured."
+  ]
+}

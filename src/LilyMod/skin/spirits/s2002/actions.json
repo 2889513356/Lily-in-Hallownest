@@ -1,0 +1,764 @@
+{
+  "guard": {
+    "OnJustGuardCommandList": [
+      {
+        "ObjectName": "BlueprintGeneratedClass'CA_s2002_CounterAttack_C'",
+        "ObjectPath": "/Game/_Zenith/Gameplay/CommandActions/Spirits/s2002_Knight/CA_s2002_CounterAttack.0"
+      }
+    ],
+    "CounterReadySoundEvent": {
+      "ObjectName": "FMODEvent's2002-counter-ready'",
+      "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2002/s2002-counter-ready.0"
+    },
+    "CounterSuccessSoundEvent": {
+      "ObjectName": "FMODEvent's2002-counter-success'",
+      "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2002/s2002-counter-success.0"
+    },
+    "MaxCounterTime": 0.5,
+    "Animations": [
+      {
+        "AnimationName": "guard",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": false,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "bCanWalkOffLedges": false,
+    "StateTimeline": {
+      "StateEntries": [
+        {
+          "State": {
+            "ObjectName": "Class'StateIgnoreGravity'",
+            "ObjectPath": "/Script/Zenith"
+          },
+          "From": 0.0,
+          "To": 0.0
+        }
+      ]
+    }
+  },
+  "airGuard": {
+    "OnJustGuardCommandList": [
+      {
+        "ObjectName": "BlueprintGeneratedClass'CA_s2002_AirCounterAttack_C'",
+        "ObjectPath": "/Game/_Zenith/Gameplay/CommandActions/Spirits/s2002_Knight/CA_s2002_AirCounterAttack.0"
+      }
+    ],
+    "CounterReadySoundEvent": {
+      "ObjectName": "FMODEvent's2002-counter-ready'",
+      "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2002/s2002-counter-ready.0"
+    },
+    "CounterSuccessSoundEvent": {
+      "ObjectName": "FMODEvent's2002-counter-success'",
+      "ObjectPath": "/Game/FMOD/Events/SE/Spirits/s2002/s2002-counter-success.0"
+    },
+    "MaxCounterTime": 0.5,
+    "Animations": [
+      {
+        "AnimationName": "guard_air",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": false,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "StateTimeline": {
+      "StateEntries": [
+        {
+          "State": {
+            "ObjectName": "Class'StateIgnoreGravity'",
+            "ObjectPath": "/Script/Zenith"
+          },
+          "From": 0.0,
+          "To": 0.0
+        }
+      ]
+    }
+  },
+  "ground": {
+    "Animations": [
+      {
+        "AnimationName": "counter_Lv3",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": true,
+        "StartTime": 0.3,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "AbilityTimeline": {
+      "Entries": [
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2000_Default2_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2000_Knight/AbilityHitbox_s2000_Default2.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.2
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": -160.0,
+                "Y": 0.0,
+                "Z": 100.0
+              },
+              "Scale3D": {
+                "X": 5.6,
+                "Y": 1.0,
+                "Z": 2.0
+              }
+            },
+            "SpawnBone": "ESpineBone::Root",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.26,
+          "To": 0.27,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2000_Default2_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2000_Knight/AbilityHitbox_s2000_Default2.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.4
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": -100.0,
+                "Y": 0.0,
+                "Z": 100.0
+              },
+              "Scale3D": {
+                "X": 6.0,
+                "Y": 1.0,
+                "Z": 2.0
+              }
+            },
+            "SpawnBone": "ESpineBone::Root",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.31,
+          "To": 0.32,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2000_Default2_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2000_Knight/AbilityHitbox_s2000_Default2.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.55
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": -100.0,
+                "Y": 0.0,
+                "Z": 100.0
+              },
+              "Scale3D": {
+                "X": 6.0,
+                "Y": 1.0,
+                "Z": 2.0
+              }
+            },
+            "SpawnBone": "ESpineBone::Root",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.36,
+          "To": 0.37,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2000_Default_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2000_Knight/AbilityHitbox_s2000_Default.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 1.6
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": -100.0,
+                "Y": 0.0,
+                "Z": 100.0
+              },
+              "Scale3D": {
+                "X": 6.0,
+                "Y": 1.0,
+                "Z": 2.0
+              }
+            },
+            "SpawnBone": "ESpineBone::Root",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.41,
+          "To": 0.43,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        }
+      ]
+    },
+    "MoveTimeline": {
+      "MoveEntries": [
+        {
+          "MoveCurve": {
+            "ObjectName": "CurveFloat'Curve_CA_EaseIn_A'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/Curves/Curve_CA_EaseIn_A.0"
+          },
+          "MoveVelocity": {
+            "X": -200.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "From": 0.0,
+          "To": 0.2
+        },
+        {
+          "MoveCurve": {
+            "ObjectName": "CurveFloat'Curve_CA_EaseIn_A'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/Curves/Curve_CA_EaseIn_A.0"
+          },
+          "MoveVelocity": {
+            "X": 6000.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "From": 0.2,
+          "To": 0.25
+        }
+      ]
+    }
+  },
+  "air": {
+    "Animations": [
+      {
+        "AnimationName": "counter_air_Lv3",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": true,
+        "StartTime": 0.3,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "AbilityTimeline": {
+      "Entries": [
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2000_Default2_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2000_Knight/AbilityHitbox_s2000_Default2.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.2
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": -160.0,
+                "Y": 0.0,
+                "Z": 100.0
+              },
+              "Scale3D": {
+                "X": 5.6,
+                "Y": 1.0,
+                "Z": 2.0
+              }
+            },
+            "SpawnBone": "ESpineBone::Root",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.26,
+          "To": 0.27,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2000_Default2_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2000_Knight/AbilityHitbox_s2000_Default2.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.4
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": -100.0,
+                "Y": 0.0,
+                "Z": 100.0
+              },
+              "Scale3D": {
+                "X": 6.0,
+                "Y": 1.0,
+                "Z": 2.0
+              }
+            },
+            "SpawnBone": "ESpineBone::Root",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.31,
+          "To": 0.32,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2000_Default2_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2000_Knight/AbilityHitbox_s2000_Default2.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 0.55
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": -100.0,
+                "Y": 0.0,
+                "Z": 100.0
+              },
+              "Scale3D": {
+                "X": 6.0,
+                "Y": 1.0,
+                "Z": 2.0
+              }
+            },
+            "SpawnBone": "ESpineBone::Root",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::None",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.36,
+          "To": 0.37,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        },
+        {
+          "AbilityDescription": {
+            "AbilityClass": {
+              "ObjectName": "BlueprintGeneratedClass'AbilityHitbox_s2000_Default_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/Abilities/s2000_Knight/AbilityHitbox_s2000_Default.0"
+            },
+            "AbilityParameters": {
+              "MaxExecutionTimeOverride": 0.0,
+              "DamageRate": 1.6
+            },
+            "Offset": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": -100.0,
+                "Y": 0.0,
+                "Z": 100.0
+              },
+              "Scale3D": {
+                "X": 6.0,
+                "Y": 1.0,
+                "Z": 2.0
+              }
+            },
+            "SpawnBone": "ESpineBone::Feet",
+            "CustomSpawnBone": "None",
+            "bFollowSpawnBoneRotation": false,
+            "AttachBone": "ESpineBone::Root",
+            "CustomAttachBone": "None",
+            "bFollowAttachBoneRotation": false,
+            "bFireAndForget": false
+          },
+          "From": 0.41,
+          "To": 0.43,
+          "AbilityVisualCue": {
+            "bUseVisualCue": false,
+            "VisualCueFX": null,
+            "LeadTime": 1.0
+          },
+          "Instance": null
+        }
+      ]
+    },
+    "MoveTimeline": {
+      "MoveEntries": [
+        {
+          "MoveCurve": {
+            "ObjectName": "CurveFloat'Curve_CA_EaseOut_A'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/Curves/Curve_CA_EaseOut_A.0"
+          },
+          "MoveVelocity": {
+            "X": -200.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "From": 0.0,
+          "To": 0.2
+        },
+        {
+          "MoveCurve": {
+            "ObjectName": "CurveFloat'Curve_CA_EaseIn_A'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/Curves/Curve_CA_EaseIn_A.0"
+          },
+          "MoveVelocity": {
+            "X": 6000.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "From": 0.2,
+          "To": 0.25
+        }
+      ]
+    }
+  },
+  "summon": {
+    "UberGraphFrame": {},
+    "AirCounterStates": [
+      {
+        "ObjectName": "Class'StateIgnoreGravity'",
+        "ObjectPath": "/Script/Zenith"
+      }
+    ],
+    "SpiritClass": {
+      "ObjectName": "BlueprintGeneratedClass'BP_s2002_Knight_C'",
+      "ObjectPath": "/Game/_Zenith/Characters/s2002_Knight/BP_s2002_Knight.2"
+    },
+    "SpiritCommandList": {
+      "AvailableCommands": [
+        {
+          "Conditions": [
+            "ECommandCondition::IsGrounded"
+          ],
+          "CommandActionClasses": [
+            {
+              "ObjectName": "BlueprintGeneratedClass'CA_s2002_Counter_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/CommandActions/Spirits/s2002_Knight/CA_s2002_Counter.0"
+            }
+          ]
+        },
+        {
+          "Conditions": [
+            "ECommandCondition::IsAirborneOrSwimming"
+          ],
+          "CommandActionClasses": [
+            {
+              "ObjectName": "BlueprintGeneratedClass'CA_s2002_AirCounter_C'",
+              "ObjectPath": "/Game/_Zenith/Gameplay/CommandActions/Spirits/s2002_Knight/CA_s2002_AirCounter.0"
+            }
+          ]
+        }
+      ]
+    },
+    "SettingsSummon": {
+      "LocationOffset": {
+        "X": 60.0,
+        "Y": 0.0,
+        "Z": 0.0
+      }
+    },
+    "SettingsSummonCastLimit": {
+      "CastLimitType": "ECommandSummonLimitType::CastCount",
+      "MaxCastCount": 12
+    },
+    "Animations": [
+      {
+        "AnimationName": "summon_DEFAULT_A",
+        "bLoop": false,
+        "bHold": false,
+        "bUseRootMotion": false,
+        "StartTime": 0.0,
+        "EndTime": 0.0,
+        "BlendIn": 0.0,
+        "ImpartRootMotionVelocityType": "EImpartRootMotionVelocityType::Never",
+        "MovementModeToSetOnStart": "MOVE_None",
+        "MovementModeToSetOnEnd": "MOVE_None",
+        "OnAnimComplete": {
+          "Num": 0,
+          "Name": "None"
+        },
+        "OnAnimEnd": {
+          "Num": 0,
+          "Name": "None"
+        }
+      }
+    ],
+    "bResetVelocity": true,
+    "bCanWalkOffLedges": false,
+    "StateTimeline": {
+      "StateEntries": [
+        {
+          "State": {
+            "ObjectName": "Class'StateLockMove'",
+            "ObjectPath": "/Script/Zenith"
+          },
+          "From": 0.0,
+          "To": 0.0
+        },
+        {
+          "State": {
+            "ObjectName": "BlueprintGeneratedClass'STATE_LockInput_ALL_C'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/States/STATE_LockInput_ALL.0"
+          },
+          "From": 0.0,
+          "To": 0.0
+        },
+        {
+          "State": {
+            "ObjectName": "BlueprintGeneratedClass'STATE_LockInput_Attacks_C'",
+            "ObjectPath": "/Game/_Zenith/Gameplay/States/STATE_LockInput_Attacks.0"
+          },
+          "From": 0.0,
+          "To": 0.0
+        },
+        {
+          "State": {
+            "ObjectName": "Class'StateIgnoreGravity'",
+            "ObjectPath": "/Script/Zenith"
+          },
+          "From": 0.0,
+          "To": 0.0
+        }
+      ]
+    },
+    "RecastTime": 4.5
+  },
+  "easeIn": [
+    {
+      "InterpMode": "RCIM_Cubic",
+      "TangentMode": "RCTM_User",
+      "TangentWeightMode": "RCTWM_WeightedNone",
+      "Time": 0.0,
+      "Value": 1.0,
+      "ArriveTangent": -0.005083097,
+      "ArriveTangentWeight": 0.0,
+      "LeaveTangent": -0.005083097,
+      "LeaveTangentWeight": 0.0
+    },
+    {
+      "InterpMode": "RCIM_Cubic",
+      "TangentMode": "RCTM_User",
+      "TangentWeightMode": "RCTWM_WeightedNone",
+      "Time": 1.0,
+      "Value": 0.0,
+      "ArriveTangent": -3.2597826,
+      "ArriveTangentWeight": 0.0,
+      "LeaveTangent": -3.2597826,
+      "LeaveTangentWeight": 0.0
+    }
+  ],
+  "easeOut": [
+    {
+      "InterpMode": "RCIM_Cubic",
+      "TangentMode": "RCTM_User",
+      "TangentWeightMode": "RCTWM_WeightedNone",
+      "Time": 0.0,
+      "Value": 1.0,
+      "ArriveTangent": -3.2951722,
+      "ArriveTangentWeight": 0.0,
+      "LeaveTangent": -3.2951722,
+      "LeaveTangentWeight": 0.0
+    },
+    {
+      "InterpMode": "RCIM_Cubic",
+      "TangentMode": "RCTM_Auto",
+      "TangentWeightMode": "RCTWM_WeightedNone",
+      "Time": 1.0,
+      "Value": 0.0,
+      "ArriveTangent": 0.0,
+      "ArriveTangentWeight": 0.0,
+      "LeaveTangent": 0.0,
+      "LeaveTangentWeight": 0.0
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+
+s2102_Crow.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+s2102_Crow/Body_00_D1
+  rotate: false
+  xy: 231, 107
+  size: 198, 190
+  orig: 202, 194
+  offset: 2, 2
+  index: -1
+s2102_Crow/Chin_00_D1
+  rotate: false
+  xy: 2, 238
+  size: 77, 152
+  orig: 83, 158
+  offset: 3, 3
+  index: -1
+s2102_Crow/Eye_light
+  rotate: false
+  xy: 373, 702
+  size: 23, 27
+  orig: 29, 33
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger1_1_L_00_D1
+  rotate: false
+  xy: 81, 248
+  size: 22, 25
+  orig: 28, 31
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger1_1_R_00_D1
+  rotate: false
+  xy: 108, 266
+  size: 18, 39
+  orig: 24, 45
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger1_2_L_00_D1
+  rotate: false
+  xy: 2, 436
+  size: 18, 36
+  orig: 24, 42
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger1_2_R_00_D1
+  rotate: false
+  xy: 192, 240
+  size: 16, 32
+  orig: 22, 38
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger1_3_L_00_D1
+  rotate: false
+  xy: 401, 698
+  size: 12, 26
+  orig: 18, 32
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger1_3_R_00_D1
+  rotate: false
+  xy: 176, 526
+  size: 10, 25
+  orig: 16, 31
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger2_1_L_00_D1
+  rotate: false
+  xy: 81, 275
+  size: 25, 30
+  orig: 31, 36
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger2_1_R_00_D1
+  rotate: false
+  xy: 454, 586
+  size: 21, 32
+  orig: 27, 38
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger2_2_L_00_D1
+  rotate: false
+  xy: 391, 464
+  size: 21, 36
+  orig: 27, 42
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger2_2_R_00_D1
+  rotate: false
+  xy: 343, 367
+  size: 15, 37
+  orig: 21, 43
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger2_3_L_00_D1
+  rotate: false
+  xy: 403, 429
+  size: 14, 33
+  orig: 20, 39
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger2_3_R_00_D1
+  rotate: false
+  xy: 397, 504
+  size: 12, 28
+  orig: 18, 34
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger3_1_L_00_D1
+  rotate: false
+  xy: 476, 741
+  size: 21, 34
+  orig: 27, 40
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger3_1_R_00_D1
+  rotate: false
+  xy: 128, 255
+  size: 20, 32
+  orig: 26, 38
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger3_2_L_00_D1
+  rotate: false
+  xy: 380, 408
+  size: 21, 31
+  orig: 27, 37
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger3_2_R_00_D1
+  rotate: false
+  xy: 414, 490
+  size: 16, 35
+  orig: 22, 41
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger3_3_L_00_D1
+  rotate: false
+  xy: 437, 644
+  size: 16, 30
+  orig: 22, 36
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger3_3_R_00_D1
+  rotate: false
+  xy: 2, 562
+  size: 13, 21
+  orig: 19, 27
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger4_1_L_00_D1
+  rotate: false
+  xy: 456, 730
+  size: 18, 45
+  orig: 24, 51
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger4_1_R_00_D1
+  rotate: false
+  xy: 180, 553
+  size: 20, 30
+  orig: 26, 36
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger4_2_L_00_D1
+  rotate: false
+  xy: 210, 243
+  size: 15, 29
+  orig: 21, 35
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger4_2_R_00_D1
+  rotate: false
+  xy: 456, 696
+  size: 14, 32
+  orig: 20, 38
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger4_3_L_00_D1
+  rotate: false
+  xy: 352, 708
+  size: 11, 21
+  orig: 17, 27
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger4_3_R_00_D1
+  rotate: false
+  xy: 244, 592
+  size: 10, 23
+  orig: 16, 29
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger5_1_L_00_D1
+  rotate: false
+  xy: 244, 699
+  size: 12, 18
+  orig: 18, 24
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger5_1_R_00_D1
+  rotate: false
+  xy: 112, 566
+  size: 15, 17
+  orig: 21, 23
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger5_2_L_00_D1
+  rotate: false
+  xy: 41, 402
+  size: 10, 17
+  orig: 16, 23
+  offset: 3, 3
+  index: -1
+s2102_Crow/Finger5_2_R_00_D1
+  rotate: false
+  xy: 2, 477
+  size: 10, 20
+  orig: 16, 26
+  offset: 3, 3
+  index: -1
+s2102_Crow/Foot_L_00_D1
+  rotate: false
+  xy: 410, 726
+  size: 44, 49
+  orig: 50, 55
+  offset: 3, 3
+  index: -1
+s2102_Crow/Foot_L_01_D1
+  rotate: false
+  xy: 2, 401
+  size: 37, 31
+  orig: 43, 37
+  offset: 3, 3
+  index: -1
+s2102_Crow/Foot_R_00_D1
+  rotate: false
+  xy: 418, 676
+  size: 35, 48
+  orig: 41, 54
+  offset: 3, 3
+  index: -1
+s2102_Crow/Foot_R_01_D1
+  rotate: false
+  xy: 365, 502
+  size: 30, 35
+  orig: 36, 41
+  offset: 3, 3
+  index: -1
+s2102_Crow/Hair_2101_L
+  rotate: false
+  xy: 81, 307
+  size: 33, 46
+  orig: 39, 52
+  offset: 3, 3
+  index: -1
+s2102_Crow/Hair_2101_R
+  rotate: false
+  xy: 352, 731
+  size: 56, 44
+  orig: 62, 50
+  offset: 3, 3
+  index: -1
+s2102_Crow/Head_00_D1
+  rotate: false
+  xy: 386, 251
+  size: 179, 264
+  orig: 179, 268
+  offset: 0, 4
+  index: -1
+s2102_Crow/Hip_00_D1
+  rotate: false
+  xy: 574, 250
+  size: 128, 196
+  orig: 134, 202
+  offset: 3, 3
+  index: -1
+s2102_Crow/Lowleg_L_00_D1
+  rotate: false
+  xy: 763, 69
+  size: 72, 131
+  orig: 78, 137
+  offset: 3, 3
+  index: -1
+s2102_Crow/Lowleg_R_00_D1
+  rotate: false
+  xy: 819, 523
+  size: 94, 91
+  orig: 100, 97
+  offset: 3, 3
+  index: -1
+s2102_Crow/Neck_00_D1
+  rotate: false
+  xy: 649, 571
+  size: 187, 164
+  orig: 200, 165
+  offset: 13, 1
+  index: -1
+s2102_Crow/Shoulder_L_00_D1
+  rotate: false
+  xy: 244, 719
+  size: 106, 56
+  orig: 112, 62
+  offset: 3, 3
+  index: -1
+s2102_Crow/Tail_00_D1
+  rotate: false
+  xy: 2, 585
+  size: 240, 190
+  orig: 246, 196
+  offset: 3, 3
+  index: -1
+s2102_Crow/Tail_01_D1
+  rotate: false
+  xy: 2, 57
+  size: 227, 177
+  orig: 233, 183
+  offset: 3, 3
+  index: -1
+s2102_Crow/Turban_00
+  rotate: false
+  xy: 729, 386
+  size: 181, 169
+  orig: 181, 169
+  offset: 0, 0
+  index: -1
+s2102_Crow/Turban_01
+  rotate: false
+  xy: 136, 554
+  size: 42, 29
+  orig: 48, 35
+  offset: 3, 3
+  index: -1
+s2102_Crow/Turban_Metal_0
+  rotate: false
+  xy: 191, 323
+  size: 24, 23
+  orig: 30, 29
+  offset: 3, 3
+  index: -1
+s2102_Crow/Turban_Metal_1
+  rotate: false
+  xy: 191, 301
+  size: 78, 28
+  orig: 78, 28
+  offset: 0, 0
+  index: -1
+s2102_Crow/Turban_Metal_2
+  rotate: false
+  xy: 192, 274
+  size: 21, 25
+  orig: 27, 31
+  offset: 3, 3
+  index: -1
+s2102_Crow/Turban_piece
+  rotate: false
+  xy: 267, 3
+  size: 161, 114
+  orig: 161, 114
+  offset: 0, 0
+  index: -1
+s2102_Crow/Upleg_L_00_D1
+  rotate: false
+  xy: 431, 61
+  size: 141, 187
+  orig: 147, 193
+  offset: 3, 3
+  index: -1
+s2102_Crow/Upleg_R_00_D1
+  rotate: false
+  xy: 704, 219
+  size: 133, 164
+  orig: 139, 170
+  offset: 3, 3
+  index: -1
+s2102_Crow/Wing01_L_00_D1
+  rotate: false
+  xy: 469, 472
+  size: 259, 139
+  orig: 265, 139
+  offset: 6, 0
+  index: -1
+s2102_Crow/Wing01_R_00_D1
+  rotate: false
+  xy: 574, 69
+  size: 187, 180
+  orig: 187, 182
+  offset: 0, 0
+  index: -1
+s2102_Crow/Wing02_L_00_D1
+  rotate: false
+  xy: 244, 515
+  size: 233, 193
+  orig: 233, 194
+  offset: 0, 0
+  index: -1
+s2102_Crow/Wing02_R_00_D1
+  rotate: false
+  xy: 449, 596
+  size: 201, 180
+  orig: 204, 181
+  offset: 0, 0
+  index: -1
+s2102_Crow/Wing03_L_00_D1
+  rotate: false
+  xy: 2, 236
+  size: 299, 347
+  orig: 299, 347
+  offset: 0, 0
+  index: -1
+s2102_Crow/Wing03_R_00_D1
+  rotate: false
+  xy: 187, 292
+  size: 211, 292
+  orig: 211, 293
+  offset: 0, 0
+  index: -1

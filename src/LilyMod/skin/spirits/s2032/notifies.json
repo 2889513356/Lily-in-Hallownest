@@ -1,0 +1,606 @@
+{
+  "attack_A": [
+    {
+      "time": 0.06177137,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'archemist-attack-02'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5081/archemist-attack-02.0"
+        }
+      }
+    },
+    {
+      "time": 0.20111609,
+      "type": "SpineAnimNotify_PlayCameraShake_C",
+      "properties": {
+        "CameraShake": {
+          "ObjectName": "BlueprintGeneratedClass'BP_CameraShakeLight_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/CameraShakes/BP_CameraShakeLight.0"
+        }
+      }
+    },
+    {
+      "time": 0.20398918,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'iron-stab-stone'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Common/Stab/iron-stab-stone.0"
+        }
+      }
+    },
+    {
+      "time": 0.20410378,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5010-attackB-smash'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5010/e5010-attackB-smash.0"
+        }
+      }
+    },
+    {
+      "time": 0.27,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2032_A_Lv1'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2032_A_Lv1.158"
+        },
+        "LocationOffset": {
+          "X": 135.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Scale": {
+          "X": 0.6,
+          "Y": 0.6,
+          "Z": 0.6
+        },
+        "bAttachToBone": true
+      }
+    }
+  ],
+  "attack_B_fall_loop": [],
+  "attack_B_fall_start": [],
+  "attack_B_landing": [
+    {
+      "time": 0.0,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'archemist-attack-02'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5081/archemist-attack-02.0"
+        }
+      }
+    },
+    {
+      "time": 0.033399638,
+      "type": "SpineAnimNotify_PlayCameraShake_C",
+      "properties": {
+        "CameraShake": {
+          "ObjectName": "BlueprintGeneratedClass'BP_CameraShakeLight_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/CameraShakes/BP_CameraShakeLight.0"
+        }
+      }
+    },
+    {
+      "time": 0.064644456,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'iron-stab-stone'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Common/Stab/iron-stab-stone.0"
+        }
+      }
+    },
+    {
+      "time": 0.06475954,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5010-attackB-smash'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5010/e5010-attackB-smash.0"
+        }
+      }
+    },
+    {
+      "time": 0.096,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2032_A_Lv1'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2032_A_Lv1.158"
+        },
+        "LocationOffset": {
+          "X": 95.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Scale": {
+          "X": 0.6,
+          "Y": 0.6,
+          "Z": 0.6
+        },
+        "bAttachToBone": true
+      }
+    }
+  ],
+  "idle": [],
+  "rest": [],
+  "attack_A_Lv2": [
+    {
+      "time": 0.06602907,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'archemist-attack-02'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5081/archemist-attack-02.0"
+        }
+      }
+    },
+    {
+      "time": 0.19808722,
+      "type": "SpineAnimNotify_PlayCameraShake_C",
+      "properties": {
+        "CameraShake": {
+          "ObjectName": "BlueprintGeneratedClass'BP_CameraShakeLight_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/CameraShakes/BP_CameraShakeLight.0"
+        }
+      }
+    },
+    {
+      "time": 0.19949208,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5010-attackB-smash'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5010/e5010-attackB-smash.0"
+        }
+      }
+    },
+    {
+      "time": 0.20089696,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'iron-stab-stone'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Common/Stab/iron-stab-stone.0"
+        }
+      }
+    },
+    {
+      "time": 0.26552117,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2032_A_Lv1'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2032_A_Lv1.158"
+        },
+        "LocationOffset": {
+          "X": 135.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Scale": {
+          "X": 0.8,
+          "Y": 0.8,
+          "Z": 0.8
+        },
+        "bAttachToBone": true
+      }
+    }
+  ],
+  "attack_A_Lv3": [
+    {
+      "time": 0.06602907,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'archemist-attack-02'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5081/archemist-attack-02.0"
+        }
+      }
+    },
+    {
+      "time": 0.20089696,
+      "type": "SpineAnimNotify_PlayCameraShake_C",
+      "properties": {
+        "CameraShake": {
+          "ObjectName": "BlueprintGeneratedClass'BP_CameraShakeLight_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/CameraShakes/BP_CameraShakeLight.0"
+        }
+      }
+    },
+    {
+      "time": 0.20089696,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5010-attackB-smash'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5010/e5010-attackB-smash.0"
+        }
+      }
+    },
+    {
+      "time": 0.20089696,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'iron-stab-stone'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Common/Stab/iron-stab-stone.0"
+        }
+      }
+    },
+    {
+      "time": 0.2683309,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2032_A_Lv1'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2032_A_Lv1.158"
+        },
+        "LocationOffset": {
+          "X": 135.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.35480115,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'impact-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5050/impact-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.35768571,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::EnemyDefault",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5070_Attack_Air_Sp_02'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5070_Attack_Air_Sp_02.27"
+        },
+        "LocationOffset": {
+          "X": 100.0,
+          "Y": 0.0,
+          "Z": -50.0
+        },
+        "RotationOffset": {
+          "Pitch": -90.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        }
+      }
+    },
+    {
+      "time": 0.44854942,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'impact-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5050/impact-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.4499917,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5070_Attack_Air_Sp_02'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5070_Attack_Air_Sp_02.27"
+        },
+        "LocationOffset": {
+          "X": 300.0,
+          "Y": 0.0,
+          "Z": -40.0
+        },
+        "RotationOffset": {
+          "Pitch": -90.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": 1.2,
+          "Y": 1.2,
+          "Z": 1.2
+        }
+      }
+    },
+    {
+      "time": 0.5264326,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5070_Attack_Air_Sp_02'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5070_Attack_Air_Sp_02.27"
+        },
+        "LocationOffset": {
+          "X": -80.0,
+          "Y": 0.0,
+          "Z": -30.0
+        },
+        "RotationOffset": {
+          "Pitch": -90.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": 1.1,
+          "Y": 1.1,
+          "Z": 1.1
+        }
+      }
+    },
+    {
+      "time": 0.52931714,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'magic-ball-down-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Magic/magic-ball-down-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.5322017,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'impact-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5050/impact-01.0"
+        }
+      }
+    }
+  ],
+  "attack_B_fall_loop_Lv3": [],
+  "attack_B_landing_Lv2": [
+    {
+      "time": 0.0,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'archemist-attack-02'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5081/archemist-attack-02.0"
+        }
+      }
+    },
+    {
+      "time": 0.033716973,
+      "type": "SpineAnimNotify_PlayCameraShake_C",
+      "properties": {
+        "CameraShake": {
+          "ObjectName": "BlueprintGeneratedClass'BP_CameraShakeLight_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/CameraShakes/BP_CameraShakeLight.0"
+        }
+      }
+    },
+    {
+      "time": 0.06638029,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5010-attackB-smash'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5010/e5010-attackB-smash.0"
+        }
+      }
+    },
+    {
+      "time": 0.067433946,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'iron-stab-stone'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Common/Stab/iron-stab-stone.0"
+        }
+      }
+    },
+    {
+      "time": 0.10009726,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2032_A_Lv1'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2032_A_Lv1.158"
+        },
+        "LocationOffset": {
+          "X": 95.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Scale": {
+          "X": 0.8,
+          "Y": 0.8,
+          "Z": 0.8
+        },
+        "bAttachToBone": true
+      }
+    }
+  ],
+  "attack_B_landing_Lv3": [
+    {
+      "time": 0.003160966,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'archemist-attack-02'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5081/archemist-attack-02.0"
+        }
+      }
+    },
+    {
+      "time": 0.035824284,
+      "type": "SpineAnimNotify_PlayCameraShake_C",
+      "properties": {
+        "CameraShake": {
+          "ObjectName": "BlueprintGeneratedClass'BP_CameraShakeLight_C'",
+          "ObjectPath": "/Game/_Zenith/Gameplay/CameraShakes/BP_CameraShakeLight.0"
+        }
+      }
+    },
+    {
+      "time": 0.06532663,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'e5010-attackB-smash'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Enemies/e5010/e5010-attackB-smash.0"
+        }
+      }
+    },
+    {
+      "time": 0.06638029,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'iron-stab-stone'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Common/Stab/iron-stab-stone.0"
+        }
+      }
+    },
+    {
+      "time": 0.101150915,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::AbovePlayer",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S2032_A_Lv1'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S2032_A_Lv1.158"
+        },
+        "LocationOffset": {
+          "X": 95.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "bAttachToBone": true
+      }
+    },
+    {
+      "time": 0.21309702,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'impact-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5050/impact-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.215982,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "TranslucencyLayer": "ETranslucencyLayer::EnemyDefault",
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5070_Attack_Air_Sp_02'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5070_Attack_Air_Sp_02.27"
+        },
+        "LocationOffset": {
+          "X": 100.0,
+          "Y": 0.0,
+          "Z": -50.0
+        },
+        "RotationOffset": {
+          "Pitch": -90.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        }
+      }
+    },
+    {
+      "time": 0.30684602,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'impact-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5050/impact-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.30828804,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5070_Attack_Air_Sp_02'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5070_Attack_Air_Sp_02.27"
+        },
+        "LocationOffset": {
+          "X": 300.0,
+          "Y": 0.0,
+          "Z": -40.0
+        },
+        "RotationOffset": {
+          "Pitch": -90.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": 1.2,
+          "Y": 1.2,
+          "Z": 1.2
+        }
+      }
+    },
+    {
+      "time": 0.3847291,
+      "type": "SpineAnimNotify_PlayParticleEffectSorted_C",
+      "properties": {
+        "PSTemplate": {
+          "ObjectName": "ParticleSystem'PS_S5070_Attack_Air_Sp_02'",
+          "ObjectPath": "/Game/_Zenith/Art/Effects/Battle/PS_S5070_Attack_Air_Sp_02.27"
+        },
+        "LocationOffset": {
+          "X": -80.0,
+          "Y": 0.0,
+          "Z": -30.0
+        },
+        "RotationOffset": {
+          "Pitch": -90.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "Scale": {
+          "X": 1.1,
+          "Y": 1.1,
+          "Z": 1.1
+        }
+      }
+    },
+    {
+      "time": 0.3904976,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'magic-ball-down-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/Magic/magic-ball-down-01.0"
+        }
+      }
+    },
+    {
+      "time": 0.39049792,
+      "type": "SpineAnimNotify_PlayFMODEvent_C",
+      "properties": {
+        "SoundEvent": {
+          "ObjectName": "FMODEvent'impact-01'",
+          "ObjectPath": "/Game/FMOD/Events/SE/E5050/impact-01.0"
+        }
+      }
+    }
+  ],
+  "attack_B_fall_loop_Lv2": [],
+  "attack_B_fall_start_Lv2": [],
+  "attack_B_fall_start_Lv3": []
+}

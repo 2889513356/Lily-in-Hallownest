@@ -1,0 +1,178 @@
+[
+  {
+    "Id": "s5000",
+    "Icon": "t_s5000_icon",
+    "Name": "黑色骑士",
+    "Explanation": "用剑连续发动攻击，\n同时按左右键可以边前进边发出攻击。",
+    "Lore": "长眠于地下深处的黑衣骑士。\n骑士保有自我意识，灵魂不受污秽感染。",
+    "Main": true,
+    "Level": 6,
+    "SourceUses": null,
+    "SourceCooldown": null
+  },
+  {
+    "Id": "s5020",
+    "Icon": "t_s5020_icon",
+    "Name": "守护者西丽亚",
+    "Explanation": "用槌子连续发动攻击。\n可以通过长按输入键来蓄力，\n使攻击范围加大，\n造成更多伤害。",
+    "Lore": "西丽亚为了她挚爱的妹妹而成为了守护者，\n接下了维护泉之白巫女的重任。\n虽然她知道这会令妹妹嫉妒并且疏远自己。",
+    "Main": true,
+    "Level": 6,
+    "SourceUses": null,
+    "SourceCooldown": null
+  },
+  {
+    "Id": "s5040",
+    "Icon": "t_s5040_icon",
+    "Name": "黑色魔女伊莱恩",
+    "Explanation": "用魔法子弹进行远距离攻击。\n魔法子弹会飞向前方的敌人，\n拥有略微的自寻功能。",
+    "Lore": "生于魔术协会并在那里成长，\n小时候就被称为天才魔术师。\n当她快被孤独与他人的期望逼到边缘时，\n她遇见了一名叫泉之白巫女的少女。",
+    "Main": true,
+    "Level": 6,
+    "SourceUses": null,
+    "SourceCooldown": null
+  },
+  {
+    "Id": "s2102",
+    "Icon": "t_s2102_icon",
+    "Name": "西方商人",
+    "Explanation": "西方商人的灵魂追随着莉莉，\n发现敌人时，会发出远距离攻击来提供支援。",
+    "Lore": "商人来自位于边陲之国西部的某个国家。\n他从外面购买东西，走遍边陲之国。\n国人购买稀有物品时那欢喜的笑容\n是他工作的动力。",
+    "Main": false,
+    "Level": 5,
+    "SourceUses": null,
+    "SourceCooldown": null
+  },
+  {
+    "Id": "s2182",
+    "Icon": "t_s2182_icon",
+    "Name": "暗部的执行人",
+    "Explanation": "在可见范围内的敌人身后出现并向他们砍去。",
+    "Lore": "无名无姓的暗部执行人从小和\n骑士长尤利乌斯一起训练，\n两人是互相切磋的伙伴。\n因为自己是罪人的后代，\n成为骑士的梦想终成泡影。",
+    "Main": false,
+    "Level": 6,
+    "SourceUses": 40,
+    "SourceCooldown": 1.2
+  },
+  {
+    "Id": "s2092",
+    "Icon": "t_s2092_icon",
+    "Name": "守护者之长",
+    "Explanation": "用链条旋转圆形刀片，\n攻击周围的敌人。",
+    "Lore": "守护者们的首领，曾是先代白巫女的守护者。\n被死亡之雨染身，感受到了因遭受污秽\n而自杀的白巫女的痛苦，为此泪流满面。",
+    "Main": false,
+    "Level": 6,
+    "SourceUses": 15,
+    "SourceCooldown": 4.0
+  },
+  {
+    "Id": "s5050",
+    "Icon": "t_s5050_icon",
+    "Name": "老战士格落特",
+    "Explanation": "用巨大的锤子重重地给与强烈的一击。\n动作缓慢，可是攻击范围广，\n可以把敌人击飞。",
+    "Lore": "曾经被称为都城第一骑士的高大男人。\n格落特是乡村里有名的英雄，\n一直为他人而费尽全力。\n英雄的结局总是寂寞的。",
+    "Main": true,
+    "Level": 6,
+    "SourceUses": null,
+    "SourceCooldown": null
+  },
+  {
+    "Id": "s5010",
+    "Icon": "t_s5010_icon",
+    "Name": "守护者西丽德",
+    "Explanation": "挥舞铁球攻击周围的敌人。\n虽有冷却时间和使用次数限制，\n这个副技能能够结合其它的技能使用。",
+    "Lore": "西丽德为了保护白巫女莉莉，\n在大教堂里迎战敌人。\n长长无尽的战斗最终使她被狂气吞噬了。",
+    "Main": false,
+    "Level": 6,
+    "SourceUses": 13,
+    "SourceCooldown": 4.5
+  },
+  {
+    "Id": "s2022",
+    "Icon": "t_s2022_icon",
+    "Name": "堕落的弓兵",
+    "Explanation": "多个箭头以扇形射击，攻击天空中的敌人。",
+    "Lore": "边陲之国第一的弓箭手，\n为了帮助他的守护者妹妹而沦为罪犯。\n所有成为罪犯的前士兵们都被选为不死骑士，\n被赶去参加堡垒的防御战。",
+    "Main": false,
+    "Level": 6,
+    "SourceUses": 16,
+    "SourceCooldown": 3.5
+  },
+  {
+    "Id": "s2002",
+    "Icon": "t_s2002_icon",
+    "Name": "无头骑士",
+    "Explanation": "骑士拿着盾牌极短时间内抵御敌人攻击，\n抓好时机挡住敌人的攻击即可反击。",
+    "Lore": "因为崇拜乡村英雄格落特而成为骑士的男人。\n在成为不死骑士后污秽的侵蚀十分快速，\n上战场前线前暴走。\n因为被指控攻击了骑士同胞们，而被砍头。",
+    "Main": false,
+    "Level": 6,
+    "SourceUses": 12,
+    "SourceCooldown": 4.5
+  },
+  {
+    "Id": "s2012",
+    "Icon": "t_s2012_icon",
+    "Name": "悬崖村的少年",
+    "Explanation": "抛物线般的跳跃，着落时分散开，\n攻击周围的敌人。",
+    "Lore": "在因雨而起的混乱中，少年与母亲失散了。\n他为了寻求帮助而向白教区前进，\n但是最终还是没能到达目的地。",
+    "Main": false,
+    "Level": 6,
+    "SourceUses": 18,
+    "SourceCooldown": 1.8
+  },
+  {
+    "Id": "s2122",
+    "Icon": "t_s2122_icon",
+    "Name": "菌之魔术师",
+    "Explanation": "产生毒雾。\n接触到毒雾的敌人会被慢慢降低体力。\n无法防止由毒雾造成的伤害。",
+    "Lore": "魔术师离开边陲之国学到了很多东西。\n可惜归来时无缘相见守在魔术协会的恋人。",
+    "Main": false,
+    "Level": 6,
+    "SourceUses": 12,
+    "SourceCooldown": 6.0
+  },
+  {
+    "Id": "s2172",
+    "Icon": "t_s2172_icon",
+    "Name": "禁区的战士",
+    "Explanation": "与禁区的战士一起跳跃，\n攻击空中的敌人。",
+    "Lore": "在与秽鬼的战斗中受到污秽感染的骑士，\n有着无论如何也得变回人类的理由。\n从地牢脱身的他来到了禁区，\n法腾的地下研究室。",
+    "Main": false,
+    "Level": 6,
+    "SourceUses": 14,
+    "SourceCooldown": 3.0
+  },
+  {
+    "Id": "s2032",
+    "Icon": "t_s2032_icon",
+    "Name": "单眼的王之盾",
+    "Explanation": "魁伟的骑士刺出大剑，通过冲击波\n将周围地上的敌人打到空中。",
+    "Lore": "守护边陲之国都城的精英部队“王之盾”\n的首领。\n没有败给死亡之雨，保护都城直到最后。\n可是当被“王之盾”的队友从背后袭击时，\n他最终被狂气吞噬了。",
+    "Main": false,
+    "Level": 6,
+    "SourceUses": 11,
+    "SourceCooldown": 4.7
+  },
+  {
+    "Id": "s2082",
+    "Icon": "t_s2082_icon",
+    "Name": "城堡里的姑娘",
+    "Explanation": "在限定的时间内，\n来自城堡的姑娘的灵魂会一起行动，\n发现地面上的敌人时，会进行攻击支援。",
+    "Lore": "一位住在城堡里照顾狗的姑娘，\n被死亡之雨染身。\n狗为了保护女孩，一直陪在她的身边。",
+    "Main": false,
+    "Level": 6,
+    "SourceUses": 60,
+    "SourceCooldown": 0.5
+  },
+  {
+    "Id": "s2072",
+    "Icon": "t_s2072_icon",
+    "Name": "隐藏的实验体",
+    "Explanation": "使用装有实验体的水缸，\n短时间内防止敌人的攻击。\n抓好时机挡住敌人的攻击，\n可对周围的敌人进行反击。",
+    "Lore": "被称为侠盗的男子无所畏惧，\n是个充满信心的家伙。\n他遭逮捕后被送去禁区当实验体，\n但这家伙时而藏入罐子里，\n躲开了不少的实验。",
+    "Main": false,
+    "Level": 6,
+    "SourceUses": 10,
+    "SourceCooldown": 5.0
+  }
+]

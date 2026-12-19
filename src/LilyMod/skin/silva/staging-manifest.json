@@ -1,0 +1,467 @@
+{
+  "schema_version": 1,
+  "skill_id": "s5020",
+  "stage_root": "C:\\Users\\29144\\WorkBuddy\\2026-10-20-16-37-41\\lily-mod\\src\\LilyMod\\skin\\silva",
+  "sourcepak": "D:/st/steamapps/common/ENDER LILIES/EnderLilies/Content/Paks",
+  "created_by": "Asset-only source staging; no source code or project file changes",
+  "spine": [
+    {
+      "runtime_path": "s5020_old_sister.skel",
+      "source_path": "raw/spine/s5020_old_sister.skel",
+      "source_sha256": "ed333898273e2c98e6cf8e5a8af69ce85f18c0830272b6831d725096761a1966",
+      "runtime_sha256": "ed333898273e2c98e6cf8e5a8af69ce85f18c0830272b6831d725096761a1966",
+      "bytes": 1513961
+    },
+    {
+      "runtime_path": "s5020_old_sister.atlas",
+      "source_path": "raw/spine/s5020_old_sister.atlas",
+      "source_sha256": "3e39da6942fd14f9aa8b597f270f9555f79483b0b86ae15e866c8b917f3284cb",
+      "runtime_sha256": "3e39da6942fd14f9aa8b597f270f9555f79483b0b86ae15e866c8b917f3284cb",
+      "bytes": 12029
+    }
+  ],
+  "icon": {
+    "runtime_path": "t_s5020_icon.png",
+    "source_path": "raw/ui/t_s5020_icon_source.png",
+    "pak_asset": "enderlilies/content/_zenith/ui/textures/atlas-spiriticons/t_s5020_icon.uasset",
+    "source_sha256": "b8a87c3d31676c31bce3a548c1365c3819e88b9830b5364fb78b58e29e062015",
+    "runtime_sha256": "b8a87c3d31676c31bce3a548c1365c3819e88b9830b5364fb78b58e29e062015",
+    "crop_source": "PaperSprite T_s5020_Icon baked source rectangle x=2,y=1142,w=224,h=224 from Atlas-SpiritIcons",
+    "width": 224,
+    "height": 224,
+    "mode": "RGBA",
+    "alpha_has_transparency": true,
+    "alpha_extrema": [
+      0,
+      255
+    ]
+  },
+  "page_texture": {
+    "runtime_path": "s5020_Old_Sister.png",
+    "source_path": "raw/textures/s5020_old_sister.dds",
+    "pak_asset": "enderlilies/content/_zenith/characters/s5020_oldersister/textures/s5020_old_sister.uasset",
+    "source_sha256": "038bbc44e889f8e5c0baabfba989c13dd97049c1142c1818032c877383a2578b",
+    "runtime_sha256": "82fed2b4bd37917874384a3e87dab3088a1ca5e16283eb4760a9a32a369e24e6",
+    "source_bytes": 1048704,
+    "runtime_bytes": 282933,
+    "conversion": "Cooked DXT5 top mip decoded to RGBA PNG; no resize or recolor",
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_has_transparency": true,
+    "alpha_extrema": [
+      0,
+      255
+    ]
+  },
+  "fx_textures": [
+    {
+      "runtime_path": "fx/t_aura01.png",
+      "source_texture": "raw/textures/t_aura01.dds",
+      "pak_asset": "enderlilies/content/_zenith/art/effects/textures/t_aura01.uasset",
+      "source_sha256": "cde67ac2cb8287e8c953acf9b324c2c00b39e8f968d63f6ff737b2f8ae12c77e",
+      "runtime_sha256": "b33676046f5b6fb1bd5fba16a42f2148b1074cba7cbb374d0dc502e79c2ba22a",
+      "source_bytes": 16512,
+      "runtime_bytes": 18382,
+      "conversion": "BC5 decode, original R/G channels retained, B=0, A=255",
+      "width": 128,
+      "height": 128,
+      "mode": "RGBA",
+      "alpha_has_transparency": false,
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    {
+      "runtime_path": "fx/t_ballsoft_g.png",
+      "source_texture": "raw/textures/t_ballsoft_g.png",
+      "pak_asset": "enderlilies/content/_zenith/art/effects/textures/t_ballsoft_g.uasset",
+      "source_sha256": "ee12ebd9f3821b3fe4c10e897bf9e4c901970aed706b734fe43acc5ea71e5e9a",
+      "runtime_sha256": "ee12ebd9f3821b3fe4c10e897bf9e4c901970aed706b734fe43acc5ea71e5e9a",
+      "source_bytes": 2239,
+      "runtime_bytes": 2239,
+      "conversion": "source-extracted G8 mask PNG copied byte-for-byte",
+      "width": 64,
+      "height": 64,
+      "mode": "RGBA",
+      "alpha_has_transparency": true,
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "runtime_path": "fx/t_dissolve01.png",
+      "source_texture": "raw/textures/t_dissolve01.png",
+      "pak_asset": "enderlilies/content/_zenith/art/effects/textures/t_dissolve01.uasset",
+      "source_sha256": "f3144b39f57560a4ec5d177f3d4e7876e5950e8ac8e174f2a4fa5faebd7dab8a",
+      "runtime_sha256": "f3144b39f57560a4ec5d177f3d4e7876e5950e8ac8e174f2a4fa5faebd7dab8a",
+      "source_bytes": 5803,
+      "runtime_bytes": 5803,
+      "conversion": "source-extracted G8 mask PNG copied byte-for-byte",
+      "width": 64,
+      "height": 64,
+      "mode": "RGBA",
+      "alpha_has_transparency": true,
+      "alpha_extrema": [
+        12,
+        255
+      ]
+    },
+    {
+      "runtime_path": "fx/t_dust.png",
+      "source_texture": "raw/textures/t_dust.dds",
+      "pak_asset": "enderlilies/content/_zenith/art/effects/textures/t_dust.uasset",
+      "source_sha256": "9766afd0052dded5f545c6ff32dd25db167ee5b863ade5ccdc8ba6b522d340ff",
+      "runtime_sha256": "99e00858a81a707acd17cb7900c4456686dedbc764d17be9948ec5ccfca45327",
+      "source_bytes": 524416,
+      "runtime_bytes": 193818,
+      "conversion": "DDS decode to RGBA without resizing or recoloring",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGBA",
+      "alpha_has_transparency": false,
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    {
+      "runtime_path": "fx/t_hahen_g.png",
+      "source_texture": "raw/textures/t_hahen_g.png",
+      "pak_asset": "enderlilies/content/_zenith/art/effects/textures/t_hahen_g.uasset",
+      "source_sha256": "371648ae097ab73f5e2d40b6b9e1131dea18095faf6e8b28a78ea42879eb8a0f",
+      "runtime_sha256": "371648ae097ab73f5e2d40b6b9e1131dea18095faf6e8b28a78ea42879eb8a0f",
+      "source_bytes": 1813,
+      "runtime_bytes": 1813,
+      "conversion": "source-extracted G8 mask PNG copied byte-for-byte",
+      "width": 128,
+      "height": 128,
+      "mode": "RGBA",
+      "alpha_has_transparency": true,
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "runtime_path": "fx/t_hammer01.png",
+      "source_texture": "raw/textures/t_hammer01.png",
+      "pak_asset": "enderlilies/content/_zenith/art/effects/textures/t_hammer01.uasset",
+      "source_sha256": "1433b324c8aae20b998c386c21da23648c1bc714a8c3e98a99c2a7b4bcf3136f",
+      "runtime_sha256": "1433b324c8aae20b998c386c21da23648c1bc714a8c3e98a99c2a7b4bcf3136f",
+      "source_bytes": 36579,
+      "runtime_bytes": 36579,
+      "conversion": "source-extracted G8 mask PNG copied byte-for-byte",
+      "width": 512,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_has_transparency": true,
+      "alpha_extrema": [
+        0,
+        252
+      ]
+    },
+    {
+      "runtime_path": "fx/t_hammer02.png",
+      "source_texture": "raw/textures/t_hammer02.png",
+      "pak_asset": "enderlilies/content/_zenith/art/effects/textures/t_hammer02.uasset",
+      "source_sha256": "e5c59f6f4d1531fb85774887d20924dd13e97608d517ba4e35d15f45a0b33284",
+      "runtime_sha256": "e5c59f6f4d1531fb85774887d20924dd13e97608d517ba4e35d15f45a0b33284",
+      "source_bytes": 59980,
+      "runtime_bytes": 59980,
+      "conversion": "source-extracted G8 mask PNG copied byte-for-byte",
+      "width": 512,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_has_transparency": true,
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "runtime_path": "fx/t_hammer03.png",
+      "source_texture": "raw/textures/t_hammer03.png",
+      "pak_asset": "enderlilies/content/_zenith/art/effects/textures/t_hammer03.uasset",
+      "source_sha256": "b9a0b562114f3abaebcdfe7dbc84293a65859149d91033746f508331f0572504",
+      "runtime_sha256": "b9a0b562114f3abaebcdfe7dbc84293a65859149d91033746f508331f0572504",
+      "source_bytes": 33326,
+      "runtime_bytes": 33326,
+      "conversion": "source-extracted G8 mask PNG copied byte-for-byte",
+      "width": 512,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_has_transparency": true,
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "runtime_path": "fx/t_hammer04.png",
+      "source_texture": "raw/textures/t_hammer04.png",
+      "pak_asset": "enderlilies/content/_zenith/art/effects/textures/t_hammer04.uasset",
+      "source_sha256": "545287929e188f0f26d8cfa6dd013a209a2e274b2aa4b4f71d8e6787c87087e2",
+      "runtime_sha256": "545287929e188f0f26d8cfa6dd013a209a2e274b2aa4b4f71d8e6787c87087e2",
+      "source_bytes": 29355,
+      "runtime_bytes": 29355,
+      "conversion": "source-extracted G8 mask PNG copied byte-for-byte",
+      "width": 512,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_has_transparency": true,
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "runtime_path": "fx/t_liquid.png",
+      "source_texture": "raw/textures/t_liquid.png",
+      "pak_asset": "enderlilies/content/_zenith/art/effects/textures/t_liquid.uasset",
+      "source_sha256": "d6da793e78cfea6c5185e2584c640330b536e9af0c6991e3d51dff9cfc6efcf0",
+      "runtime_sha256": "d6da793e78cfea6c5185e2584c640330b536e9af0c6991e3d51dff9cfc6efcf0",
+      "source_bytes": 53626,
+      "runtime_bytes": 53626,
+      "conversion": "source-extracted G8 mask PNG copied byte-for-byte",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_has_transparency": true,
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "runtime_path": "fx/t_noise100_dis.png",
+      "source_texture": "raw/textures/t_noise100_dis.dds",
+      "pak_asset": "enderlilies/content/_zenith/art/effects/textures/t_noise100_dis.uasset",
+      "source_sha256": "51ef3b1f218d5869d22ff508c3672061da422a1a6ccdee2d61b72cffbb8d4839",
+      "runtime_sha256": "eb8d3e9b99fe109d0e28d5ce9c987d7e355cee6f37fa9c043f5618db568c2aba",
+      "source_bytes": 65684,
+      "runtime_bytes": 30888,
+      "conversion": "DDS decode to RGBA without resizing or recoloring",
+      "width": 128,
+      "height": 128,
+      "mode": "RGBA",
+      "alpha_has_transparency": false,
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    {
+      "runtime_path": "fx/t_noise11.png",
+      "source_texture": "raw/textures/t_noise11.png",
+      "pak_asset": "enderlilies/content/_zenith/art/effects/textures/t_noise11.uasset",
+      "source_sha256": "1c02f9ecf587ea40f736b2753da3fc229cb340e9971038bf7b0691e657229cd0",
+      "runtime_sha256": "1c02f9ecf587ea40f736b2753da3fc229cb340e9971038bf7b0691e657229cd0",
+      "source_bytes": 85615,
+      "runtime_bytes": 85615,
+      "conversion": "source-extracted G8 mask PNG copied byte-for-byte",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_has_transparency": true,
+      "alpha_extrema": [
+        8,
+        248
+      ]
+    },
+    {
+      "runtime_path": "fx/t_noise512_n.png",
+      "source_texture": "raw/textures/t_noise512_n.dds",
+      "pak_asset": "enderlilies/content/_zenith/art/effects/textures/t_noise512_n.uasset",
+      "source_sha256": "34c7b9684829cf37ebb3c9465dc243afc2ac6c419f9a27381e9426698c3ae633",
+      "runtime_sha256": "7fee49326ceb534cec44b16aa3ec13847e54c929add2d3e84c5c18647988fd02",
+      "source_bytes": 262272,
+      "runtime_bytes": 208686,
+      "conversion": "BC5 decode, original R/G channels retained, B=0, A=255",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_has_transparency": false,
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    {
+      "runtime_path": "fx/t_p01attacku_g.png",
+      "source_texture": "raw/textures/t_p01attacku_g.png",
+      "pak_asset": "enderlilies/content/_zenith/art/effects/textures/t_p01attacku_g.uasset",
+      "source_sha256": "a02d04e613b0b5d98891b2c82ec3566fec6384b07a947dc2ee6be5ee10b312bd",
+      "runtime_sha256": "a02d04e613b0b5d98891b2c82ec3566fec6384b07a947dc2ee6be5ee10b312bd",
+      "source_bytes": 36462,
+      "runtime_bytes": 36462,
+      "conversion": "source-extracted G8 mask PNG copied byte-for-byte",
+      "width": 512,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_has_transparency": true,
+      "alpha_extrema": [
+        0,
+        249
+      ]
+    },
+    {
+      "runtime_path": "fx/t_pointlight01.png",
+      "source_texture": "raw/textures/t_pointlight01.dds",
+      "pak_asset": "enderlilies/content/_zenith/art/effects/textures/t_pointlight01.uasset",
+      "source_sha256": "4031efc29e194f1804434f5c0b053ffd73405b5be910cec81f5a114ec52a8391",
+      "runtime_sha256": "db1388928e01bd6986eb513ab63060c96f2654acc0108c5dab45e532660cb98b",
+      "source_bytes": 32896,
+      "runtime_bytes": 10765,
+      "conversion": "DDS decode to RGBA without resizing or recoloring",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_has_transparency": false,
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    {
+      "runtime_path": "fx/t_ring02.png",
+      "source_texture": "raw/textures/t_ring02.png",
+      "pak_asset": "enderlilies/content/_zenith/art/effects/textures/t_ring02.uasset",
+      "source_sha256": "8d8e44965297956cbe6224de87dc77b12d64f18a9015621fd9766205f33f0dca",
+      "runtime_sha256": "8d8e44965297956cbe6224de87dc77b12d64f18a9015621fd9766205f33f0dca",
+      "source_bytes": 25380,
+      "runtime_bytes": 25380,
+      "conversion": "source-extracted G8 mask PNG copied byte-for-byte",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_has_transparency": true,
+      "alpha_extrema": [
+        0,
+        247
+      ]
+    },
+    {
+      "runtime_path": "fx/t_ring04.png",
+      "source_texture": "raw/textures/t_ring04.png",
+      "pak_asset": "enderlilies/content/_zenith/art/effects/textures/t_ring04.uasset",
+      "source_sha256": "fa34686b5ae71790dd33ac6d95008fb7e6873cc2c9f2c42d0c68bd8ed38b418b",
+      "runtime_sha256": "fa34686b5ae71790dd33ac6d95008fb7e6873cc2c9f2c42d0c68bd8ed38b418b",
+      "source_bytes": 42749,
+      "runtime_bytes": 42749,
+      "conversion": "source-extracted G8 mask PNG copied byte-for-byte",
+      "width": 256,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_has_transparency": true,
+      "alpha_extrema": [
+        0,
+        231
+      ]
+    },
+    {
+      "runtime_path": "fx/t_shine.png",
+      "source_texture": "raw/textures/t_shine.png",
+      "pak_asset": "enderlilies/content/_zenith/art/effects/textures/t_shine.uasset",
+      "source_sha256": "38fc75adcb276e24b37ac811099ec5fe0bc3b94071fa16aeb6caa744ce64f783",
+      "runtime_sha256": "38fc75adcb276e24b37ac811099ec5fe0bc3b94071fa16aeb6caa744ce64f783",
+      "source_bytes": 10817,
+      "runtime_bytes": 10817,
+      "conversion": "source-extracted G8 mask PNG copied byte-for-byte",
+      "width": 128,
+      "height": 256,
+      "mode": "RGBA",
+      "alpha_has_transparency": true,
+      "alpha_extrema": [
+        0,
+        188
+      ]
+    }
+  ],
+  "atlas_check": {
+    "page_reference": "s5020_Old_Sister.png",
+    "page_file_resolves": true,
+    "atlas_page_declared_dimensions": [
+      2048,
+      2048
+    ],
+    "source_imported_dimensions": [
+      2048,
+      2048
+    ],
+    "source_cooked_top_mip_dimensions": [
+      1024,
+      1024
+    ],
+    "runtime_png_dimensions": [
+      1024,
+      1024
+    ],
+    "atlas_region_count": 105,
+    "max_region_extent": [
+      1264,
+      1096
+    ],
+    "source_texture_asset": "enderlilies/content/_zenith/characters/s5020_oldersister/textures/s5020_old_sister.uasset",
+    "source_texture_sha256": "038bbc44e889f8e5c0baabfba989c13dd97049c1142c1818032c877383a2578b",
+    "note": "Kept original Spine atlas coordinates and imported page dimensions. The cooked top mip is 1024x1024 while original ImportedSize/atlas declaration is 2048x2048; this matches the existing staged character-asset convention in the mod."
+  },
+  "fx_groups": [
+    {
+      "effect": "PS_S5020_A",
+      "source_asset": "enderlilies/content/_zenith/art/effects/battle/ps_s5020_a.uasset",
+      "materials": [
+        "MI_Hahen102",
+        "MI_Hammer01",
+        "MI_Hammer02",
+        "MI_Hammer04",
+        "MI_Liquid",
+        "MI_Yugami100"
+      ]
+    },
+    {
+      "effect": "PS_S5020_B",
+      "source_asset": "enderlilies/content/_zenith/art/effects/battle/ps_s5020_b.uasset",
+      "materials": [
+        "MI_Hahen102",
+        "MI_Hammer02",
+        "MI_Hammer03",
+        "MI_Liquid",
+        "MI_Yugami100"
+      ]
+    },
+    {
+      "effect": "PS_S5020_Attack_SP_Intro",
+      "source_asset": "enderlilies/content/_zenith/art/effects/battle/ps_s5020_attack_sp_intro.uasset",
+      "materials": [
+        "MI_Charge04",
+        "MI_Charge05",
+        "MI_PointLight",
+        "MI_Ring_04"
+      ]
+    },
+    {
+      "effect": "PS_Charge01",
+      "source_asset": "enderlilies/content/_zenith/art/effects/gameplay/ps_charge01.uasset",
+      "materials": [
+        "MI_Dust",
+        "MI_Ring_03"
+      ]
+    },
+    {
+      "effect": "PS_Charge02",
+      "source_asset": "enderlilies/content/_zenith/art/effects/gameplay/ps_charge02.uasset",
+      "materials": [
+        "MI_Dust",
+        "MI_Ring_03"
+      ]
+    }
+  ],
+  "notes": [
+    "FX images are source texture payloads decoded to PNG for staging; DXT/G8 source dimensions preserved. BC5 maps retain source R/G channels; staged PNG sets B=0 and A=255 because BC5 has two channels.",
+    "Dummy placeholder textures were excluded; all non-dummy texture parameters referenced by the listed PS/MIs are included.",
+    "No code or project file was modified; this folder only stages source assets for the parent runtime integration."
+  ]
+}

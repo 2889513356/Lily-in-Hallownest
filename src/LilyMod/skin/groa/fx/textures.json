@@ -1,0 +1,42 @@
+[
+  {
+    "key": "t_ring",
+    "file": "t_ring.bin",
+    "width": 256,
+    "height": 256,
+    "mipCount": 1,
+    "format": "PF_G8",
+    "sha256": "0E86259EEE0ACEF24F4DF636423F85D251BADC5DFC289C9F96A7FC30D7160983",
+    "source": "enderlilies/content/_zenith/art/effects/textures/t_ring.uasset"
+  },
+  {
+    "key": "t_wind01",
+    "file": "t_wind01.bin",
+    "width": 512,
+    "height": 512,
+    "mipCount": 1,
+    "format": "PF_G8",
+    "sha256": "FB38479B2A18F8120CA441FA80087E4F394ED1FD5AA190FE990ED104154BEBB9",
+    "source": "enderlilies/content/_zenith/art/effects/textures/t_wind01.uasset"
+  },
+  {
+    "key": "t_hahen_g",
+    "file": "t_hahen_g.bin",
+    "width": 128,
+    "height": 128,
+    "mipCount": 8,
+    "format": "PF_G8",
+    "sha256": "068E4B4CF7B87D8C5B4B2E439EA3F7D51F32786B2C4E13E7CD35151C43ADF672",
+    "source": "enderlilies/content/_zenith/art/effects/textures/t_hahen_g.uasset"
+  },
+  {
+    "key": "t_liquid",
+    "file": "t_liquid.bin",
+    "width": 512,
+    "height": 512,
+    "mipCount": 1,
+    "format": "PF_G8",
+    "sha256": "BDBDA68181345CFA25D8C93039B8A5387B23B91FF137E2317E7F93806988EFA8",
+    "source": "enderlilies/content/_zenith/art/effects/textures/t_liquid.uasset"
+  }
+]

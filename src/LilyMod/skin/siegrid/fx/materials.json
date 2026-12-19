@@ -1,0 +1,2429 @@
+{
+  "schemaVersion": 1,
+  "materials": [
+    {
+      "key": "MI_Smoke64_A",
+      "source": "/Game/_Zenith/Art/Effects/Materials/MI_Smoke64_A.0",
+      "sourceJsonSha256": "19BDF29A91A9C2DE386BF6983186EF3AE5D81C8A96CA41F168FCF5661F9B9F8F",
+      "parent": {
+        "ObjectName": "Material'M_RGBA_Suv1'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_RGBA_Suv1.0"
+      },
+      "parentJsonSha256": "337CC14739740DB1484C79A9E035C22019E414B67D335E2799AAA73933BD285E",
+      "parameters": {
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Smoke64_A.0",
+          "kind": "instance-override"
+        },
+        "RGBA_Tex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Smoke64_A'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Smoke64_A.0"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Smoke64_A.0",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Smoke64_A.0",
+          "kind": "instance-override"
+        },
+        "TwoSided": {
+          "value": true,
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Smoke64_A.0",
+          "kind": "instance-override"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_RGBA_Suv1.0",
+          "kind": "master-serialized"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_RGBA_Suv1.0",
+          "kind": "omitted-native-default-unverified"
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Hammer02",
+      "source": "/Game/_Zenith/Art/Effects/Materials/MI_hammer02.0",
+      "sourceJsonSha256": "4107DABEE0A8EC9111386D4CACCC455A228D2A71832FB7403161E645854D9C15",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parentJsonSha256": "AC615182AABBAF6D2ECB66CB343A122C8F41CFC7AE23CDA9A57073CCC831CA25",
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_hammer02.0",
+          "kind": "instance-override"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_hammer02.0",
+          "kind": "instance-override"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_hammer02.0",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Hammer02'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Hammer02.0"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_hammer02.0",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Dissolve01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Dissolve01.0"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_hammer02.0",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_hammer02.0",
+          "kind": "instance-override"
+        },
+        "TwoSided": {
+          "value": true,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-serialized"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-serialized"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "omitted-native-default-unverified"
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Hammer03",
+      "source": "/Game/_Zenith/Art/Effects/Materials/MI_hammer03.0",
+      "sourceJsonSha256": "C74FE14FF04B644E009A5DBE2ACA0B26236D42E1DD69AFD05E9096076E461C7B",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parentJsonSha256": "AC615182AABBAF6D2ECB66CB343A122C8F41CFC7AE23CDA9A57073CCC831CA25",
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_hammer03.0",
+          "kind": "instance-override"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_hammer03.0",
+          "kind": "instance-override"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_hammer03.0",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Hammer03'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Hammer03.0"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_hammer03.0",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Noise100_Dis'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Noise100_Dis.0"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_hammer03.0",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_hammer03.0",
+          "kind": "instance-override"
+        },
+        "TwoSided": {
+          "value": true,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-serialized"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-serialized"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "omitted-native-default-unverified"
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Yugami100",
+      "source": "/Game/_Zenith/Art/Effects/Materials/MI_Yugami100.0",
+      "sourceJsonSha256": "4AE79A3D26CE440BFF0DA8CAE553E489EDB6DE84869C7C655B8AD998C6B40A64",
+      "parent": {
+        "ObjectName": "Material'M_Yugami100'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_Yugami100.0"
+      },
+      "parentJsonSha256": "F582FA28F7152C0A0EFE713C5AF90CE7077B70C9A4FD80F056C0414F48D25906",
+      "parameters": {
+        "RadialGradientMask": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Yugami100.0",
+          "kind": "instance-override"
+        },
+        "SpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Yugami100.0",
+          "kind": "instance-override"
+        },
+        "SpeedY": {
+          "type": "scalar",
+          "value": 0.1,
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Yugami100.0",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Yugami100.0",
+          "kind": "instance-override"
+        },
+        "NormalTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Noise512_N'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Noise512_N.0"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Yugami100.0",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Yugami100.0",
+          "kind": "instance-override"
+        },
+        "TwoSided": {
+          "value": true,
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Yugami100.0",
+          "kind": "instance-override"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Yugami100.0",
+          "kind": "instance-override"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_Yugami100.0",
+          "kind": "omitted-native-default-unverified"
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Liquid",
+      "source": "/Game/_Zenith/Art/Effects/Materials/MI_Liquid.0",
+      "sourceJsonSha256": "8E0655A5C96562EDFD59C057A21C50689BF12AC516D464ACF6EA9C7DD7DB8C4F",
+      "parent": {
+        "ObjectName": "Material'M_Grayscale_Suv1'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_Grayscale_Suv1.0"
+      },
+      "parentJsonSha256": "FA3B9F4E83F6473C6E713F5A05A8C02426A85ECE411C5F93DA91040E481EE154",
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_Grayscale_Suv1.0",
+          "kind": "master-default"
+        },
+        "NoParallax_ZOffset": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_Grayscale_Suv1.0",
+          "kind": "master-default"
+        },
+        "NoParallax_MovementFactor": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_Grayscale_Suv1.0",
+          "kind": "master-default"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Liquid.0",
+          "kind": "instance-override"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_Grayscale_Suv1.0",
+          "kind": "master-default"
+        },
+        "GrayScaleTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Liquid'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Liquid.0"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Liquid.0",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Liquid.0",
+          "kind": "instance-override"
+        },
+        "TwoSided": {
+          "value": null,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_Grayscale_Suv1.0",
+          "kind": "omitted-native-default-unverified"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Liquid.0",
+          "kind": "instance-override"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_Grayscale_Suv1.0",
+          "kind": "omitted-native-default-unverified"
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Hahen102",
+      "source": "/Game/_Zenith/Art/Effects/Materials/MI_Hahen102.0",
+      "sourceJsonSha256": "BCCD44F7F203F020887FFC1B191874201FA3EF31A2793D488D82889A9D1232B7",
+      "parent": {
+        "ObjectName": "Material'M_ColorMask'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0"
+      },
+      "parentJsonSha256": "546D4DE7CD26C2D9BD13703206FA993E4AC5BBF72935BF6300B6A5064588CD5D",
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0",
+          "kind": "master-default"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Hahen102.0",
+          "kind": "instance-override"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0",
+          "kind": "master-default"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Hahen_G'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Hahen_G.0"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Hahen102.0",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0",
+          "kind": "master-serialized"
+        },
+        "TwoSided": {
+          "value": null,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0",
+          "kind": "omitted-native-default-unverified"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0",
+          "kind": "master-serialized"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0",
+          "kind": "omitted-native-default-unverified"
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Hammer04",
+      "source": "/Game/_Zenith/Art/Effects/Materials/MI_hammer04.0",
+      "sourceJsonSha256": "9AFF6C837979D7E36CCB1D0DDC5700CC6A16878B1015108A33E7A7332108ABEB",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parentJsonSha256": "AC615182AABBAF6D2ECB66CB343A122C8F41CFC7AE23CDA9A57073CCC831CA25",
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_hammer04.0",
+          "kind": "instance-override"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_hammer04.0",
+          "kind": "instance-override"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_hammer04.0",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Hammer04'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Hammer04.0"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_hammer04.0",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Noise100_Dis'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Noise100_Dis.0"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_hammer04.0",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_hammer04.0",
+          "kind": "instance-override"
+        },
+        "TwoSided": {
+          "value": true,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-serialized"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-serialized"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "omitted-native-default-unverified"
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Impact01",
+      "source": "/Game/_Zenith/Art/Effects/Materials/MI_Impact01.0",
+      "sourceJsonSha256": "99CC9B82E97232D73857C55B75307CDD4BDF1C6D976BCD4F8A468F5D2DF2B6E5",
+      "parent": {
+        "ObjectName": "Material'M_ColorMask'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0"
+      },
+      "parentJsonSha256": "546D4DE7CD26C2D9BD13703206FA993E4AC5BBF72935BF6300B6A5064588CD5D",
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0",
+          "kind": "master-default"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Impact01.0",
+          "kind": "instance-override"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0",
+          "kind": "master-default"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Impact'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Impact.0"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Impact01.0",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Impact01.0",
+          "kind": "instance-override"
+        },
+        "TwoSided": {
+          "value": true,
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Impact01.0",
+          "kind": "instance-override"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Impact01.0",
+          "kind": "instance-override"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0",
+          "kind": "omitted-native-default-unverified"
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Return",
+      "source": "/Game/_Zenith/Art/Effects/Materials/MI_Return.0",
+      "sourceJsonSha256": "49CC1E55304C07CBD64ED61CF65760DAD18615F4966376786C0196B4C4AED015",
+      "parent": {
+        "ObjectName": "Material'M_ColorMask'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0"
+      },
+      "parentJsonSha256": "546D4DE7CD26C2D9BD13703206FA993E4AC5BBF72935BF6300B6A5064588CD5D",
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0",
+          "kind": "master-default"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Return.0",
+          "kind": "instance-override"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0",
+          "kind": "master-default"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Hahen_G'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Hahen_G.0"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Return.0",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Masked",
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Return.0",
+          "kind": "instance-override"
+        },
+        "TwoSided": {
+          "value": null,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0",
+          "kind": "omitted-native-default-unverified"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0",
+          "kind": "master-serialized"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0",
+          "kind": "omitted-native-default-unverified"
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_BallAdd",
+      "source": "/Game/_Zenith/Maps/AreaMaps/Fort/Effects/MI_BallAdd.0",
+      "sourceJsonSha256": "B2F3776B7333EF064A573E3DCE15E9114783295D549C0B78DACFEF36E278A47E",
+      "parent": {
+        "ObjectName": "Material'M_PMaru'",
+        "ObjectPath": "/Game/_Zenith/Maps/AreaMaps/Fort/Effects/M_PMaru.0"
+      },
+      "parentJsonSha256": "F4504736C392E3B8E1ACA1FD3C1CDD2CB4EEFF2B12B080F4C2C8C706D0EEB29A",
+      "parameters": {
+        "輪郭のハードさ": {
+          "type": "scalar",
+          "value": 2.0,
+          "source": "/Game/_Zenith/Maps/AreaMaps/Fort/Effects/M_PMaru.0",
+          "kind": "master-default"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Maps/AreaMaps/Fort/Effects/MI_BallAdd.0",
+          "kind": "instance-override"
+        },
+        "元の色": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "/Game/_Zenith/Maps/AreaMaps/Fort/Effects/M_PMaru.0",
+          "kind": "master-default"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Additive",
+          "source": "/Game/_Zenith/Maps/AreaMaps/Fort/Effects/MI_BallAdd.0",
+          "kind": "instance-override"
+        },
+        "TwoSided": {
+          "value": null,
+          "source": "/Game/_Zenith/Maps/AreaMaps/Fort/Effects/M_PMaru.0",
+          "kind": "omitted-native-default-unverified"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "source": "/Game/_Zenith/Maps/AreaMaps/Fort/Effects/M_PMaru.0",
+          "kind": "master-serialized"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "source": "/Game/_Zenith/Maps/AreaMaps/Fort/Effects/M_PMaru.0",
+          "kind": "omitted-native-default-unverified"
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_E5070_E",
+      "source": "/Game/_Zenith/Art/Effects/Materials/MI_E5070_E.0",
+      "sourceJsonSha256": "F2A687F5F082C32377988C9D52F0828B06AF8D3391BC02ABA19FD924A77609E9",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parentJsonSha256": "AC615182AABBAF6D2ECB66CB343A122C8F41CFC7AE23CDA9A57073CCC831CA25",
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_E5070_E.0",
+          "kind": "instance-override"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_E5070_E.0",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_E5070_01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_E5070_01.0"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_E5070_E.0",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Noise01_G'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Noise01_G.0"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_E5070_E.0",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_E5070_E.0",
+          "kind": "instance-override"
+        },
+        "TwoSided": {
+          "value": true,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-serialized"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "master-serialized"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0",
+          "kind": "omitted-native-default-unverified"
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Flash02",
+      "source": "/Game/_Zenith/Art/Effects/Materials/MI_Flash02.0",
+      "sourceJsonSha256": "A31D59280C7B909CB3A6A668F35F4BE98DED0D5CDCE9B0B57BFDAD9F375899E1",
+      "parent": {
+        "ObjectName": "Material'M_ColorMask'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0"
+      },
+      "parentJsonSha256": "546D4DE7CD26C2D9BD13703206FA993E4AC5BBF72935BF6300B6A5064588CD5D",
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Flash02.0",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Flash02.0",
+          "kind": "instance-override"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0",
+          "kind": "master-default"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Flash02'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Flash02.0"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Flash02.0",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Flash02.0",
+          "kind": "instance-override"
+        },
+        "TwoSided": {
+          "value": true,
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Flash02.0",
+          "kind": "instance-override"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "source": "/Game/_Zenith/Art/Effects/Materials/MI_Flash02.0",
+          "kind": "instance-override"
+        },
+        "OpacityMaskClipValue": {
+          "value": null,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0",
+          "kind": "omitted-native-default-unverified"
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Charge01",
+      "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge01.json",
+      "sourceJsonSha256": "2B8AED24636719D0BC9F52C479E3719BD4E7420FD90CEAAF23E02B47A4CDD0DB",
+      "parent": {
+        "ObjectName": "Material'M_Aura'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_Aura.0"
+      },
+      "parentJsonSha256": "434B1F2943895CF71FA03DAA6FB036636612C3AE5B2C7A029EA2E286434092FD",
+      "parameters": {
+        "DistortionAmount": {
+          "type": "scalar",
+          "value": 5.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge01.json",
+          "kind": "instance-override"
+        },
+        "SpeedY1": {
+          "type": "scalar",
+          "value": 0.4,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_Aura.0",
+          "kind": "master-cached-default"
+        },
+        "Radius": {
+          "type": "scalar",
+          "value": 0.25,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge01.json",
+          "kind": "instance-override"
+        },
+        "TileX": {
+          "type": "scalar",
+          "value": 2.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge01.json",
+          "kind": "instance-override"
+        },
+        "Hardness": {
+          "type": "scalar",
+          "value": 0.1,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge01.json",
+          "kind": "instance-override"
+        },
+        "SpeedX1": {
+          "type": "scalar",
+          "value": 0.05,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge01.json",
+          "kind": "instance-override"
+        },
+        "SpeedY2": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge01.json",
+          "kind": "instance-override"
+        },
+        "TileY": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge01.json",
+          "kind": "instance-override"
+        },
+        "SpeedX2": {
+          "type": "scalar",
+          "value": -0.1,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge01.json",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_BallSoft_G'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_BallSoft_G.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge01.json",
+          "kind": "instance-override"
+        },
+        "NomalTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Aura01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Aura01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge01.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge01.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Additive",
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge01.json",
+          "kind": "instance-override"
+        },
+        "TwoSided": {
+          "value": true,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge01.json",
+          "kind": "instance-override"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials-exact\\m_aura.json",
+          "kind": "master-property"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials-exact\\m_aura.json",
+          "kind": "omitted-native-default-unverified"
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Charge04",
+      "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge04.json",
+      "sourceJsonSha256": "44987BBB5241B59D01612BED56B9F833B8EF8D1B60107F78C62F338B6C35A2B2",
+      "parent": {
+        "ObjectName": "Material'M_Radial'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_Radial.0"
+      },
+      "parentJsonSha256": "ECB5942687A7CCAC0CCBCED016206BC7389C868DBC157CBD5AFB9BDEE0DAEB5A",
+      "parameters": {
+        "TexRotateSpeed": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge04.json",
+          "kind": "instance-override"
+        },
+        "TexPanSpeed": {
+          "type": "scalar",
+          "value": -0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge04.json",
+          "kind": "instance-override"
+        },
+        "MaskTileX": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_Radial.0",
+          "kind": "master-cached-default"
+        },
+        "Blur": {
+          "type": "scalar",
+          "value": 1.5,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge04.json",
+          "kind": "instance-override"
+        },
+        "NoiseTexScaleX": {
+          "type": "scalar",
+          "value": 5.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge04.json",
+          "kind": "instance-override"
+        },
+        "NoiseStrength": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge04.json",
+          "kind": "instance-override"
+        },
+        "NoiseTexScaleY": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_Radial.0",
+          "kind": "master-cached-default"
+        },
+        "NoiseRotateSpeed": {
+          "type": "scalar",
+          "value": 0.1,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge04.json",
+          "kind": "instance-override"
+        },
+        "TexScaleX": {
+          "type": "scalar",
+          "value": 5.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge04.json",
+          "kind": "instance-override"
+        },
+        "MaskSize": {
+          "type": "scalar",
+          "value": 5.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge04.json",
+          "kind": "instance-override"
+        },
+        "TexScaleY": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge04.json",
+          "kind": "instance-override"
+        },
+        "NoisePanSpeed": {
+          "type": "scalar",
+          "value": -2.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge04.json",
+          "kind": "instance-override"
+        },
+        "MaskTileY": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_Radial.0",
+          "kind": "master-cached-default"
+        },
+        "NomalNoiseTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Aura01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Aura01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge04.json",
+          "kind": "instance-override"
+        },
+        "Tex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Shine'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Shine.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge04.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge04.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials-exact\\m_radial.json",
+          "kind": "master-property"
+        },
+        "TwoSided": {
+          "value": false,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials-exact\\m_radial.json",
+          "kind": "omitted-native-default-unverified"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials-exact\\m_radial.json",
+          "kind": "master-property"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials-exact\\m_radial.json",
+          "kind": "omitted-native-default-unverified"
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Charge05",
+      "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge05.json",
+      "sourceJsonSha256": "40FA9F972901B97BEDC82DE41A7501CDE17DCCDDE628D59133E9CB36B71993F6",
+      "parent": {
+        "ObjectName": "Material'M_Radial'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_Radial.0"
+      },
+      "parentJsonSha256": "ECB5942687A7CCAC0CCBCED016206BC7389C868DBC157CBD5AFB9BDEE0DAEB5A",
+      "parameters": {
+        "TexRotateSpeed": {
+          "type": "scalar",
+          "value": 2.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "TexPanSpeed": {
+          "type": "scalar",
+          "value": -1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "MaskTileX": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_Radial.0",
+          "kind": "master-cached-default"
+        },
+        "Blur": {
+          "type": "scalar",
+          "value": 1.5,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "NoiseTexScaleX": {
+          "type": "scalar",
+          "value": 5.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "NoiseStrength": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "NoiseTexScaleY": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_Radial.0",
+          "kind": "master-cached-default"
+        },
+        "NoiseRotateSpeed": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "TexScaleX": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "MaskSize": {
+          "type": "scalar",
+          "value": 5.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "TexScaleY": {
+          "type": "scalar",
+          "value": 2.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "NoisePanSpeed": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "MaskTileY": {
+          "type": "scalar",
+          "value": 1.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_Radial.0",
+          "kind": "master-cached-default"
+        },
+        "NomalNoiseTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Aura01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Aura01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "Tex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_P01AttackU_G'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_P01AttackU_G.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge05.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials-exact\\m_radial.json",
+          "kind": "master-property"
+        },
+        "TwoSided": {
+          "value": true,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_charge05.json",
+          "kind": "instance-override"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials-exact\\m_radial.json",
+          "kind": "master-property"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials-exact\\m_radial.json",
+          "kind": "omitted-native-default-unverified"
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Ring",
+      "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_ring.json",
+      "sourceJsonSha256": "87C0D853E6ADEC4CD7B5FE385915C3D692E647765BA4320039A120159704042F",
+      "parent": {
+        "ObjectName": "Material'M_ColorMask'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0"
+      },
+      "parentJsonSha256": "546D4DE7CD26C2D9BD13703206FA993E4AC5BBF72935BF6300B6A5064588CD5D",
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0",
+          "kind": "master-cached-default"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0",
+          "kind": "master-cached-default"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Ring'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Ring.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_ring.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_ring.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Additive",
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_ring.json",
+          "kind": "instance-override"
+        },
+        "TwoSided": {
+          "value": true,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_ring.json",
+          "kind": "instance-override"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_ring.json",
+          "kind": "instance-override"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\material-parents-exact\\m_colormask.json",
+          "kind": "omitted-native-default-unverified"
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Ring_04",
+      "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_ring_04.json",
+      "sourceJsonSha256": "430A6B6E81880191A7A4665527CD2C7DF9C4A6B58F924715C8A43E0CF6261B88",
+      "parent": {
+        "ObjectName": "Material'M_ColorMask'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0"
+      },
+      "parentJsonSha256": "546D4DE7CD26C2D9BD13703206FA993E4AC5BBF72935BF6300B6A5064588CD5D",
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_ring_04.json",
+          "kind": "instance-override"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_ring_04.json",
+          "kind": "instance-override"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Ring04'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Ring04.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_ring_04.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_ring_04.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_ring_04.json",
+          "kind": "instance-override"
+        },
+        "TwoSided": {
+          "value": true,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_ring_04.json",
+          "kind": "instance-override"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_ring_04.json",
+          "kind": "instance-override"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\material-parents-exact\\m_colormask.json",
+          "kind": "omitted-native-default-unverified"
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Pray",
+      "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_pray.json",
+      "sourceJsonSha256": "005DC96C0C4853FC700BC7D408947FDAEFCBF9A306BF1583B6A99B121737DBF8",
+      "parent": {
+        "ObjectName": "Material'M_ColorMask'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0"
+      },
+      "parentJsonSha256": "546D4DE7CD26C2D9BD13703206FA993E4AC5BBF72935BF6300B6A5064588CD5D",
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0",
+          "kind": "master-cached-default"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0",
+          "kind": "master-cached-default"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Pray'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Pray.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_pray.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_pray.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_pray.json",
+          "kind": "instance-override"
+        },
+        "TwoSided": {
+          "value": true,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_pray.json",
+          "kind": "instance-override"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials\\mi_pray.json",
+          "kind": "instance-override"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\material-parents-exact\\m_colormask.json",
+          "kind": "omitted-native-default-unverified"
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_PointLight",
+      "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials-exact\\mi_pointlight.json",
+      "sourceJsonSha256": "69B061D5250F878582A7F839ABFE1C978A03FD72F1D6339D655AF29BBB77D682",
+      "parent": {
+        "ObjectName": "Material'M_ColorMask'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0"
+      },
+      "parentJsonSha256": "546D4DE7CD26C2D9BD13703206FA993E4AC5BBF72935BF6300B6A5064588CD5D",
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 50.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials-exact\\mi_pointlight.json",
+          "kind": "instance-override"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0",
+          "kind": "master-cached-default"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_PointLight01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_PointLight01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials-exact\\mi_pointlight.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials-exact\\mi_pointlight.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent",
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials-exact\\mi_pointlight.json",
+          "kind": "instance-override"
+        },
+        "TwoSided": {
+          "value": true,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials-exact\\mi_pointlight.json",
+          "kind": "instance-override"
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit",
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\gerrod\\special-materials-exact\\mi_pointlight.json",
+          "kind": "instance-override"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\material-parents-exact\\m_colormask.json",
+          "kind": "omitted-native-default-unverified"
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Hammer01",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\mi_hammer01.json",
+          "kind": "instance-override"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\mi_hammer01.json",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Hammer01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Hammer01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\mi_hammer01.json",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Noise100_Dis'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Noise100_Dis.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\mi_hammer01.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\mi_hammer01.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Flame01",
+      "parent": {
+        "ObjectName": "Material'M_Grayscale_Suv1'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_Grayscale_Suv1.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\m_grayscale_suv1.json",
+          "kind": "master-cached-default"
+        },
+        "NoParallax_ZOffset": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\m_grayscale_suv1.json",
+          "kind": "master-cached-default"
+        },
+        "NoParallax_MovementFactor": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\m_grayscale_suv1.json",
+          "kind": "master-cached-default"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\m_grayscale_suv1.json",
+          "kind": "master-cached-default"
+        },
+        "GrayScaleTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Flame01'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Flame01.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\mi_flame01.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\mi_flame01.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": false
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_E2002_A_02",
+      "parent": {
+        "ObjectName": "Material'M_ColorMask'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_ColorMask.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\m_colormask.json",
+          "kind": "master-cached-default"
+        },
+        "BaseColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\m_colormask.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_S5000_A_G'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_S5000_A_G.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\mi_e2002_a_02.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\mi_e2002_a_02.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    },
+    {
+      "key": "MI_Sword05",
+      "parent": {
+        "ObjectName": "Material'M_AtkBase'",
+        "ObjectPath": "/Game/_Zenith/Art/Effects/Materials/M_AtkBase.0"
+      },
+      "parameters": {
+        "DepthFade": {
+          "type": "scalar",
+          "value": 10.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\mi_sword05.json",
+          "kind": "instance-override"
+        },
+        "DistortionIntensity": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedX": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "MaskTexRotate": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "NoiseSpeedY": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "EdgeColor": {
+          "type": "vector",
+          "value": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\mi_sword05.json",
+          "kind": "instance-override"
+        },
+        "MaskTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Sword05'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Sword05.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\mi_sword05.json",
+          "kind": "instance-override"
+        },
+        "NoiseTex_G": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_DummyRGBA8888'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_DummyRGBA8888.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\m_atkbase.json",
+          "kind": "master-cached-default"
+        },
+        "DisolveTex": {
+          "type": "texture",
+          "value": {
+            "ObjectName": "Texture2D'T_Noise100_Dis'",
+            "ObjectPath": "/Game/_Zenith/Art/Effects/Textures/T_Noise100_Dis.0"
+          },
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\mi_sword05.json",
+          "kind": "instance-override"
+        },
+        "RefractionDepthBias": {
+          "type": "scalar",
+          "value": 0.0,
+          "source": "C:\\Users\\29144\\Documents\\Codex\\2026-12-04\\new-chat-4\\work\\el-followups-20261205\\siegrid\\resources\\mi_sword05.json",
+          "kind": "instance-override"
+        }
+      },
+      "base": {
+        "BlendMode": {
+          "value": "BLEND_Translucent"
+        },
+        "TwoSided": {
+          "value": true
+        },
+        "ShadingModel": {
+          "value": "MSM_Unlit"
+        },
+        "OpacityMaskClipValue": {
+          "value": 0.3333
+        }
+      },
+      "pixelParityProven": false
+    }
+  ],
+  "limits": [
+    "Parameter inheritance is resource evidence, not proof of pixel equations.",
+    "Omitted override flags are false; serialized TwoSided without bOverride_TwoSided does not override parent.",
+    "Omitted native defaults remain null pending original runtime proof.",
+    "M_PMaru Fort includes emulated fog. MI_Return is masked. MI_Yugami100 needs distortion accumulation."
+  ],
+  "textures": [
+    {
+      "key": "t_hammer02",
+      "file": "t_hammer02.bin",
+      "width": 512,
+      "height": 256,
+      "mipCount": 1,
+      "format": "PF_G8",
+      "sha256": "002482195C7F1910AEC1D3E97095F70654B6682CF79DD8203F98A6A857D2244A",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_hammer02.uasset",
+      "sRGB": false,
+      "samplingAssumptions": "Absent SRGB uses conventional UE true CDO default. Repeat and bilinear are pending native sampler capture."
+    },
+    {
+      "key": "t_hammer03",
+      "file": "t_hammer03.bin",
+      "width": 512,
+      "height": 256,
+      "mipCount": 1,
+      "format": "PF_G8",
+      "sha256": "3421B14D306947C9D178D29EBFBCB8810F18A406CAEC0C7769205359372601CD",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_hammer03.uasset",
+      "sRGB": false,
+      "samplingAssumptions": "Absent SRGB uses conventional UE true CDO default. Repeat and bilinear are pending native sampler capture."
+    },
+    {
+      "key": "t_hammer04",
+      "file": "t_hammer04.bin",
+      "width": 512,
+      "height": 256,
+      "mipCount": 1,
+      "format": "PF_G8",
+      "sha256": "B79B082F3AB8F8CBE1B5294C2A11AE10B05FEA83EFB329F16E2AE5831944AF13",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_hammer04.uasset",
+      "sRGB": false,
+      "samplingAssumptions": "Absent SRGB uses conventional UE true CDO default. Repeat and bilinear are pending native sampler capture."
+    },
+    {
+      "key": "t_dissolve01",
+      "file": "t_dissolve01.bin",
+      "width": 64,
+      "height": 64,
+      "mipCount": 1,
+      "format": "PF_G8",
+      "sha256": "641D6C28797642C31FE4F2566D84A253CEC4FAFE43309E391A870D31979FF747",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_dissolve01.uasset",
+      "sRGB": false,
+      "samplingAssumptions": "Absent SRGB uses conventional UE true CDO default. Repeat and bilinear are pending native sampler capture."
+    },
+    {
+      "key": "t_noise01_g",
+      "file": "t_noise01_g.bin",
+      "width": 128,
+      "height": 128,
+      "mipCount": 1,
+      "format": "PF_G8",
+      "sha256": "B584330B16B9D650E0DE06F49A1FD264E196C02540FA03AC3F8320FB50C1E6C3",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_noise01_g.uasset",
+      "sRGB": false,
+      "samplingAssumptions": "Absent SRGB uses conventional UE true CDO default. Repeat and bilinear are pending native sampler capture."
+    },
+    {
+      "key": "t_e5070_01",
+      "file": "t_e5070_01.bin",
+      "width": 128,
+      "height": 512,
+      "mipCount": 1,
+      "format": "PF_G8",
+      "sha256": "13B26F9D5E3147BE002C21FD6DAE9B261C3D13E0D0F4ED6C03C9A5B1A20FB6B1",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_e5070_01.uasset",
+      "sRGB": false,
+      "samplingAssumptions": "Absent SRGB uses conventional UE true CDO default. Repeat and bilinear are pending native sampler capture."
+    },
+    {
+      "key": "t_hahen_g",
+      "file": "t_hahen_g.bin",
+      "width": 128,
+      "height": 128,
+      "mipCount": 8,
+      "format": "PF_G8",
+      "sha256": "068E4B4CF7B87D8C5B4B2E439EA3F7D51F32786B2C4E13E7CD35151C43ADF672",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_hahen_g.uasset",
+      "sRGB": false,
+      "samplingAssumptions": "Absent SRGB uses conventional UE true CDO default. Repeat and bilinear are pending native sampler capture."
+    },
+    {
+      "key": "t_liquid",
+      "file": "t_liquid.bin",
+      "width": 512,
+      "height": 512,
+      "mipCount": 1,
+      "format": "PF_G8",
+      "sha256": "BDBDA68181345CFA25D8C93039B8A5387B23B91FF137E2317E7F93806988EFA8",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_liquid.uasset",
+      "sRGB": false,
+      "samplingAssumptions": "Absent SRGB uses conventional UE true CDO default. Repeat and bilinear are pending native sampler capture."
+    },
+    {
+      "key": "t_smoke64_a",
+      "file": "t_smoke64_a.bin",
+      "width": 512,
+      "height": 512,
+      "mipCount": 1,
+      "format": "PF_DXT5",
+      "sha256": "A7B6E6C900BD0825663F80133E69ED3CA7276AA8D5D6830E1B9BC912F8ED0CA6",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_smoke64_a.uasset",
+      "sRGB": true,
+      "samplingAssumptions": "Absent SRGB uses conventional UE true CDO default. Repeat and bilinear are pending native sampler capture."
+    },
+    {
+      "key": "t_impact",
+      "file": "t_impact.bin",
+      "width": 256,
+      "height": 512,
+      "mipCount": 1,
+      "format": "PF_G8",
+      "sha256": "B7114AE31E5E32A5E8B5754AEBBF4299CB2C43B9E579CC1819E9235ACC9ECF0F",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_impact.uasset",
+      "sRGB": false,
+      "samplingAssumptions": "Absent SRGB uses conventional UE true CDO default. Repeat and bilinear are pending native sampler capture."
+    },
+    {
+      "key": "t_flash02",
+      "file": "t_flash02.bin",
+      "width": 128,
+      "height": 256,
+      "mipCount": 1,
+      "format": "PF_G8",
+      "sha256": "2508B201B58E9AE874A515079932CF8A0B78BB116E7C3B41ECEDC39F6FE49087",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_flash02.uasset",
+      "sRGB": false,
+      "samplingAssumptions": "Absent SRGB uses conventional UE true CDO default. Repeat and bilinear are pending native sampler capture."
+    },
+    {
+      "key": "t_noise512_n",
+      "file": "t_noise512_n.bin",
+      "width": 512,
+      "height": 512,
+      "mipCount": 10,
+      "format": "PF_BC5",
+      "sha256": "52EFFF6F827514BBE82771020D39E98A8CB1706C49DC38659E29AE6861C22ACE",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_noise512_n.uasset",
+      "sRGB": false,
+      "samplingAssumptions": "Absent SRGB uses conventional UE true CDO default. Repeat and bilinear are pending native sampler capture."
+    },
+    {
+      "key": "t_ring",
+      "file": "textures/t_ring.bin",
+      "width": 256,
+      "height": 256,
+      "mipCount": 1,
+      "format": "PF_G8",
+      "sha256": "0E86259EEE0ACEF24F4DF636423F85D251BADC5DFC289C9F96A7FC30D7160983",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_ring.uasset",
+      "sRGB": false,
+      "samplingEvidence": "SRGB serialized",
+      "sourceTextureProperties": {
+        "ImportedSize": {
+          "X": 256,
+          "Y": 256
+        },
+        "LightingGuid": "A5FA27C2-4BE70182-C834A0A9-5F1EACA3",
+        "CompressionSettings": "TC_Grayscale",
+        "LODGroup": "TEXTUREGROUP_Effects",
+        "SRGB": false
+      }
+    },
+    {
+      "key": "t_ring04",
+      "file": "textures/t_ring04.bin",
+      "width": 256,
+      "height": 256,
+      "mipCount": 1,
+      "format": "PF_G8",
+      "sha256": "4AFCCB95356DE88C8A931EEBD82DF4C54DAB6868F9A4BA73CD79CF8FE6AA72F2",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_ring04.uasset",
+      "sRGB": false,
+      "samplingEvidence": "SRGB serialized",
+      "sourceTextureProperties": {
+        "ImportedSize": {
+          "X": 256,
+          "Y": 256
+        },
+        "LightingGuid": "3D48AE64-48DC9D43-DE26F3B2-26C03A59",
+        "CompressionSettings": "TC_Grayscale",
+        "LODGroup": "TEXTUREGROUP_Effects",
+        "SRGB": false
+      }
+    },
+    {
+      "key": "t_pray",
+      "file": "textures/t_pray.bin",
+      "width": 128,
+      "height": 128,
+      "mipCount": 1,
+      "format": "PF_G8",
+      "sha256": "6ED19418399F4453446B87D144D3ED1ACC8BAD41D181586E8DE39DEBB8441C51",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_pray.uasset",
+      "sRGB": false,
+      "samplingEvidence": "SRGB serialized",
+      "sourceTextureProperties": {
+        "ImportedSize": {
+          "X": 128,
+          "Y": 128
+        },
+        "LightingGuid": "C0C5068D-4921077A-92DA7484-874AE6F6",
+        "CompressionSettings": "TC_Grayscale",
+        "LODGroup": "TEXTUREGROUP_Effects",
+        "SRGB": false
+      }
+    },
+    {
+      "key": "t_pointlight01",
+      "file": "textures/t_pointlight01.bin",
+      "width": 256,
+      "height": 256,
+      "mipCount": 1,
+      "format": "PF_DXT1",
+      "sha256": "5427B11F115C8C92E172FEED262F0A2885B241180FC263C65C8A224097B9785E",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_pointlight01.uasset",
+      "sRGB": true,
+      "samplingEvidence": "SRGB omitted default true; sampler/group defaults unproven",
+      "sourceTextureProperties": {
+        "ImportedSize": {
+          "X": 256,
+          "Y": 256
+        },
+        "LightingGuid": "F6C8086E-4910DDB4-4965C3BC-6F0017B9"
+      }
+    },
+    {
+      "key": "t_aura01",
+      "file": "textures/t_aura01.bin",
+      "width": 128,
+      "height": 128,
+      "mipCount": 1,
+      "format": "PF_BC5",
+      "sha256": "184BD4C72AE152C6FDA22AFDEF63355AA0966D9A65F859B1BC76B022137B4E35",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_aura01.uasset",
+      "sRGB": false,
+      "samplingEvidence": "SRGB serialized",
+      "sourceTextureProperties": {
+        "ImportedSize": {
+          "X": 128,
+          "Y": 128
+        },
+        "LightingGuid": "28A3409A-49F0F341-D8EC97BB-152D034C",
+        "CompressionSettings": "TC_Normalmap",
+        "LODGroup": "TEXTUREGROUP_Effects",
+        "SRGB": false
+      }
+    },
+    {
+      "key": "t_ballsoft_g",
+      "file": "textures/t_ballsoft_g.bin",
+      "width": 64,
+      "height": 64,
+      "mipCount": 1,
+      "format": "PF_G8",
+      "sha256": "FD9B61EE6D364D09DB49189ADC1EAEDBEDE976E602706201EBA44B2F43308FBB",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_ballsoft_g.uasset",
+      "sRGB": false,
+      "samplingEvidence": "SRGB serialized",
+      "sourceTextureProperties": {
+        "ImportedSize": {
+          "X": 64,
+          "Y": 64
+        },
+        "LightingGuid": "05BEE6DC-4CE396B4-995180A0-DD410B9D",
+        "CompressionSettings": "TC_Grayscale",
+        "SRGB": false
+      }
+    },
+    {
+      "key": "t_shine",
+      "file": "textures/t_shine.bin",
+      "width": 128,
+      "height": 256,
+      "mipCount": 1,
+      "format": "PF_G8",
+      "sha256": "FC934CA40AA78829A47A90F5390213AC25B67657067421F2E9A6E66E4AD5BD6F",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_shine.uasset",
+      "sRGB": false,
+      "samplingEvidence": "SRGB serialized",
+      "sourceTextureProperties": {
+        "ImportedSize": {
+          "X": 128,
+          "Y": 256
+        },
+        "LightingGuid": "0F696987-456B3EC4-BA9B18B3-20EEA354",
+        "CompressionSettings": "TC_Grayscale",
+        "LODGroup": "TEXTUREGROUP_Effects",
+        "SRGB": false
+      }
+    },
+    {
+      "key": "t_p01attacku_g",
+      "file": "textures/t_p01attacku_g.bin",
+      "width": 512,
+      "height": 256,
+      "mipCount": 1,
+      "format": "PF_G8",
+      "sha256": "91C3EB06AC33A742B3ACF24B98B9DF018E1D30E61F883023481CFFCF89B1CE2C",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_p01attacku_g.uasset",
+      "sRGB": false,
+      "samplingEvidence": "SRGB serialized",
+      "sourceTextureProperties": {
+        "ImportedSize": {
+          "X": 512,
+          "Y": 256
+        },
+        "LightingGuid": "99BBCC1E-44DC234C-2C56C58C-8B84914D",
+        "CompressionSettings": "TC_Grayscale",
+        "SRGB": false
+      }
+    },
+    {
+      "key": "t_noise100_dis",
+      "file": "textures/t_noise100_dis.bin",
+      "width": 128,
+      "height": 128,
+      "mipCount": 1,
+      "format": "PF_B8G8R8A8",
+      "sha256": "477644FB459B65625C5C6BB267C834AF8CA8B63B48FFCA0295BC5578C7735932",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_noise100_dis.uasset",
+      "sRGB": false
+    },
+    {
+      "key": "t_hammer01",
+      "file": "textures/t_hammer01.bin",
+      "width": 512,
+      "height": 256,
+      "mipCount": 1,
+      "format": "PF_G8",
+      "sha256": "3BB64E75D534521A85F5115C00490A60E353F91DDE46EE70DCE26698DEE7C74F",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_hammer01.uasset",
+      "sRGB": false
+    },
+    {
+      "key": "t_dummyrgba8888",
+      "file": "textures/t_dummyrgba8888.bin",
+      "width": 4,
+      "height": 4,
+      "mipCount": 1,
+      "format": "PF_DXT5",
+      "sha256": "2C196E395BE31C581C1DE27927B4A371D5C6888F7959244B59784DBE23DBDA6C",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_dummyrgba8888.uasset",
+      "sRGB": true
+    },
+    {
+      "key": "t_flame01",
+      "file": "textures/t_flame01.bin",
+      "width": 512,
+      "height": 512,
+      "mipCount": 1,
+      "format": "PF_G8",
+      "sha256": "5EEB690E687381680EA6434FAB2ECB696B955FC70DB6E0B5098523574A0F0E68",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_flame01.uasset",
+      "sRGB": false
+    },
+    {
+      "key": "t_dummygrayscale",
+      "file": "textures/t_dummygrayscale.bin",
+      "width": 4,
+      "height": 4,
+      "mipCount": 1,
+      "format": "PF_G8",
+      "sha256": "5AC6A5945F16500911219129984BA8B387A06F24FE383CE4E81A73294065461B",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_dummygrayscale.uasset",
+      "sRGB": false
+    },
+    {
+      "key": "t_s5000_a_g",
+      "file": "textures/t_s5000_a_g.bin",
+      "width": 512,
+      "height": 128,
+      "mipCount": 1,
+      "format": "PF_G8",
+      "sha256": "36B1DDFC0E5E01F029773238817732F9FEE81DE58DBC9080AFD22B71F69A4ECA",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_s5000_a_g.uasset",
+      "sRGB": false
+    },
+    {
+      "key": "t_sword05",
+      "file": "textures/t_sword05.bin",
+      "width": 256,
+      "height": 128,
+      "mipCount": 1,
+      "format": "PF_G8",
+      "sha256": "71FA3A04207510201E096A6DA61ABDD104E4D16CEE0040C256A955A3782FF583",
+      "source": "enderlilies/content/_zenith/art/effects/textures/t_sword05.uasset",
+      "sRGB": false
+    }
+  ]
+}
