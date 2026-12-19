@@ -76,11 +76,8 @@ namespace LilyMod
             bool dealt=target==null || target.hp<before;
             if(!dealt)return false;
             if(target!=null){contact.LastSuccessfulToken=token;Launch(target,impact,unit,face);}
-            if(impact.HitStopSeconds>0f)
-            {
-                var gm=GameManager.UnsafeInstance;
-                if(gm!=null&&!gm.isPaused){gm.StartCoroutine(gm.FreezeMoment(0f,impact.HitStopSeconds,0f,0f));ModLog.Info($"Silva hitstop seconds={impact.HitStopSeconds:F3}");}
-            }
+            if(impact.HitStopSeconds>0f && SpiritHitStop.TryBegin(impact.HitStopSeconds))
+                ModLog.Info($"Silva hitstop seconds={impact.HitStopSeconds:F3}");
             return true;
         }
         static void Launch(HealthManager target,SilvaImpactData impact,float unit,int face)

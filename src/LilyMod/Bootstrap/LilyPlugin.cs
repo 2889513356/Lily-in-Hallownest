@@ -214,6 +214,7 @@ namespace LilyMod
             SpiritBindings.Install();
             go.AddComponent<SpiritBindings>();
             go.AddComponent<MenuCursor>();
+            go.AddComponent<SpiritHitStop>();
             go.AddComponent<LilyVitals>();
             go.AddComponent<LilyLoadRecovery>();
             go.AddComponent<LilyLoader>();

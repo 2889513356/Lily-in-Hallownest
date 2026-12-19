@@ -9,6 +9,7 @@ namespace LilyMod
         {
             CleanupSequence.Run(new[]
             {
+                new KeyValuePair<string, Action>("SpiritHitStop.Shutdown", SpiritHitStop.Shutdown),
                 new KeyValuePair<string, Action>("LilyDashEffects.Release", () => LilyDashEffects.Release()),
                 new KeyValuePair<string, Action>("ArcherImpactAudio.Release", () => ArcherImpactAudio.Release()),
                 new KeyValuePair<string, Action>("ShadowSourceFx.Release", () => ShadowSourceFx.Release()),

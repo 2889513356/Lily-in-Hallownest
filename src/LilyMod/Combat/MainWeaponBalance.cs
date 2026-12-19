@@ -19,9 +19,12 @@ namespace LilyMod {
   static ConditionalWeakTable<object,Budget> budgets=new ConditionalWeakTable<object,Budget>();
   sealed class HitFrame {
    internal HitFrame Prior;internal bool Managed,Knight,SoulRequested,Rewarded;internal int Before,EnemyType;
+   internal HealthManager Target;
    internal object Owner,Token;internal MainWeaponProfile Profile;
   }
   static HitFrame current;
+  // EnemyDeathEffects runs inside Hit after Die has marked this target dead.
+  internal static bool InEnemyDeath => current?.Target != null && current.Target.isDead;
   internal static int SuccessfulHits {get;private set;}
   internal static int AwardedSoul {get;private set;}
   internal static MainWeaponProfile KnightProfile(string clip){
@@ -51,7 +54,7 @@ namespace LilyMod {
   static void BeforeHit(HealthManager __instance,ref HitInstance __0,out HitFrame __state){
    __state=new HitFrame{Prior=current};current=__state;
    if(!LilyVitals.Active||__instance==null||__instance.isDead||__instance.hp<=0||__0.DamageDealt<=0||__0.Source==null||PlayerData.instance==null)return;
-   var f=__state;var knight=AttackPatch.ResolveKnightSource(__0.Source);
+   var f=__state;f.Target=__instance;var knight=AttackPatch.ResolveKnightSource(__0.Source);
    if(knight!=null){
     f.Knight=true;f.Profile=KnightProfile((string)KnightClip.GetValue(knight));f.Owner=knight;f.Token=knight.StrikeGeneration;
     // Keep the game's native hit (including charms) untouched on the first four swings.

@@ -579,8 +579,8 @@ namespace LilyMod
         }
 
         /// <summary>
-        /// 在游戏读完输入之后执行：出招窗口内把方向输入压成 0。
-        /// 这样整个挥砍和后摇期间玩家都动不了，连击不会被"走开"打断。
+        /// 在游戏读完输入之后执行：普通出招窗口内把方向输入压成 0。
+        /// 空中下劈保留横向输入，维持游戏原生的 pogo 位移。
         /// </summary>
         public static void LockMovePostfix(object __instance)
         {
@@ -601,7 +601,7 @@ namespace LilyMod
                 SetHover(__instance, hover);
                 if (lily.ApplyKnightPhysics(__instance))
                 { RawMoveInput = ReadFloat(_fMoveInput, __instance); Set(_fMoveInput, __instance, 0f); return; }
-                if (lily.SpiritUnavailable || (!lily.AttackWindowActive && !spiritLock && !hover))
+                if (lily.SpiritUnavailable || (!lily.AttackMoveLocked && !spiritLock && !hover))
                 { RawMoveInput = ReadFloat(_fMoveInput, __instance); return; }
                 if(spiritLock && _rbComp!=null && _piVelocity!=null)
                 {

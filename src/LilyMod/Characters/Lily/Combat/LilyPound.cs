@@ -15,7 +15,7 @@ namespace LilyMod
         const string PoundFall = "ATTACKS/attack_pound_fall_loop";
         const string PoundLand = "ATTACKS/attack_pound_landing";
         const string GiantPound = "s5050_Giant/attack_pound_";
-        const int PoundTerrain = 1 << 8, PoundEnemies = 1 << 11;
+        const int PoundTerrain = 1 << 8, PoundTargets = (1 << 11) | (1 << SpiritSceneContacts.GrubBottleLayer);
         // Host mapping, also used to calibrate Eleine's world travel. The original
         // geometry and speed below are kept in source cm before conversion.
         const float PoundWorldUnits = 0.021f;
@@ -235,6 +235,7 @@ namespace LilyMod
             if (_poundSpirit == null) _poundSpirit = PoundSpiritActor.Create(gameObject);
             _poundLandVisual = _poundResumeLilyPose = false;
             if (_poundSpirit != null) _poundSpirit.Hide();
+            SpiritSceneContacts.BeginAttack(this);
             _poundFallHits.Clear();
             _poundLandHits.Clear();
             _poundFace = SpiritFacing;
@@ -418,7 +419,7 @@ namespace LilyMod
             // Sweep only the distance already travelled by the real collider.
             Vector2 size = new Vector2(200f, 100f) * PoundWorldUnits;
             Vector2 motion = feet - _poundLastFeet;
-            var filter = PoundFilter(PoundEnemies, true);
+            var filter = PoundFilter(PoundTargets, true);
             if (_poundDroveDive && motion.sqrMagnitude > 0.000001f)
             {
                 Physics2D.BoxCast(_poundLastFeet, size, 0f, motion.normalized, filter, _poundSweeps, motion.magnitude);
@@ -444,7 +445,7 @@ namespace LilyMod
             Vector2 ground = _poundLandingAnchor;
             Vector2 center = ground + new Vector2(50f * _poundFace, 150f) * PoundWorldUnits;
             Vector2 size = new Vector2(LilyPoundTimeline.GroundWidth(level), 300f) * PoundWorldUnits;
-            Physics2D.OverlapBox(center, size, 0f, PoundFilter(PoundEnemies, true), _poundOverlaps);
+            Physics2D.OverlapBox(center, size, 0f, PoundFilter(PoundTargets, true), _poundOverlaps);
             foreach (var hit in _poundOverlaps)
             {
                 if (!PoundActive) return;
@@ -455,6 +456,7 @@ namespace LilyMod
 
         void HitPoundTarget(Collider2D hit, Vector2 origin, float rate, HashSet<HealthManager> hits)
         {
+            if (SpiritSceneContacts.TryHitGrubBottle(this, hit, origin)) return;
             var enemy = EleineBolt.ResolveDamageTarget(hit);
             if (enemy == null || enemy.IsInvincible || hits.Contains(enemy) || PlayerData.instance == null) return;
             Vector2 edge = hit.ClosestPoint(origin);

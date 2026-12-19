@@ -82,7 +82,7 @@ namespace LilyMod
             }
         }
         /// <summary>
-        /// 是否禁止移动。覆盖三段：
+        /// 攻击窗口供出招判定使用，覆盖三段：
         ///   出招窗口（挥砍+后摇）→ 收招禁刀期 → 窗口结束后的 LockTail 尾巴。
         /// 加上尾巴是为了让"连续挥砍之间"也不能行动。
         /// </summary>
@@ -97,6 +97,9 @@ namespace LilyMod
                 return false;
             }
         }
+        // 下劈结束后 LockTail 可能仍在计时。整个窗口都保留原生移动和反弹。
+        internal bool AttackMoveLocked => !_attackIsPogo && AttackWindowActive;
+
         /// <summary>当前这一刀的时长（供 Harmony 改写游戏出刀）。</summary>
         public float CurrentAttackDuration { get { return _attackTotal > 0.05f ? _attackTotal : LilyPlugin.AttackDuration; } }
         /// <summary>骑士挥砍本身的时长（不含起手延迟）。</summary>
@@ -1274,9 +1277,9 @@ namespace LilyMod
             // 每帧显式设定，避免攻击/起跳的加速残留到待机（否则待机会抽动）
             _state.TimeScale = speed;
 
-            // 出招期间锁移动：按 EL 的规则，攻击时必须站定。
+            // 普通出招期间锁移动。下劈保留原生横向控制。
             // 只压 move_input，不动游戏自己的计时。
-            if (AttackWindowActive && _fiMoveInput != null)
+            if (AttackMoveLocked && _fiMoveInput != null)
             {
                 try { _fiMoveInput.SetValue(Obj(), 0f); } catch { }
             }

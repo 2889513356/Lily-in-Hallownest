@@ -78,16 +78,11 @@ namespace LilyMod
             // hit do not create a stop. A native lethal hit may destroy the target.
             if (knight == null || __state.Health <= 0 || (__instance != null && __instance.hp >= __state.Health)) return;
             if (stopped.TryGetValue(knight, out int generation) && generation == __state.Generation) return;
-            var gm = GameManager.UnsafeInstance;
-            if (gm == null || gm.isPaused) return;
+            if (!SpiritHitStop.TryBegin(HitStopSeconds)) return;
             stopped[knight] = __state.Generation;
             stale.Clear();
             foreach (var pair in stopped) if (pair.Key == null) stale.Add(pair.Key);
             foreach (var key in stale) stopped.Remove(key);
-            // Use the host's existing freeze coroutine (as Silva does), rather than
-            // writing Time.timeScale or restoring another skill's clock ourselves.
-            // One stop per strike also prevents multi-collider/group contacts stacking.
-            gm.StartCoroutine(gm.FreezeMoment(0f, HitStopSeconds, 0f, 0f));
             HitStopCount++;
             ModLog.Info($"Knight impact hitstop generation={__state.Generation} seconds={HitStopSeconds:F3} hp={__state.Health}->{(__instance != null ? __instance.hp : 0)}");
         }

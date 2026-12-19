@@ -10,6 +10,7 @@ using UnityEngine;
 namespace LilyMod {
  // Extend only existing attack queries; leave their enemy result lists intact.
  internal static class SpiritSceneContacts {
+  internal const int GrubBottleLayer = 19;
   static Harmony hooks;
   static readonly Dictionary<MethodBase,int> queryCounts=new Dictionary<MethodBase,int>();
   internal static int PatchedQueries=>queryCounts.Values.Sum();
@@ -94,7 +95,37 @@ namespace LilyMod {
    var walls=new List<RaycastHit2D>();Physics2D.Linecast(from,to,filter,walls);
    foreach(var w in walls)if(w.collider!=null&&w.collider.transform!=target.transform&&!w.collider.transform.IsChildOf(target.transform)&&w.fraction<.999f)return false;return true;
   }
+  // Only the bottle's own hitbox counts. Its Grub and Hero Range children are
+  // much larger proximity sensors, and other jars also use Bottle Control.
+  internal static bool TryHitGrubBottle(Component owner, Collider2D c, Vector2 from) {
+   if (c == null || c.gameObject.layer != GrubBottleLayer || !c.isActiveAndEnabled || !Ready(owner) ||
+       c.GetComponentInParent<HealthManager>() != null || c.GetComponentInParent<HeroController>() != null) return false;
+
+   foreach (var bottle in c.GetComponents<PlayMakerFSM>()) {
+    if (!bottle.isActiveAndEnabled || bottle.Fsm == null || bottle.FsmName != "Bottle Control" ||
+        bottle.ActiveStateName != "Idle" || bottle.FsmVariables.FindFsmGameObject("Grub") == null) continue;
+    var hit = bottle.Fsm.ActiveState.Transitions.FirstOrDefault(t => t.ToState == "Shatter" &&
+        (t.EventName == "NAIL HIT" || t.EventName == "COLLIDE"));
+    if (hit == null || !Clear(from, c.ClosestPoint(from), c.gameObject) ||
+        !Scope(owner).Seen.Add(c.gameObject.GetInstanceID())) return false;
+
+    // Detached attacks can reach the glass while Lily is outside the nail
+    // sensor. Supply range only during this synchronous native transition.
+    // The bottle still owns rescue, mimic release, effects and persistence.
+    var range = bottle.FsmVariables.FindFsmBool("Hero Range");
+    bool extendRange = range != null && !range.Value;
+    try {
+     if (extendRange) range.Value = true;
+     bottle.SendEvent(hit.EventName);
+    } finally {
+     if (extendRange) range.Value = false;
+    }
+    return true;
+   }
+   return false;
+  }
   static void Deliver(Component owner,Collider2D c,Vector2 from,bool projectile,Vector2 direction){
+   if(TryHitGrubBottle(owner,c,from))return;
    if(!Environmental(c,out var target)||!Clear(from,c.ClosestPoint(from),target))return;
    var scope=Scope(owner);if(!scope.Seen.Add(target.GetInstanceID()))return;
    float angle=projectile?Mathf.Atan2(direction.y,direction.x)*Mathf.Rad2Deg:Number(owner,"face",1)<0?180:0;
@@ -116,9 +147,17 @@ namespace LilyMod {
      if(kind=="GerrodCombat"&&owner is GerrodCombat g&&g.Current!=null&&!g.Current.FollowHitRoot)from=Vector(owner,"hitAnchor",from);
      from+=Vector2.up*50*unit;
     }else if(kind=="ShadowActor")from=Vector(owner,"origin",center);
-    else if(kind=="GroaActor"&&!Clear(Vector(owner,"origin",center),center,owner.gameObject))return;
-    var contacts=new List<Collider2D>();Physics2D.OverlapBox(center,size,angle,SceneFilter(),contacts);
-    foreach(var c in contacts)Deliver(owner,c,from,false,Vector2.zero);
+    // Groa's blade center may already be inside the bottle's solid child.
+    // In that case only the obstructing bottle can receive the contact.
+    var origin = kind=="GroaActor" ? Vector(owner,"origin",center) : center;
+    bool blocked = kind=="GroaActor" && !Clear(origin,center,owner.gameObject);
+    var filter = SceneFilter();
+    if (blocked) filter.SetLayerMask(1 << GrubBottleLayer);
+    var contacts=new List<Collider2D>();Physics2D.OverlapBox(center,size,angle,filter,contacts);
+    foreach (var c in contacts) {
+     if (!blocked) Deliver(owner,c,from,false,Vector2.zero);
+     else if (c != null && Clear(origin,center,c.gameObject)) TryHitGrubBottle(owner,c,from);
+    }
    }catch(Exception e){ModLog.Error("Spirit scene contact failed: "+e);}
   }
   static void SceneSweep(Component owner,Vector2 from,float radius,Vector2 direction,float distance,IEnumerable<RaycastHit2D> originals){
